@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">按任务找 AI 工具</title>
+  <desc id="desc">把流程分为需求、生成、分离编辑、混音交付和权利核验五段，每段按任务选工具而不是按热度选。</desc>
+  <rect width="1200" height="720" fill="#f9f8f4"/>
+  <text x="64" y="70" font-family="system-ui, sans-serif" font-size="34" font-weight="700" fill="#1f2937">先定位任务，再比较工具</text>
+  <text x="64" y="108" font-family="system-ui, sans-serif" font-size="18" fill="#5b6470">Map an audio task to the right AI tool</text>
+  <g font-family="system-ui, sans-serif">
+    <rect x="64" y="170" width="210" height="120" rx="12" fill="#eef0f8" stroke="#6b6fa8" stroke-width="2"/>
+    <text x="169" y="214" text-anchor="middle" font-size="20" font-weight="700" fill="#3c4078">需求</text>
+    <text x="169" y="250" text-anchor="middle" font-size="16" fill="#51558a">Brief 与验收</text>
+    <rect x="312" y="170" width="210" height="120" rx="12" fill="#eef0f8" stroke="#6b6fa8" stroke-width="2"/>
+    <text x="417" y="214" text-anchor="middle" font-size="20" font-weight="700" fill="#3c4078">生成</text>
+    <text x="417" y="250" text-anchor="middle" font-size="16" fill="#51558a">音乐、人声、音效</text>
+    <rect x="560" y="170" width="210" height="120" rx="12" fill="#eef0f8" stroke="#6b6fa8" stroke-width="2"/>
+    <text x="665" y="214" text-anchor="middle" font-size="20" font-weight="700" fill="#3c4078">分离编辑</text>
+    <text x="665" y="250" text-anchor="middle" font-size="16" fill="#51558a">分轨、修音、MIDI</text>
+    <rect x="808" y="170" width="210" height="120" rx="12" fill="#eef0f8" stroke="#6b6fa8" stroke-width="2"/>
+    <text x="913" y="214" text-anchor="middle" font-size="20" font-weight="700" fill="#3c4078">混音交付</text>
+    <text x="913" y="250" text-anchor="middle" font-size="16" fill="#51558a">母带、格式、清单</text>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#6b6fa8" stroke="#6b6fa8" stroke-width="3">
+    <path d="M274 230 L312 230" fill="none"/><path d="M522 230 L560 230" fill="none"/><path d="M770 230 L808 230" fill="none"/>
+  </g>
+  <rect x="64" y="352" width="1072" height="118" rx="12" fill="#f4e9d7" stroke="#b98a3c" stroke-width="2"/>
+  <text x="88" y="394" font-family="system-ui, sans-serif" font-size="21" font-weight="700" fill="#7c5417">5 权利核验贯穿全程：来源、同意、导出、署名、地域与期限</text>
+  <text x="88" y="432" font-family="system-ui, sans-serif" font-size="17" fill="#7c5417">工具会换，任务链和证据链不会换。</text>
+  <rect x="64" y="506" width="1072" height="120" rx="12" fill="#f4d7d0" stroke="#b65a3a" stroke-width="2"/>
+  <text x="88" y="548" font-family="system-ui, sans-serif" font-size="21" font-weight="700" fill="#8f3d24">别按顺序试遍所有工具：先用小样本验证一段能否走通</text>
+  <text x="88" y="586" font-family="system-ui, sans-serif" font-size="17" fill="#8f3d24">版本、价格、下载、分轨、许可和隐私都要标核验日。</text>
+  <text x="64" y="684" font-family="system-ui, sans-serif" font-size="14" fill="#6b7280">自绘示意图：不推荐具体品牌，易变事实按官方当前资料核验。</text>
+</svg>

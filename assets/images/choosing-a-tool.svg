@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">AI 音乐工具选择决策树</title><desc id="desc">先定义交付物，再检查控制、文件、权利、成本和隐私，最后才试听音质。</desc>
+  <rect width="1200" height="720" fill="#f9f8f4"/><text x="64" y="70" font-family="system-ui,sans-serif" font-size="34" font-weight="700" fill="#1f2937">先淘汰不合格工具，再比较音质</text><text x="64" y="108" font-family="system-ui,sans-serif" font-size="18" fill="#5b6470">Tool selection decision path</text>
+  <g font-family="system-ui,sans-serif" font-size="18" font-weight="700" text-anchor="middle">
+    <rect x="390" y="150" width="420" height="70" rx="35" fill="#efe7df" stroke="#c65d3b" stroke-width="2"/><text x="600" y="193" fill="#9f452b">最终交付物是什么？</text>
+    <rect x="80" y="290" width="300" height="86" rx="14" fill="#fff" stroke="#356a8a" stroke-width="2"/><text x="230" y="326" fill="#356a8a">完整歌曲 Demo</text><text x="230" y="356" font-size="14" font-weight="400" fill="#4b5563">整曲生成 + 人工筛选</text>
+    <rect x="450" y="290" width="300" height="86" rx="14" fill="#fff" stroke="#3f7d5a" stroke-width="2"/><text x="600" y="326" fill="#3f7d5a">可编辑分轨 / MIDI</text><text x="600" y="356" font-size="14" font-weight="400" fill="#4b5563">符号、DAW、分轨导出</text>
+    <rect x="820" y="290" width="300" height="86" rx="14" fill="#fff" stroke="#b7791f" stroke-width="2"/><text x="970" y="326" fill="#8a5a12">配乐 / 音效 / 游戏</text><text x="970" y="356" font-size="14" font-weight="400" fill="#4b5563">时长、循环、时间码</text>
+  </g>
+  <g stroke="#9ca3af" stroke-width="2" fill="none"><path d="M600 220 V255 H230 V290"/><path d="M600 220 V290"/><path d="M600 220 V255 H970 V290"/></g>
+  <rect x="80" y="430" width="1040" height="150" rx="16" fill="#eef1f3"/><text x="110" y="472" font-family="system-ui,sans-serif" font-size="22" font-weight="700" fill="#1f2937">五道硬门</text><text x="110" y="512" font-family="system-ui,sans-serif" font-size="17" fill="#374151">控制是否足够 · 文件能否打开 · 权利是否覆盖用途 · 总成本是否可接受 · 数据是否可留存</text><text x="110" y="550" font-family="system-ui,sans-serif" font-size="16" fill="#6b7280">任何一项不满足，先换路线；不要用“听起来更好”抵消交付风险。</text>
+  <text x="64" y="684" font-family="system-ui,sans-serif" font-size="14" fill="#6b7280">midicn 自绘示意图 · 版本、价格、套餐和许可按当前官方资料核对</text>
+</svg>

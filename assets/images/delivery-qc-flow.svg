@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">交付与验收流程</title>
+  <desc id="desc">从导出、命名、清单、复听到归档，交付包每一步都有可复查的证据。</desc>
+  <rect width="1200" height="720" fill="#f9f8f4"/>
+  <text x="64" y="70" font-family="system-ui, sans-serif" font-size="34" font-weight="700" fill="#1f2937">交付不是把文件发出去，而是让对方能复现</text>
+  <text x="64" y="108" font-family="system-ui, sans-serif" font-size="18" fill="#5b6470">Delivery and quality-control flow</text>
+  <g font-family="system-ui, sans-serif">
+    <rect x="64" y="170" width="210" height="112" rx="12" fill="#e8eef7" stroke="#5b7ba8" stroke-width="2"/>
+    <text x="169" y="214" text-anchor="middle" font-size="20" font-weight="700" fill="#24436b">1 导出</text>
+    <text x="169" y="250" text-anchor="middle" font-size="16" fill="#40577a">规格与分轨</text>
+    <rect x="316" y="170" width="210" height="112" rx="12" fill="#e8eef7" stroke="#5b7ba8" stroke-width="2"/>
+    <text x="421" y="214" text-anchor="middle" font-size="20" font-weight="700" fill="#24436b">2 命名</text>
+    <text x="421" y="250" text-anchor="middle" font-size="16" fill="#40577a">版本与用途</text>
+    <rect x="568" y="170" width="210" height="112" rx="12" fill="#e8eef7" stroke="#5b7ba8" stroke-width="2"/>
+    <text x="673" y="214" text-anchor="middle" font-size="20" font-weight="700" fill="#24436b">3 清单</text>
+    <text x="673" y="250" text-anchor="middle" font-size="16" fill="#40577a">文件与许可</text>
+    <rect x="820" y="170" width="210" height="112" rx="12" fill="#e8eef7" stroke="#5b7ba8" stroke-width="2"/>
+    <text x="925" y="214" text-anchor="middle" font-size="20" font-weight="700" fill="#24436b">4 复听</text>
+    <text x="925" y="250" text-anchor="middle" font-size="16" fill="#40577a">单声道与响度</text>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#5b7ba8" stroke="#5b7ba8" stroke-width="3">
+    <path d="M274 226 L316 226" fill="none"/><path d="M526 226 L568 226" fill="none"/><path d="M778 226 L820 226" fill="none"/>
+  </g>
+  <rect x="64" y="340" width="1072" height="118" rx="12" fill="#f4e9d7" stroke="#b98a3c" stroke-width="2"/>
+  <text x="88" y="382" font-family="system-ui, sans-serif" font-size="21" font-weight="700" fill="#7c5417">5 归档：工程、提示版本、种子、参数、音频与许可同批保存</text>
+  <text x="88" y="420" font-family="system-ui, sans-serif" font-size="17" fill="#7c5417">只交成品而不留过程，下一次修改就无法判断哪里变了。</text>
+  <rect x="64" y="494" width="1072" height="132" rx="12" fill="#f4d7d0" stroke="#b65a3a" stroke-width="2"/>
+  <text x="88" y="536" font-family="system-ui, sans-serif" font-size="21" font-weight="700" fill="#8f3d24">退回条件：缺分轨、命名含糊、无许可记录、复听不通过</text>
+  <text x="88" y="574" font-family="system-ui, sans-serif" font-size="17" fill="#8f3d24">退回前写明原因和重交范围，避免无限修订。</text>
+  <text x="64" y="684" font-family="system-ui, sans-serif" font-size="14" fill="#6b7280">自绘示意图：具体规格以合同或平台要求为准。</text>
+</svg>

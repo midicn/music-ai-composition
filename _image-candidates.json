@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "checked_on": "2026-11-28",
+  "note": "真实图片候选池。未完成下载与许可页留档前，不进入公开文章。",
+  "candidates": [
+    {
+      "id": "headphones-black-brown",
+      "article": "prompt-templates",
+      "title": "Black brown headphones wired",
+      "author": "Marcus Richardson",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Black_brown_headphones_wired.jpg",
+      "license": "CC BY 4.0",
+      "commercial_use": true,
+      "attribution_required": true,
+      "verification": "Commons 文件页搜索摘要确认作者、自有作品声明与 CC BY 4.0；直接下载超时，未落地。",
+      "status": "license_corroborated_download_blocked"
+    },
+    {
+      "id": "studio-headphones",
+      "article": "model-suno",
+      "title": "Studio Headphones",
+      "author": "Melissa Ursula Dawn Goldsmith",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Studio_Headphones.jpg",
+      "license": "CC BY-SA 4.0",
+      "commercial_use": true,
+      "attribution_required": true,
+      "share_alike": true,
+      "verification": "公开检索摘要引用 Commons 文件页并给出版权与许可；直接下载超时，未落地。",
+      "status": "license_corroborated_download_blocked"
+    },
+    {
+      "id": "mixing-console",
+      "article": "ai-music-tool-map",
+      "title": "Larry Crane mixing on Rupert Neve Designs 5088 console, Jackpot! Recording Studio",
+      "author": "Clusternote / Flickr",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Larry_Crane_mixing_on_Rupert_Neve_Designs_5088_console,_Jackpot!_Recording_Studio_(Portland,_Oregon).jpg",
+      "license": "CC BY-SA 2.0",
+      "commercial_use": true,
+      "attribution_required": true,
+      "share_alike": true,
+      "verification": "候选元数据来自检索；许可页未能直接读取，且真实照片对工具分类的教学价值有限。",
+      "status": "not_cleared_svg_preferred"
+    },
+    {
+      "id": "video-editing-timeline",
+      "article": "work-30s-ad",
+      "title": "Video editing software interface on a laptop screen",
+      "author": "TRIANGLEMZ",
+      "source_url": "https://unsplash.com/photos/video-editing-software-interface-on-a-laptop-screen-HsA5AxfJXLg",
+      "license": "Unsplash License",
+      "commercial_use": true,
+      "attribution_required": false,
+      "verification": "Unsplash 图片页与许可页返回 401，未能完成一手核验；不使用。",
+      "status": "not_cleared_svg_preferred"
+    }
+  ]
+}

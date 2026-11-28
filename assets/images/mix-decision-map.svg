@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">AI 分轨混音决策图</title>
+  <desc id="desc">从增益结构、动态、空间、宽度到参考对齐和母带，每一步都先判断问题再选择处理。</desc>
+  <rect width="1200" height="720" fill="#f9f8f4"/>
+  <text x="64" y="70" font-family="system-ui, sans-serif" font-size="34" font-weight="700" fill="#1f2937">先定位问题，再决定处理</text>
+  <text x="64" y="108" font-family="system-ui, sans-serif" font-size="18" fill="#5b6470">Decision map for mixing AI-generated stems</text>
+  <g font-family="system-ui, sans-serif">
+    <rect x="64" y="160" width="330" height="120" rx="12" fill="#e6f2ea" stroke="#4a8a68" stroke-width="2"/>
+    <text x="229" y="204" text-anchor="middle" font-size="21" font-weight="700" fill="#2c6346">增益结构</text>
+    <text x="229" y="242" text-anchor="middle" font-size="16" fill="#3d7156">先统一峰值与响度基准</text>
+    <rect x="435" y="160" width="330" height="120" rx="12" fill="#e6f2ea" stroke="#4a8a68" stroke-width="2"/>
+    <text x="600" y="204" text-anchor="middle" font-size="21" font-weight="700" fill="#2c6346">动态与空间</text>
+    <text x="600" y="242" text-anchor="middle" font-size="16" fill="#3d7156">压缩、混响、声场分工</text>
+    <rect x="806" y="160" width="330" height="120" rx="12" fill="#e6f2ea" stroke="#4a8a68" stroke-width="2"/>
+    <text x="971" y="204" text-anchor="middle" font-size="21" font-weight="700" fill="#2c6346">参考对齐与母带</text>
+    <text x="971" y="242" text-anchor="middle" font-size="16" fill="#3d7156">同响度比较，最后再定稿</text>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#4a8a68" stroke="#4a8a68" stroke-width="3">
+    <path d="M394 220 L435 220" fill="none"/><path d="M765 220 L806 220" fill="none"/>
+  </g>
+  <rect x="64" y="336" width="1072" height="128" rx="12" fill="#f4e9d7" stroke="#b98a3c" stroke-width="2"/>
+  <text x="88" y="378" font-family="system-ui, sans-serif" font-size="21" font-weight="700" fill="#7c5417">常见错误：一上来就加效果器</text>
+  <text x="88" y="416" font-family="system-ui, sans-serif" font-size="17" fill="#7c5417">响度没对齐就比音质；分轨相位冲突没查就加宽度；参考曲不是同一响度。</text>
+  <rect x="64" y="500" width="1072" height="130" rx="12" fill="#f4d7d0" stroke="#b65a3a" stroke-width="2"/>
+  <text x="88" y="542" font-family="system-ui, sans-serif" font-size="21" font-weight="700" fill="#8f3d24">验收：单声道不消失、电平有余量、参考同响度、分轨可重开</text>
+  <text x="88" y="580" font-family="system-ui, sans-serif" font-size="17" fill="#8f3d24">每轮只改一项并保存版本，否则无法判断改动是否真的改善。</text>
+  <text x="64" y="684" font-family="system-ui, sans-serif" font-size="14" fill="#6b7280">自绘示意图：不推荐具体插件或参数，实际数值以项目与材料为准。</text>
+</svg>

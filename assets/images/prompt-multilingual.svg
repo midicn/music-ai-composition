@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">多语言演唱提示控制</title>
+  <desc id="desc">多语言演唱依次明确主语言、标出语言切换、处理目标语言重音、安排气口，并由母语审听检查发音、语义和自然度。</desc>
+  <rect width="1200" height="720" fill="#ffffff"/>
+  <rect x="64" y="42" width="8" height="66" rx="4" fill="#356a8a"/>
+  <text x="92" y="74" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="34" font-weight="700" fill="#1f2937">多语言提示：语言、重音与气口分开写</text>
+  <text x="92" y="108" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="18" fill="#5b6470">Control language, stress and breath as separate layers</text>
+
+  <g font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    <g>
+      <rect x="64" y="162" width="196" height="306" rx="18" fill="#fdf6f2" stroke="#e8c5b7"/>
+      <text x="88" y="198" font-size="14" font-weight="700" letter-spacing="1.5" fill="#c65d3b">01 / BASE</text>
+      <circle cx="162" cy="254" r="34" fill="#ffffff" stroke="#c65d3b" stroke-width="2"/>
+      <text x="162" y="264" text-anchor="middle" font-size="28" font-weight="700" fill="#c65d3b">A</text>
+      <text x="162" y="324" text-anchor="middle" font-size="25" font-weight="700" fill="#1f2937">主语言</text>
+      <text x="162" y="357" text-anchor="middle" font-size="16" fill="#374151">先定默认演唱语言</text>
+      <text x="162" y="386" text-anchor="middle" font-size="15" fill="#6b7280">再定角色与语气</text>
+      <text x="162" y="431" text-anchor="middle" font-size="15" font-weight="700" fill="#c65d3b">整首保持一致</text>
+    </g>
+    <path d="M260 315 H277" stroke="#9ca3af" stroke-width="2"/>
+    <path d="M271 309 L277 315 L271 321" fill="none" stroke="#9ca3af" stroke-width="2"/>
+
+    <g>
+      <rect x="277" y="162" width="196" height="306" rx="18" fill="#f2f7fa" stroke="#c4d9e4"/>
+      <text x="301" y="198" font-size="14" font-weight="700" letter-spacing="1.5" fill="#356a8a">02 / SWITCH</text>
+      <circle cx="375" cy="254" r="34" fill="#ffffff" stroke="#356a8a" stroke-width="2"/>
+      <text x="375" y="264" text-anchor="middle" font-size="28" font-weight="700" fill="#356a8a">A↔B</text>
+      <text x="375" y="324" text-anchor="middle" font-size="25" font-weight="700" fill="#1f2937">切换</text>
+      <text x="375" y="357" text-anchor="middle" font-size="16" fill="#374151">逐行标注语言</text>
+      <text x="375" y="386" text-anchor="middle" font-size="15" fill="#6b7280">标清切换行与位置</text>
+      <text x="375" y="431" text-anchor="middle" font-size="15" font-weight="700" fill="#356a8a">不靠模糊形容词</text>
+    </g>
+    <path d="M473 315 H490" stroke="#9ca3af" stroke-width="2"/>
+    <path d="M484 309 L490 315 L484 321" fill="none" stroke="#9ca3af" stroke-width="2"/>
+
+    <g>
+      <rect x="490" y="162" width="196" height="306" rx="18" fill="#fbf8ef" stroke="#e8d7ad"/>
+      <text x="514" y="198" font-size="14" font-weight="700" letter-spacing="1.5" fill="#b7791f">03 / STRESS</text>
+      <circle cx="588" cy="254" r="34" fill="#ffffff" stroke="#b7791f" stroke-width="2"/>
+      <text x="588" y="265" text-anchor="middle" font-size="28" font-weight="700" fill="#b7791f">ˈ</text>
+      <text x="588" y="324" text-anchor="middle" font-size="25" font-weight="700" fill="#1f2937">重音</text>
+      <text x="588" y="357" text-anchor="middle" font-size="16" fill="#374151">按目标语言标重读</text>
+      <text x="588" y="386" text-anchor="middle" font-size="15" fill="#6b7280">避免母语节奏串音</text>
+      <text x="588" y="431" text-anchor="middle" font-size="15" font-weight="700" fill="#8a5a12">先处理关键词</text>
+    </g>
+    <path d="M686 315 H703" stroke="#9ca3af" stroke-width="2"/>
+    <path d="M697 309 L703 315 L697 321" fill="none" stroke="#9ca3af" stroke-width="2"/>
+
+    <g>
+      <rect x="703" y="162" width="196" height="306" rx="18" fill="#f3f8f4" stroke="#c5dccd"/>
+      <text x="727" y="198" font-size="14" font-weight="700" letter-spacing="1.5" fill="#3f7d5a">04 / BREATH</text>
+      <circle cx="801" cy="254" r="34" fill="#ffffff" stroke="#3f7d5a" stroke-width="2"/>
+      <path d="M784 260 C790 246 798 246 802 254 C807 264 814 260 820 248" fill="none" stroke="#3f7d5a" stroke-width="3" stroke-linecap="round"/>
+      <text x="801" y="324" text-anchor="middle" font-size="25" font-weight="700" fill="#1f2937">气口</text>
+      <text x="801" y="357" text-anchor="middle" font-size="16" fill="#374151">在乐句间留呼吸</text>
+      <text x="801" y="386" text-anchor="middle" font-size="15" fill="#6b7280">长句与切换处优先</text>
+      <text x="801" y="431" text-anchor="middle" font-size="15" font-weight="700" fill="#3f7d5a">先保可懂度</text>
+    </g>
+    <path d="M899 315 H916" stroke="#9ca3af" stroke-width="2"/>
+    <path d="M910 309 L916 315 L910 321" fill="none" stroke="#9ca3af" stroke-width="2"/>
+
+    <g>
+      <rect x="916" y="162" width="220" height="306" rx="18" fill="#f5f3f8" stroke="#d7cfe2"/>
+      <text x="940" y="198" font-size="14" font-weight="700" letter-spacing="1.5" fill="#76558f">05 / REVIEW</text>
+      <circle cx="1026" cy="254" r="34" fill="#ffffff" stroke="#76558f" stroke-width="2"/>
+      <path d="M1013 254 L1022 263 L1040 245" fill="none" stroke="#76558f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="1026" y="324" text-anchor="middle" font-size="25" font-weight="700" fill="#1f2937">母语审听</text>
+      <text x="1026" y="357" text-anchor="middle" font-size="16" fill="#374151">查发音、语义、自然度</text>
+      <text x="1026" y="386" text-anchor="middle" font-size="15" fill="#6b7280">逐行标记问题</text>
+      <text x="1026" y="431" text-anchor="middle" font-size="15" font-weight="700" fill="#76558f">人工确认后交付</text>
+    </g>
+  </g>
+
+  <text x="64" y="512" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700" fill="#1f2937">逐行审听示例</text>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    <rect x="64" y="530" width="326" height="60" rx="12" fill="#fdf6f2" stroke="#e8c5b7"/>
+    <text x="84" y="556" font-size="14" font-weight="700" fill="#c65d3b">主语言 · 中文</text>
+    <text x="84" y="578" font-size="15" fill="#374151">保持语气与旋律线</text>
+    <rect x="402" y="530" width="326" height="60" rx="12" fill="#f2f7fa" stroke="#c4d9e4"/>
+    <text x="422" y="556" font-size="14" font-weight="700" fill="#356a8a">切换 · English</text>
+    <text x="422" y="578" font-size="15" fill="#374151">标注重读，留出气口</text>
+    <rect x="740" y="530" width="396" height="60" rx="12" fill="#f3f8f4" stroke="#c5dccd"/>
+    <text x="760" y="556" font-size="14" font-weight="700" fill="#3f7d5a">母语审听 · 回主语言</text>
+    <text x="760" y="578" font-size="15" fill="#374151">确认语义连贯，无突然“换口音”</text>
+  </g>
+  <g fill="none" stroke="#9ca3af" stroke-width="2">
+    <path d="M390 560 H402"/><path d="M728 560 H740"/>
+  </g>
+  <text x="64" y="634" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#4b5563">验收：发音可懂 · 重音自然 · 切换点明确 · 气口不断句 · 母语者确认语义</text>
+  <text x="64" y="684" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#6b7280">midicn 自绘示意图 · 多语言能力与发音标注语法依模型而异</text>
+</svg>

@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">游戏音频：从循环素材到运行时验收</title>
+  <desc id="desc">游戏音频先设计无缝循环点、可独立控制的分层和状态切换，再接入中间件，最后在真实引擎中验收延迟、断网、长时运行和故障切换。</desc>
+  <rect width="1200" height="720" fill="#ffffff"/>
+  <rect x="64" y="42" width="8" height="66" rx="4" fill="#c65d3b"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    <text x="92" y="74" font-size="34" font-weight="700" fill="#1f2937">游戏音频：从循环素材到运行时验收</text>
+    <text x="92" y="108" font-size="18" fill="#5b6470">Loops, layers, states, middleware and real-time acceptance</text>
+
+    <g>
+      <rect x="64" y="154" width="242" height="260" rx="16" fill="#fdf6f2" stroke="#e8c5b7"/>
+      <text x="88" y="184" font-size="13" font-weight="700" letter-spacing="1.2" fill="#c65d3b">01 / LOOP POINT</text>
+      <text x="88" y="222" font-size="26" font-weight="700" fill="#1f2937">循环点</text>
+      <text x="88" y="250" font-size="15" fill="#6b7280">首尾波形与尾音连续</text>
+      <rect x="88" y="278" width="194" height="72" rx="8" fill="#ffffff" stroke="#e8c5b7"/>
+      <path d="M100 314 C112 314 112 296 124 296 S136 332 148 332 S160 296 172 296 S184 332 196 332 S208 314 220 314 S232 296 244 296 S256 332 268 332" fill="none" stroke="#c65d3b" stroke-width="3"/>
+      <path d="M100 278 V350 M268 278 V350" stroke="#c65d3b" stroke-width="2" stroke-dasharray="4 4"/>
+      <text x="185" y="374" text-anchor="middle" font-size="14" fill="#9f452b">接缝无爆音 / 无停顿</text>
+    </g>
+
+    <g>
+      <rect x="334" y="154" width="242" height="260" rx="16" fill="#f2f7fa" stroke="#c4d9e4"/>
+      <text x="358" y="184" font-size="13" font-weight="700" letter-spacing="1.2" fill="#356a8a">02 / LAYERS</text>
+      <text x="358" y="222" font-size="26" font-weight="700" fill="#1f2937">分层</text>
+      <text x="358" y="250" font-size="15" fill="#6b7280">独立音量、静音与进入时机</text>
+      <rect x="358" y="278" width="194" height="72" rx="8" fill="#ffffff" stroke="#c4d9e4"/>
+      <rect x="372" y="290" width="154" height="12" rx="6" fill="#356a8a"/>
+      <rect x="372" y="308" width="112" height="12" rx="6" fill="#78a2ba"/>
+      <rect x="372" y="326" width="72" height="12" rx="6" fill="#b7cfdd"/>
+      <g fill="#356a8a"><circle cx="530" cy="296" r="4"/><circle cx="488" cy="314" r="4"/><circle cx="448" cy="332" r="4"/></g>
+      <text x="455" y="374" text-anchor="middle" font-size="14" fill="#356a8a">铺底 / 节奏 / 强调</text>
+    </g>
+
+    <g>
+      <rect x="604" y="154" width="242" height="260" rx="16" fill="#fbf8ef" stroke="#e8d7ad"/>
+      <text x="628" y="184" font-size="13" font-weight="700" letter-spacing="1.2" fill="#b7791f">03 / STATE SWITCH</text>
+      <text x="628" y="222" font-size="26" font-weight="700" fill="#1f2937">状态切换</text>
+      <text x="628" y="250" font-size="15" fill="#6b7280">过渡、量化与退出策略</text>
+      <g fill="#ffffff" stroke="#b7791f" stroke-width="2">
+        <rect x="632" y="284" width="76" height="34" rx="17"/>
+        <rect x="736" y="284" width="76" height="34" rx="17"/>
+        <rect x="684" y="336" width="76" height="34" rx="17"/>
+      </g>
+      <g font-size="13" font-weight="600" text-anchor="middle" fill="#8a5a12">
+        <text x="670" y="306">探索</text><text x="774" y="306">战斗</text><text x="722" y="358">安全</text>
+      </g>
+      <g fill="none" stroke="#b7791f" stroke-width="2">
+        <path d="M708 301 H736 M753 284 V320 H736 M770 318 V336 M755 336 H692 M723 336 V318"/>
+      </g>
+      <text x="725" y="398" text-anchor="middle" font-size="14" fill="#8a5a12">按拍 / 小节平滑过渡</text>
+    </g>
+
+    <g>
+      <rect x="874" y="154" width="262" height="260" rx="16" fill="#f3f8f4" stroke="#c5dccd"/>
+      <text x="898" y="184" font-size="13" font-weight="700" letter-spacing="1.2" fill="#3f7d5a">04 / MIDDLEWARE</text>
+      <text x="898" y="222" font-size="26" font-weight="700" fill="#1f2937">中间件</text>
+      <text x="898" y="250" font-size="15" fill="#6b7280">事件、混音、空间与总线</text>
+      <g transform="translate(906 280)">
+        <rect x="0" y="0" width="198" height="24" rx="12" fill="#ffffff" stroke="#c5dccd"/>
+        <rect x="18" y="34" width="162" height="24" rx="12" fill="#ffffff" stroke="#c5dccd"/>
+        <rect x="36" y="68" width="126" height="24" rx="12" fill="#ffffff" stroke="#c5dccd"/>
+        <g font-size="13" text-anchor="middle" fill="#3f7d5a"><text x="99" y="17">游戏事件</text><text x="99" y="51">声音参数与优先级</text><text x="99" y="85">引擎音频总线</text></g>
+      </g>
+      <text x="1005" y="398" text-anchor="middle" font-size="14" fill="#3f7d5a">逻辑与声音解耦</text>
+    </g>
+    <g stroke="#9ca3af" stroke-width="2" fill="none">
+      <path d="M306 284 H334 M576 284 H604 M846 284 H874"/>
+      <path d="M324 278 L334 284 L324 290 M594 278 L604 284 L594 290 M864 278 L874 284 L864 290"/>
+    </g>
+
+    <path d="M1005 414 V444" stroke="#3f7d5a" stroke-width="2" fill="none"/>
+    <path d="M999 438 L1005 446 L1011 438" stroke="#3f7d5a" stroke-width="2" fill="none"/>
+    <rect x="64" y="450" width="1072" height="178" rx="16" fill="#f8faf9" stroke="#c5dccd"/>
+    <text x="88" y="480" font-size="13" font-weight="700" letter-spacing="1.2" fill="#3f7d5a">05 / RUNTIME ACCEPTANCE</text>
+    <text x="88" y="514" font-size="24" font-weight="700" fill="#1f2937">运行时验收</text>
+    <g font-size="16" font-weight="600" fill="#1f2937">
+      <rect x="264" y="476" width="142" height="54" rx="10" fill="#ffffff" stroke="#d7e4da"/>
+      <text x="335" y="509" text-anchor="middle">延迟与爆音</text>
+      <rect x="420" y="476" width="142" height="54" rx="10" fill="#ffffff" stroke="#d7e4da"/>
+      <text x="491" y="509" text-anchor="middle">断网与缺资源</text>
+      <rect x="576" y="476" width="142" height="54" rx="10" fill="#ffffff" stroke="#d7e4da"/>
+      <text x="647" y="509" text-anchor="middle">长时运行</text>
+      <rect x="732" y="476" width="142" height="54" rx="10" fill="#ffffff" stroke="#d7e4da"/>
+      <text x="803" y="509" text-anchor="middle">故障切换</text>
+      <rect x="888" y="476" width="224" height="54" rx="27" fill="#3f7d5a"/>
+      <text x="1000" y="509" text-anchor="middle" fill="#ffffff">交付：引擎运行时资产</text>
+    </g>
+    <g stroke="#c5dccd" stroke-width="2" fill="none">
+      <path d="M406 503 H420 M562 503 H576 M718 503 H732 M874 503 H888"/>
+      <path d="M414 497 L420 503 L414 509 M570 497 L576 503 L570 509 M726 497 L732 503 L726 509 M882 497 L888 503 L882 509"/>
+    </g>
+    <text x="88" y="564" font-size="15" fill="#4b5563">目标平台实机测试 · 记录设备、引擎版本与参数 · 失败项回到对应资产层修复</text>
+    <text x="88" y="596" font-size="14" fill="#6b7280">展示版好听，不等于引擎里可用。</text>
+    <text x="64" y="684" font-size="14" fill="#6b7280">midicn 自绘示意图 · 不绑定特定引擎或音频中间件</text>
+  </g>
+</svg>

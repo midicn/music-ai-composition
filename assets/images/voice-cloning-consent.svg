@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">声音授权链</title>
+  <desc id="desc">声音克隆要先确认主体与授权范围，再记录样本来源、用途期限、输出限制和撤回留证，缺任一环都不能放行。</desc>
+  <rect width="1200" height="720" fill="#f9f8f4"/>
+  <text x="64" y="70" font-family="system-ui, sans-serif" font-size="34" font-weight="700" fill="#1f2937">声音克隆先过授权链，再谈像不像</text>
+  <text x="64" y="108" font-family="system-ui, sans-serif" font-size="18" fill="#5b6470">Voice cloning consent chain</text>
+  <g font-family="system-ui, sans-serif">
+    <rect x="64" y="170" width="210" height="124" rx="12" fill="#f3e8ee" stroke="#a85a7e" stroke-width="2"/>
+    <text x="169" y="214" text-anchor="middle" font-size="21" font-weight="700" fill="#7b3457">1 主体与范围</text>
+    <text x="169" y="250" text-anchor="middle" font-size="16" fill="#8c4c6c">谁能授权</text>
+    <text x="169" y="276" text-anchor="middle" font-size="16" fill="#8c4c6c">授权覆盖什么</text>
+    <rect x="306" y="170" width="210" height="124" rx="12" fill="#f3e8ee" stroke="#a85a7e" stroke-width="2"/>
+    <text x="411" y="214" text-anchor="middle" font-size="21" font-weight="700" fill="#7b3457">2 样本来源</text>
+    <text x="411" y="250" text-anchor="middle" font-size="16" fill="#8c4c6c">谁录制、谁提供</text>
+    <text x="411" y="276" text-anchor="middle" font-size="16" fill="#8c4c6c">是否另有许可</text>
+    <rect x="548" y="170" width="210" height="124" rx="12" fill="#f3e8ee" stroke="#a85a7e" stroke-width="2"/>
+    <text x="653" y="214" text-anchor="middle" font-size="21" font-weight="700" fill="#7b3457">3 用途与期限</text>
+    <text x="653" y="250" text-anchor="middle" font-size="16" fill="#8c4c6c">项目、地域、媒介</text>
+    <text x="653" y="276" text-anchor="middle" font-size="16" fill="#8c4c6c">有效期与撤回</text>
+    <rect x="790" y="170" width="210" height="124" rx="12" fill="#f3e8ee" stroke="#a85a7e" stroke-width="2"/>
+    <text x="895" y="214" text-anchor="middle" font-size="21" font-weight="700" fill="#7b3457">4 输出限制</text>
+    <text x="895" y="250" text-anchor="middle" font-size="16" fill="#8c4c6c">禁止的用途</text>
+    <text x="895" y="276" text-anchor="middle" font-size="16" fill="#8c4c6c">披露与署名</text>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#a85a7e" stroke="#a85a7e" stroke-width="3">
+    <path d="M274 232 L306 232" fill="none"/><path d="M516 232 L548 232" fill="none"/><path d="M758 232 L790 232" fill="none"/>
+  </g>
+  <rect x="64" y="372" width="1072" height="120" rx="12" fill="#f4e9d7" stroke="#b98a3c" stroke-width="2"/>
+  <text x="88" y="414" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#7c5417">5 留证与撤回：授权文本、样本清单、生成版本、发布范围同批归档</text>
+  <text x="88" y="452" font-family="system-ui, sans-serif" font-size="17" fill="#7c5417">撤回机制要在合作前写清；事后删除成品并不等于撤回所有复制件。</text>
+  <rect x="64" y="528" width="1072" height="112" rx="12" fill="#f4d7d0" stroke="#b65a3a" stroke-width="2"/>
+  <text x="88" y="570" font-family="system-ui, sans-serif" font-size="21" font-weight="700" fill="#8f3d24">阻断条件：主体不明、样本来源不清、用途超出授权、无法撤回</text>
+  <text x="88" y="608" font-family="system-ui, sans-serif" font-size="17" fill="#8f3d24">平台条款不是著作权转让书；这项检查也不能替代法律意见。</text>
+  <text x="64" y="684" font-family="system-ui, sans-serif" font-size="14" fill="#6b7280">自绘示意图：清单用于制作前自查，不构成法律保证。</text>
+</svg>

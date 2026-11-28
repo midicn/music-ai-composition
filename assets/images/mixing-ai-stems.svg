@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">AI 分轨混音检查流程</title>
+  <desc id="desc">AI 分轨依次经过 Solo 检查、串音、增益、平衡、空间和母带六步，发现问题回到原始分轨，不用母带掩盖编辑错误。</desc>
+  <rect width="1200" height="720" fill="#ffffff"/>
+  <rect x="64" y="42" width="8" height="66" rx="4" fill="#356a8a"/>
+  <text x="92" y="74" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="34" font-weight="700" fill="#1f2937">AI 分轨混音：先修源头，再做母带</text>
+  <text x="92" y="108" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="18" fill="#5b6470">A six-stage check from soloed stems to the master</text>
+
+  <g font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    <g>
+      <rect x="64" y="160" width="166" height="338" rx="16" fill="#fdf6f2" stroke="#e8c5b7"/>
+      <text x="84" y="190" font-size="14" font-weight="700" fill="#c65d3b">STEP 01</text>
+      <circle cx="147" cy="238" r="27" fill="#ffffff" stroke="#c65d3b" stroke-width="2"/>
+      <path d="M137 240 C137 228 147 226 147 234 C147 241 159 238 159 246 C159 254 146 256 138 248" fill="none" stroke="#c65d3b" stroke-width="3" stroke-linecap="round"/>
+      <text x="147" y="304" text-anchor="middle" font-size="23" font-weight="700" fill="#1f2937">Solo 检查</text>
+      <text x="84" y="340" font-size="16" fill="#374151">逐轨 Solo</text>
+      <text x="84" y="368" font-size="15" fill="#6b7280">查爆音、削波</text>
+      <text x="84" y="394" font-size="15" fill="#6b7280">查缺口与杂音</text>
+      <line x1="84" y1="420" x2="210" y2="420" stroke="#e8c5b7"/>
+      <text x="84" y="450" font-size="14" font-weight="700" fill="#c65d3b">源头是否干净？</text>
+    </g>
+    <path d="M230 329 H248" stroke="#9ca3af" stroke-width="2"/><path d="M242 323 L248 329 L242 335" fill="none" stroke="#9ca3af" stroke-width="2"/>
+
+    <g>
+      <rect x="248" y="160" width="166" height="338" rx="16" fill="#f2f7fa" stroke="#c4d9e4"/>
+      <text x="268" y="190" font-size="14" font-weight="700" fill="#356a8a">STEP 02</text>
+      <circle cx="331" cy="238" r="27" fill="#ffffff" stroke="#356a8a" stroke-width="2"/>
+      <path d="M318 232 L344 244 M318 244 L344 232" stroke="#356a8a" stroke-width="3" stroke-linecap="round"/>
+      <text x="331" y="304" text-anchor="middle" font-size="23" font-weight="700" fill="#1f2937">串音</text>
+      <text x="268" y="340" font-size="16" fill="#374151">比较 Solo 与合奏</text>
+      <text x="268" y="368" font-size="15" fill="#6b7280">听残留人声</text>
+      <text x="268" y="394" font-size="15" fill="#6b7280">听乐器泄漏</text>
+      <line x1="268" y1="420" x2="394" y2="420" stroke="#c4d9e4"/>
+      <text x="268" y="450" font-size="14" font-weight="700" fill="#356a8a">分离是否可用？</text>
+    </g>
+    <path d="M414 329 H432" stroke="#9ca3af" stroke-width="2"/><path d="M426 323 L432 329 L426 335" fill="none" stroke="#9ca3af" stroke-width="2"/>
+
+    <g>
+      <rect x="432" y="160" width="166" height="338" rx="16" fill="#fbf8ef" stroke="#e8d7ad"/>
+      <text x="452" y="190" font-size="14" font-weight="700" fill="#b7791f">STEP 03</text>
+      <circle cx="515" cy="238" r="27" fill="#ffffff" stroke="#b7791f" stroke-width="2"/>
+      <path d="M515 218 V258 M503 226 H527 M499 242 H531" stroke="#b7791f" stroke-width="3" stroke-linecap="round"/>
+      <rect x="512" y="230" width="6" height="16" rx="2" fill="#b7791f"/>
+      <text x="515" y="304" text-anchor="middle" font-size="23" font-weight="700" fill="#1f2937">增益</text>
+      <text x="452" y="340" font-size="16" fill="#374151">统一入轨电平</text>
+      <text x="452" y="368" font-size="15" fill="#6b7280">预留处理余量</text>
+      <text x="452" y="394" font-size="15" fill="#6b7280">不靠推子救爆音</text>
+      <line x1="452" y1="420" x2="578" y2="420" stroke="#e8d7ad"/>
+      <text x="452" y="450" font-size="14" font-weight="700" fill="#8a5a12">余量是否足够？</text>
+    </g>
+    <path d="M598 329 H616" stroke="#9ca3af" stroke-width="2"/><path d="M610 323 L616 329 L610 335" fill="none" stroke="#9ca3af" stroke-width="2"/>
+
+    <g>
+      <rect x="616" y="160" width="166" height="338" rx="16" fill="#fdf6f2" stroke="#e8c5b7"/>
+      <text x="636" y="190" font-size="14" font-weight="700" fill="#c65d3b">STEP 04</text>
+      <circle cx="699" cy="238" r="27" fill="#ffffff" stroke="#c65d3b" stroke-width="2"/>
+      <path d="M699 220 V256 M682 229 L686 248 H712 L716 229 M686 229 L699 238 L716 229" fill="none" stroke="#c65d3b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="699" y="304" text-anchor="middle" font-size="23" font-weight="700" fill="#1f2937">平衡</text>
+      <text x="636" y="340" font-size="16" fill="#374151">先音量，后处理</text>
+      <text x="636" y="368" font-size="15" fill="#6b7280">主次关系清楚</text>
+      <text x="636" y="394" font-size="15" fill="#6b7280">人声不被掩蔽</text>
+      <line x1="636" y1="420" x2="762" y2="420" stroke="#e8c5b7"/>
+      <text x="636" y="450" font-size="14" font-weight="700" fill="#c65d3b">主角是否清楚？</text>
+    </g>
+    <path d="M782 329 H800" stroke="#9ca3af" stroke-width="2"/><path d="M794 323 L800 329 L794 335" fill="none" stroke="#9ca3af" stroke-width="2"/>
+
+    <g>
+      <rect x="800" y="160" width="166" height="338" rx="16" fill="#f3f8f4" stroke="#c5dccd"/>
+      <text x="820" y="190" font-size="14" font-weight="700" fill="#3f7d5a">STEP 05</text>
+      <circle cx="883" cy="238" r="27" fill="#ffffff" stroke="#3f7d5a" stroke-width="2"/>
+      <path d="M870 239 C870 229 877 225 883 232 C889 239 896 229 896 239 M870 247 C870 237 877 233 883 240 C889 247 896 237 896 247" fill="none" stroke="#3f7d5a" stroke-width="2.5" stroke-linecap="round"/>
+      <text x="883" y="304" text-anchor="middle" font-size="23" font-weight="700" fill="#1f2937">空间</text>
+      <text x="820" y="340" font-size="16" fill="#374151">共享混响与延迟</text>
+      <text x="820" y="368" font-size="15" fill="#6b7280">前后层次一致</text>
+      <text x="820" y="394" font-size="15" fill="#6b7280">低频保持凝聚</text>
+      <line x1="820" y1="420" x2="946" y2="420" stroke="#c5dccd"/>
+      <text x="820" y="450" font-size="14" font-weight="700" fill="#3f7d5a">空间是否统一？</text>
+    </g>
+    <path d="M966 329 H984" stroke="#9ca3af" stroke-width="2"/><path d="M978 323 L984 329 L978 335" fill="none" stroke="#9ca3af" stroke-width="2"/>
+
+    <g>
+      <rect x="984" y="160" width="152" height="338" rx="16" fill="#f5f3f8" stroke="#d7cfe2"/>
+      <text x="1004" y="190" font-size="14" font-weight="700" fill="#76558f">STEP 06</text>
+      <circle cx="1060" cy="238" r="27" fill="#ffffff" stroke="#76558f" stroke-width="2"/>
+      <path d="M1046 248 V229 M1053 248 V220 M1060 248 V226 M1067 248 V215 M1074 248 V223" stroke="#76558f" stroke-width="3" stroke-linecap="round"/>
+      <text x="1060" y="304" text-anchor="middle" font-size="23" font-weight="700" fill="#1f2937">母带</text>
+      <text x="1004" y="340" font-size="16" fill="#374151">按规格收尾</text>
+      <text x="1004" y="368" font-size="15" fill="#6b7280">响度与真峰值</text>
+      <text x="1004" y="394" font-size="15" fill="#6b7280">多系统复核</text>
+      <line x1="1004" y1="420" x2="1116" y2="420" stroke="#d7cfe2"/>
+      <text x="1004" y="450" font-size="14" font-weight="700" fill="#76558f">交付是否达标？</text>
+    </g>
+  </g>
+
+  <path d="M1060 498 V540 H147 V498" fill="none" stroke="#c65d3b" stroke-width="2" stroke-dasharray="7 6"/>
+  <path d="M141 504 L147 498 L153 504" fill="none" stroke="#c65d3b" stroke-width="2"/>
+  <rect x="397" y="524" width="406" height="36" rx="18" fill="#ffffff"/>
+  <text x="600" y="548" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700" fill="#c65d3b">发现问题 → 回到原始分轨修正，不用母带掩盖</text>
+  <rect x="64" y="586" width="1072" height="58" rx="12" fill="#f3f4f6"/>
+  <text x="600" y="622" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#4b5563">最终复核：合奏重建 · 单声道 · 手机外放 · 耳机 · 头尾 · 文件格式与命名</text>
+  <text x="64" y="684" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#6b7280">midicn 自绘示意图 · 母带目标按客户与投放平台规格确定</text>
+</svg>

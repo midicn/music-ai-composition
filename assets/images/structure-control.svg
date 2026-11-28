@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">AI 音乐结构控制</title>
+  <desc id="desc">用段落和小节安排歌曲结构，标出进入点与能量曲线，并在每次接缝处检查尾音、情绪和编器连续性。</desc>
+  <rect width="1200" height="720" fill="#ffffff"/>
+  <rect x="64" y="42" width="8" height="66" rx="4" fill="#b7791f"/>
+  <text x="92" y="74" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="34" font-weight="700" fill="#1f2937">结构控制：让每次进入与接缝都有依据</text>
+  <text x="92" y="108" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="18" fill="#5b6470">Map sections, entrances, energy and edit seams</text>
+
+  <g font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    <rect x="64" y="150" width="1072" height="298" rx="18" fill="#fafafa" stroke="#e5e7eb"/>
+    <text x="88" y="184" font-size="15" font-weight="700" fill="#1f2937">段落 / SECTION</text>
+    <text x="1112" y="184" text-anchor="end" font-size="14" fill="#6b7280">64 小节示例</text>
+
+    <rect x="64" y="204" width="134" height="82" rx="10" fill="#e5eef3" stroke="#356a8a"/>
+    <text x="131" y="241" text-anchor="middle" font-size="20" font-weight="700" fill="#356a8a">前奏</text>
+    <text x="131" y="267" text-anchor="middle" font-size="14" fill="#5b6470">8 小节</text>
+
+    <rect x="198" y="204" width="268" height="82" rx="10" fill="#efe7df" stroke="#c65d3b"/>
+    <text x="332" y="241" text-anchor="middle" font-size="20" font-weight="700" fill="#9f452b">主歌</text>
+    <text x="332" y="267" text-anchor="middle" font-size="14" fill="#6b7280">16 小节 · 叙事与留白</text>
+
+    <rect x="466" y="204" width="134" height="82" rx="10" fill="#f3ead6" stroke="#b7791f"/>
+    <text x="533" y="241" text-anchor="middle" font-size="20" font-weight="700" fill="#8a5a12">预副歌</text>
+    <text x="533" y="267" text-anchor="middle" font-size="14" fill="#6b7280">8 小节</text>
+
+    <rect x="600" y="204" width="268" height="82" rx="10" fill="#c65d3b"/>
+    <text x="734" y="241" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">副歌</text>
+    <text x="734" y="267" text-anchor="middle" font-size="14" fill="#fff1eb">16 小节 · 记忆点释放</text>
+
+    <rect x="868" y="204" width="134" height="82" rx="10" fill="#e6efe8" stroke="#3f7d5a"/>
+    <text x="935" y="241" text-anchor="middle" font-size="20" font-weight="700" fill="#3f7d5a">间奏</text>
+    <text x="935" y="267" text-anchor="middle" font-size="14" fill="#6b7280">8 小节</text>
+
+    <rect x="1002" y="204" width="134" height="82" rx="10" fill="#e5eef3" stroke="#356a8a"/>
+    <text x="1069" y="241" text-anchor="middle" font-size="20" font-weight="700" fill="#356a8a">尾奏</text>
+    <text x="1069" y="267" text-anchor="middle" font-size="14" fill="#6b7280">8 小节</text>
+
+    <g stroke="#d1d5db" stroke-width="2" stroke-dasharray="4 4">
+      <path d="M198 196 V306"/><path d="M466 196 V306"/><path d="M600 196 V306"/><path d="M868 196 V306"/><path d="M1002 196 V306"/>
+    </g>
+    <g fill="#1f2937">
+      <circle cx="198" cy="196" r="4"/><circle cx="466" cy="196" r="4"/><circle cx="600" cy="196" r="4"/><circle cx="868" cy="196" r="4"/><circle cx="1002" cy="196" r="4"/>
+    </g>
+    <text x="64" y="344" font-size="14" font-weight="700" fill="#1f2937">能量</text>
+    <path d="M134 374 H1136" stroke="#e5e7eb" stroke-width="2"/>
+    <path d="M134 370 L180 358 L198 360 L246 338 L310 328 L374 344 L432 336 L466 320 L500 302 L548 288 L600 266 L654 242 L734 234 L800 250 L868 258 L914 274 L968 288 L1002 304 L1068 332 L1136 348" fill="none" stroke="#c65d3b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#c65d3b">
+      <circle cx="198" cy="360" r="5"/><circle cx="466" cy="320" r="5"/><circle cx="600" cy="266" r="5"/><circle cx="734" cy="234" r="5"/><circle cx="868" cy="258" r="5"/><circle cx="1002" cy="304" r="5"/>
+    </g>
+    <text x="134" y="410" font-size="14" fill="#6b7280">建立</text>
+    <text x="466" y="410" font-size="14" fill="#6b7280">推进</text>
+    <text x="734" y="410" text-anchor="middle" font-size="14" font-weight="700" fill="#c65d3b">峰值</text>
+    <text x="1136" y="410" text-anchor="end" font-size="14" fill="#6b7280">收束</text>
+  </g>
+
+  <g font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    <rect x="64" y="478" width="200" height="148" rx="14" fill="#f2f7fa" stroke="#c4d9e4"/>
+    <text x="88" y="512" font-size="22" font-weight="700" fill="#356a8a">段落</text>
+    <text x="88" y="545" font-size="16" fill="#374151">先写顺序与功能</text>
+    <text x="88" y="575" font-size="15" fill="#6b7280">每段有明确任务</text>
+    <text x="88" y="601" font-size="14" fill="#356a8a">SECTION</text>
+
+    <rect x="282" y="478" width="200" height="148" rx="14" fill="#fdf6f2" stroke="#e8c5b7"/>
+    <text x="306" y="512" font-size="22" font-weight="700" fill="#c65d3b">小节</text>
+    <text x="306" y="545" font-size="16" fill="#374151">用 4 / 8 / 16 计数</text>
+    <text x="306" y="575" font-size="15" fill="#6b7280">对齐乐句，不硬切</text>
+    <text x="306" y="601" font-size="14" fill="#c65d3b">BARS</text>
+
+    <rect x="500" y="478" width="200" height="148" rx="14" fill="#fbf8ef" stroke="#e8d7ad"/>
+    <text x="524" y="512" font-size="22" font-weight="700" fill="#b7791f">进入</text>
+    <text x="524" y="545" font-size="16" fill="#374151">标出首个事件</text>
+    <text x="524" y="575" font-size="15" fill="#6b7280">人声 / 鼓 / 低音</text>
+    <text x="524" y="601" font-size="14" fill="#8a5a12">ENTRANCE</text>
+
+    <rect x="718" y="478" width="200" height="148" rx="14" fill="#f3f8f4" stroke="#c5dccd"/>
+    <text x="742" y="512" font-size="22" font-weight="700" fill="#3f7d5a">能量</text>
+    <text x="742" y="545" font-size="16" fill="#374151">画密度与力度曲线</text>
+    <text x="742" y="575" font-size="15" fill="#6b7280">峰值后要有回落</text>
+    <text x="742" y="601" font-size="14" fill="#3f7d5a">ENERGY</text>
+
+    <rect x="936" y="478" width="200" height="148" rx="14" fill="#f5f3f8" stroke="#d7cfe2"/>
+    <text x="960" y="512" font-size="22" font-weight="700" fill="#76558f">接缝</text>
+    <text x="960" y="545" font-size="16" fill="#374151">逐段试听连接处</text>
+    <text x="960" y="575" font-size="15" fill="#6b7280">查尾音、情绪、音色</text>
+    <text x="960" y="601" font-size="14" fill="#76558f">SEAM</text>
+  </g>
+  <text x="64" y="684" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#6b7280">midicn 自绘示意图 · 结构控制既写段落，也写段落之间的过渡逻辑</text>
+</svg>

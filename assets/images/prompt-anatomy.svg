@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">提示词解剖</title><desc id="desc">用途、曲风、配器、速度、结构、人声、制作和排除项组成提示词，生成后按结构、歌词、音质和可编辑性验收。</desc>
+  <rect width="1200" height="720" fill="#f9f8f4"/><text x="64" y="70" font-family="system-ui,sans-serif" font-size="34" font-weight="700" fill="#1f2937">提示词不是形容词堆，而是一份制作说明</text><text x="64" y="108" font-family="system-ui,sans-serif" font-size="18" fill="#5b6470">Prompt anatomy</text>
+  <g font-family="system-ui,sans-serif" font-size="17" font-weight="700" text-anchor="middle">
+    <rect x="64" y="160" width="250" height="110" rx="14" fill="#efe7df" stroke="#c65d3b" stroke-width="2"/><text x="189" y="205" fill="#9f452b">用途</text><text x="189" y="238" font-size="14" font-weight="400" fill="#4b5563">给谁听 · 用在哪</text>
+    <rect x="342" y="160" width="250" height="110" rx="14" fill="#e5eef3" stroke="#356a8a" stroke-width="2"/><text x="467" y="205" fill="#356a8a">曲风</text><text x="467" y="238" font-size="14" font-weight="400" fill="#4b5563">流派 · 年代 · 情绪</text>
+    <rect x="620" y="160" width="250" height="110" rx="14" fill="#e6efe8" stroke="#3f7d5a" stroke-width="2"/><text x="745" y="205" fill="#3f7d5a">配器</text><text x="745" y="238" font-size="14" font-weight="400" fill="#4b5563">主奏 · 节奏 · 音色</text>
+    <rect x="898" y="160" width="238" height="110" rx="14" fill="#f3ead6" stroke="#b7791f" stroke-width="2"/><text x="1017" y="205" fill="#8a5a12">速度</text><text x="1017" y="238" font-size="14" font-weight="400" fill="#4b5563">BPM · 调性 · 拍号</text>
+    <rect x="64" y="310" width="250" height="110" rx="14" fill="#e5eef3" stroke="#356a8a" stroke-width="2"/><text x="189" y="355" fill="#356a8a">结构</text><text x="189" y="388" font-size="14" font-weight="400" fill="#4b5563">段落 · 时长 · 动态</text>
+    <rect x="342" y="310" width="250" height="110" rx="14" fill="#efe7df" stroke="#c65d3b" stroke-width="2"/><text x="467" y="355" fill="#9f452b">人声</text><text x="467" y="388" font-size="14" font-weight="400" fill="#4b5563">语言 · 歌词 · 唱法</text>
+    <rect x="620" y="310" width="250" height="110" rx="14" fill="#e6efe8" stroke="#3f7d5a" stroke-width="2"/><text x="745" y="355" fill="#3f7d5a">制作</text><text x="745" y="388" font-size="14" font-weight="400" fill="#4b5563">空间 · 质感 · 混音</text>
+    <rect x="898" y="310" width="238" height="110" rx="14" fill="#f3ead6" stroke="#b7791f" stroke-width="2"/><text x="1017" y="355" fill="#8a5a12">排除</text><text x="1017" y="388" font-size="14" font-weight="400" fill="#4b5563">只写模型支持的条件</text>
+  </g>
+  <rect x="64" y="480" width="1072" height="120" rx="16" fill="#ffffff" stroke="#d8d3ca" stroke-width="2"/><text x="92" y="522" font-family="system-ui,sans-serif" font-size="22" font-weight="700" fill="#1f2937">生成后按四层验收</text><text x="92" y="562" font-family="system-ui,sans-serif" font-size="17" fill="#374151">结构是否成立 → 歌词是否唱对 → 音质是否可用 → 文件是否可编辑</text>
+  <text x="64" y="684" font-family="system-ui,sans-serif" font-size="14" fill="#6b7280">midicn 自绘示意图 · 方括号是变量标记，不是跨模型通用语法</text>
+</svg>

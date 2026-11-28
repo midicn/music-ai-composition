@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">AI 音乐成本地图：八个成本桶</title>
+  <desc id="desc">AI 音乐成本地图把生成、订阅、积分、返工、人工、硬件、维护和风险放在同一交付周期内核算，避免只看单次生成价格而遗漏隐性成本。</desc>
+  <rect width="1200" height="720" fill="#ffffff"/>
+  <rect x="64" y="42" width="8" height="66" rx="4" fill="#b7791f"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    <text x="92" y="74" font-size="34" font-weight="700" fill="#1f2937">AI 音乐成本地图：别只盯单次生成价</text>
+    <text x="92" y="108" font-size="18" fill="#5b6470">Eight cost buckets, measured over one deliverable cycle</text>
+
+    <text x="64" y="150" font-size="13" font-weight="700" letter-spacing="1.4" fill="#b7791f">计量与生产 / METERING &amp; PRODUCTION</text>
+    <line x1="470" y1="145" x2="1136" y2="145" stroke="#eadfc7"/>
+
+    <g>
+      <rect x="64" y="166" width="256" height="164" rx="14" fill="#fdf6f2" stroke="#e8c5b7"/>
+      <text x="86" y="192" font-size="12" font-weight="700" letter-spacing="1" fill="#c65d3b">01 / GENERATION</text>
+      <text x="86" y="230" font-size="26" font-weight="700" fill="#1f2937">生成</text>
+      <text x="86" y="260" font-size="15" fill="#4b5563">单次推理 / 渲染</text>
+      <text x="86" y="288" font-size="13" fill="#6b7280">记录时长、模型与输出数</text>
+      <text x="86" y="312" font-size="12" fill="#9f452b">按有效候选计，不按按钮次数计</text>
+    </g>
+    <g>
+      <rect x="346" y="166" width="256" height="164" rx="14" fill="#f2f7fa" stroke="#c4d9e4"/>
+      <text x="368" y="192" font-size="12" font-weight="700" letter-spacing="1" fill="#356a8a">02 / SUBSCRIPTION</text>
+      <text x="368" y="230" font-size="26" font-weight="700" fill="#1f2937">订阅</text>
+      <text x="368" y="260" font-size="15" fill="#4b5563">固定月费 / 席位</text>
+      <text x="368" y="288" font-size="13" fill="#6b7280">按实际使用周期摊销</text>
+      <text x="368" y="312" font-size="12" fill="#356a8a">闲置额度也是已支付成本</text>
+    </g>
+    <g>
+      <rect x="628" y="166" width="256" height="164" rx="14" fill="#fbf8ef" stroke="#e8d7ad"/>
+      <text x="650" y="192" font-size="12" font-weight="700" letter-spacing="1" fill="#b7791f">03 / CREDITS</text>
+      <text x="650" y="230" font-size="26" font-weight="700" fill="#1f2937">积分</text>
+      <text x="650" y="260" font-size="15" fill="#4b5563">预购额度 / 兑换率</text>
+      <text x="650" y="288" font-size="13" fill="#6b7280">统一换算成金额再比较</text>
+      <text x="650" y="312" font-size="12" fill="#8a5a12">检查有效期、退款与超额规则</text>
+    </g>
+    <g>
+      <rect x="910" y="166" width="226" height="164" rx="14" fill="#f4f5f7" stroke="#d8dce2"/>
+      <text x="932" y="192" font-size="12" font-weight="700" letter-spacing="1" fill="#5b6470">04 / REWORK</text>
+      <text x="932" y="230" font-size="26" font-weight="700" fill="#1f2937">返工</text>
+      <text x="932" y="260" font-size="15" fill="#4b5563">重试 / 改稿 / 重导出</text>
+      <text x="932" y="288" font-size="13" fill="#6b7280">失败候选也消耗资源</text>
+      <text x="932" y="312" font-size="12" fill="#5b6470">记录返工率与主要原因</text>
+    </g>
+
+    <path d="M320 248 H346 M602 248 H628 M884 248 H910" stroke="#9ca3af" stroke-width="2" fill="none"/>
+    <path d="M338 242 L346 248 L338 254 M620 242 L628 248 L620 254 M902 242 L910 248 L902 254" stroke="#9ca3af" stroke-width="2" fill="none"/>
+
+    <text x="64" y="374" font-size="13" font-weight="700" letter-spacing="1.4" fill="#3f7d5a">交付与运营 / DELIVERY &amp; OPERATIONS</text>
+    <line x1="452" y1="369" x2="1136" y2="369" stroke="#d7e4da"/>
+
+    <g>
+      <rect x="64" y="390" width="256" height="164" rx="14" fill="#fdf6f2" stroke="#e8c5b7"/>
+      <text x="86" y="416" font-size="12" font-weight="700" letter-spacing="1" fill="#c65d3b">05 / LABOR</text>
+      <text x="86" y="454" font-size="26" font-weight="700" fill="#1f2937">人工</text>
+      <text x="86" y="484" font-size="15" fill="#4b5563">筛选 / 编辑 / 审听</text>
+      <text x="86" y="512" font-size="13" fill="#6b7280">按实际计时，而非粗略估算</text>
+      <text x="86" y="536" font-size="12" fill="#9f452b">包含沟通、验收与版本管理</text>
+    </g>
+    <g>
+      <rect x="346" y="390" width="256" height="164" rx="14" fill="#f2f7fa" stroke="#c4d9e4"/>
+      <text x="368" y="416" font-size="12" font-weight="700" letter-spacing="1" fill="#356a8a">06 / HARDWARE</text>
+      <text x="368" y="454" font-size="26" font-weight="700" fill="#1f2937">硬件</text>
+      <text x="368" y="484" font-size="15" fill="#4b5563">GPU / 内存 / 存储</text>
+      <text x="368" y="512" font-size="13" fill="#6b7280">采购、折旧、电力与散热</text>
+      <text x="368" y="536" font-size="12" fill="#356a8a">按同一交付周期分摊</text>
+    </g>
+    <g>
+      <rect x="628" y="390" width="256" height="164" rx="14" fill="#f3f8f4" stroke="#c5dccd"/>
+      <text x="650" y="416" font-size="12" font-weight="700" letter-spacing="1" fill="#3f7d5a">07 / MAINTENANCE</text>
+      <text x="650" y="454" font-size="26" font-weight="700" fill="#1f2937">维护</text>
+      <text x="650" y="484" font-size="15" fill="#4b5563">更新 / 备份 / 支持</text>
+      <text x="650" y="512" font-size="13" fill="#6b7280">环境重建与故障恢复也计入</text>
+      <text x="650" y="536" font-size="12" fill="#3f7d5a">固定成本不等于免费成本</text>
+    </g>
+    <g>
+      <rect x="910" y="390" width="226" height="164" rx="14" fill="#fbf8ef" stroke="#e8d7ad"/>
+      <text x="932" y="416" font-size="12" font-weight="700" letter-spacing="1" fill="#b7791f">08 / RISK</text>
+      <text x="932" y="454" font-size="26" font-weight="700" fill="#1f2937">风险</text>
+      <text x="932" y="484" font-size="15" fill="#4b5563">许可 / 隐私 / 宕机</text>
+      <text x="932" y="512" font-size="13" fill="#6b7280">预留整改与停机余量</text>
+      <text x="932" y="536" font-size="12" fill="#8a5a12">用概率 × 影响单独评估</text>
+    </g>
+
+    <path d="M320 472 H346 M602 472 H628 M884 472 H910" stroke="#9ca3af" stroke-width="2" fill="none"/>
+    <path d="M338 466 L346 472 L338 478 M620 466 L628 472 L620 478 M902 466 L910 472 L902 478" stroke="#9ca3af" stroke-width="2" fill="none"/>
+
+    <rect x="64" y="584" width="1072" height="64" rx="14" fill="#1f2937"/>
+    <text x="88" y="612" font-size="13" font-weight="700" letter-spacing="1.2" fill="#d8c7a4">单次可交付总成本 / TOTAL COST PER DELIVERABLE</text>
+    <text x="88" y="635" font-size="16" font-weight="600" fill="#ffffff">生成 + 订阅 + 积分 + 返工 + 人工 + 硬件 + 维护 + 风险</text>
+    <rect x="919" y="600" width="193" height="32" rx="16" fill="#b7791f"/>
+    <text x="1015" y="621" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">先统一周期与单位</text>
+
+    <text x="64" y="684" font-size="14" fill="#6b7280">midicn 自绘示意图 · 金额与积分分开记录，汇总时避免重复计算；风险余量单列</text>
+  </g>
+</svg>

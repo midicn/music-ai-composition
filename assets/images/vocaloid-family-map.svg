@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">歌声合成三条路线</title>
+  <desc id="desc">比较语音驱动克隆、歌声库角色和通用文本到歌声三条路线在输入、可控性、署名与风险上的差异。</desc>
+  <rect width="1200" height="720" fill="#f9f8f4"/>
+  <text x="64" y="70" font-family="system-ui, sans-serif" font-size="34" font-weight="700" fill="#1f2937">会唱歌不等于会合成：先看输入是什么</text>
+  <text x="64" y="108" font-family="system-ui, sans-serif" font-size="18" fill="#5b6470">Voice synthesis family map</text>
+  <g font-family="system-ui, sans-serif">
+    <rect x="64" y="160" width="340" height="400" rx="12" fill="#e8eef7" stroke="#5b7ba8" stroke-width="2"/>
+    <text x="234" y="204" text-anchor="middle" font-size="21" font-weight="700" fill="#24436b">语音驱动克隆</text>
+    <text x="92" y="252" font-size="17" fill="#40577a">输入：本人语音样本</text>
+    <text x="92" y="294" font-size="17" fill="#40577a">控制：音色接近本人</text>
+    <text x="92" y="336" font-size="17" fill="#40577a">署名：须有本人授权</text>
+    <text x="92" y="378" font-size="17" fill="#40577a">风险：同意与冒用</text>
+    <text x="92" y="434" font-size="17" fill="#40577a">适合：旁白、口播、试唱</text>
+
+    <rect x="430" y="160" width="340" height="400" rx="12" fill="#e6f2ea" stroke="#4a8a68" stroke-width="2"/>
+    <text x="600" y="204" text-anchor="middle" font-size="21" font-weight="700" fill="#2c6346">歌声库角色</text>
+    <text x="458" y="252" font-size="17" fill="#3d7156">输入：音符、歌词、角色</text>
+    <text x="458" y="294" font-size="17" fill="#3d7156">控制：音高与节奏精确</text>
+    <text x="458" y="336" font-size="17" fill="#3d7156">署名：按角色许可标注</text>
+    <text x="458" y="378" font-size="17" fill="#3d7156">风险：角色使用范围</text>
+    <text x="458" y="434" font-size="17" fill="#3d7156">适合：可编辑的旋律线</text>
+
+    <rect x="796" y="160" width="340" height="400" rx="12" fill="#f4e9d7" stroke="#b98a3c" stroke-width="2"/>
+    <text x="966" y="204" text-anchor="middle" font-size="21" font-weight="700" fill="#7c5417">通用文本到歌声</text>
+    <text x="824" y="252" font-size="17" fill="#7c5417">输入：文字或风格描述</text>
+    <text x="824" y="294" font-size="17" fill="#7c5417">控制：整体风格为主</text>
+    <text x="824" y="336" font-size="17" fill="#7c5417">署名：按服务条款核验</text>
+    <text x="824" y="378" font-size="17" fill="#7c5417">风险：咬字与版本漂移</text>
+    <text x="824" y="434" font-size="17" fill="#7c5417">适合：快速试听与草稿</text>
+  </g>
+  <rect x="64" y="596" width="1072" height="58" rx="12" fill="#f4d7d0" stroke="#b65a3a" stroke-width="2"/>
+  <text x="88" y="634" font-family="system-ui, sans-serif" font-size="19" font-weight="700" fill="#8f3d24">同一首歌可以混用路线；每种声音都要单独记录授权与版本。</text>
+  <text x="64" y="684" font-family="system-ui, sans-serif" font-size="14" fill="#6b7280">自绘示意图：不推荐具体品牌，版本与许可须按官方当前资料核验。</text>
+</svg>

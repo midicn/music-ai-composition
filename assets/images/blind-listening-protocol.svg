@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">盲听测试流程</title>
+  <desc id="desc">等电平样本经过去标识和随机排序后由评分人独立打分，揭盲后检查一致性，再形成结论并归档。</desc>
+  <rect width="1200" height="720" fill="#f9f8f4"/>
+  <text x="64" y="70" font-family="system-ui, sans-serif" font-size="34" font-weight="700" fill="#1f2937">盲听不是听不出来，而是先去掉名字和预期</text>
+  <text x="64" y="108" font-family="system-ui, sans-serif" font-size="18" fill="#5b6470">Blind listening protocol for generated music</text>
+  <g font-family="system-ui, sans-serif">
+    <rect x="64" y="160" width="220" height="120" rx="12" fill="#e8eef7" stroke="#5b7ba8" stroke-width="2"/>
+    <text x="174" y="200" text-anchor="middle" font-size="22" font-weight="700" fill="#24436b">1 准备样本</text>
+    <text x="174" y="234" text-anchor="middle" font-size="16" fill="#40577a">同响度、同长度</text>
+    <text x="174" y="260" text-anchor="middle" font-size="16" fill="#40577a">只留音频文件</text>
+    <rect x="350" y="160" width="220" height="120" rx="12" fill="#e8eef7" stroke="#5b7ba8" stroke-width="2"/>
+    <text x="460" y="200" text-anchor="middle" font-size="22" font-weight="700" fill="#24436b">2 去标识</text>
+    <text x="460" y="234" text-anchor="middle" font-size="16" fill="#40577a">编号随机排序</text>
+    <text x="460" y="260" text-anchor="middle" font-size="16" fill="#40577a">评分人不知来源</text>
+    <rect x="636" y="160" width="220" height="120" rx="12" fill="#e8eef7" stroke="#5b7ba8" stroke-width="2"/>
+    <text x="746" y="200" text-anchor="middle" font-size="22" font-weight="700" fill="#24436b">3 独立打分</text>
+    <text x="746" y="234" text-anchor="middle" font-size="16" fill="#40577a">先听再写理由</text>
+    <text x="746" y="260" text-anchor="middle" font-size="16" fill="#40577a">不互相讨论</text>
+    <rect x="922" y="160" width="214" height="120" rx="12" fill="#e8eef7" stroke="#5b7ba8" stroke-width="2"/>
+    <text x="1029" y="200" text-anchor="middle" font-size="22" font-weight="700" fill="#24436b">4 揭盲</text>
+    <text x="1029" y="234" text-anchor="middle" font-size="16" fill="#40577a">核对一致性</text>
+    <text x="1029" y="260" text-anchor="middle" font-size="16" fill="#40577a">再讨论分歧</text>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#5b7ba8" stroke="#5b7ba8" stroke-width="3">
+    <path d="M284 220 L350 220" fill="none"/><path d="M570 220 L636 220" fill="none"/><path d="M856 220 L922 220" fill="none"/>
+  </g>
+  <rect x="64" y="356" width="1072" height="120" rx="12" fill="#f4e9d7" stroke="#b98a3c" stroke-width="2"/>
+  <text x="88" y="398" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#7c5417">5 记录与归档：样本编号、评分表、随机表、揭盲结果同批保存</text>
+  <text x="88" y="436" font-family="system-ui, sans-serif" font-size="17" fill="#7c5417">事后无法复现顺序，就无法判断某一轮修改是否真的更好。</text>
+  <rect x="64" y="512" width="1072" height="128" rx="12" fill="#f4d7d0" stroke="#b65a3a" stroke-width="2"/>
+  <text x="88" y="554" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#8f3d24">常见失效：响度不同、文件名泄露、同一人既生成又评分</text>
+  <text x="88" y="592" font-family="system-ui, sans-serif" font-size="17" fill="#8f3d24">响度差会伪装成音质差；知道来源会改变判断；自评难以发现自己的偏好。</text>
+  <text x="64" y="684" font-family="system-ui, sans-serif" font-size="14" fill="#6b7280">自绘示意图：本图描述测试流程，不代表任何模型或平台的功能。</text>
+</svg>

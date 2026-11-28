@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">零基础 AI 歌曲 Demo 学习路径</title>
+  <desc id="desc">从需求、提示、生成、筛选到编辑和交付的六步学习路径，每一步都有产出物和验收点。</desc>
+  <rect width="1200" height="720" fill="#f9f8f4"/>
+  <text x="64" y="70" font-family="system-ui, sans-serif" font-size="34" font-weight="700" fill="#1f2937">从零做出第一首 AI 歌曲 Demo</text>
+  <text x="64" y="108" font-family="system-ui, sans-serif" font-size="18" fill="#5b6470">Six steps, six checkable outputs</text>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <rect x="64" y="170" width="330" height="150" rx="18" fill="#efe7df" stroke="#c65d3b" stroke-width="2"/>
+    <text x="229" y="208" font-size="15" font-weight="700" fill="#9f452b">STEP 01</text>
+    <text x="229" y="246" font-size="23" font-weight="700" fill="#1f2937">写清 Brief</text>
+    <text x="229" y="282" font-size="16" fill="#4b5563">产出：用途、段落、交付、验收</text>
+    <rect x="435" y="170" width="330" height="150" rx="18" fill="#e5eef3" stroke="#356a8a" stroke-width="2"/>
+    <text x="600" y="208" font-size="15" font-weight="700" fill="#356a8a">STEP 02</text>
+    <text x="600" y="246" font-size="23" font-weight="700" fill="#1f2937">搭建提示</text>
+    <text x="600" y="282" font-size="16" fill="#4b5563">产出：风格、歌词、结构、变量</text>
+    <rect x="806" y="170" width="330" height="150" rx="18" fill="#e6efe8" stroke="#3f7d5a" stroke-width="2"/>
+    <text x="971" y="208" font-size="15" font-weight="700" fill="#3f7d5a">STEP 03</text>
+    <text x="971" y="246" font-size="23" font-weight="700" fill="#1f2937">生成候选</text>
+    <text x="971" y="282" font-size="16" fill="#4b5563">产出：至少两版可追溯音频</text>
+    <rect x="64" y="390" width="330" height="150" rx="18" fill="#e5eef3" stroke="#356a8a" stroke-width="2"/>
+    <text x="229" y="428" font-size="15" font-weight="700" fill="#356a8a">STEP 04</text>
+    <text x="229" y="466" font-size="23" font-weight="700" fill="#1f2937">盲听筛选</text>
+    <text x="229" y="502" font-size="16" fill="#4b5563">产出：评分、时间点、选中版</text>
+    <rect x="435" y="390" width="330" height="150" rx="18" fill="#f3ead6" stroke="#b7791f" stroke-width="2"/>
+    <text x="600" y="428" font-size="15" font-weight="700" fill="#8a5a12">STEP 05</text>
+    <text x="600" y="466" font-size="23" font-weight="700" fill="#1f2937">编辑与复查</text>
+    <text x="600" y="502" font-size="16" fill="#4b5563">产出：结构、歌词、接缝修正</text>
+    <rect x="806" y="390" width="330" height="150" rx="18" fill="#e6efe8" stroke="#3f7d5a" stroke-width="2"/>
+    <text x="971" y="428" font-size="15" font-weight="700" fill="#3f7d5a">STEP 06</text>
+    <text x="971" y="466" font-size="23" font-weight="700" fill="#1f2937">交付与归档</text>
+    <text x="971" y="502" font-size="16" fill="#4b5563">产出：Demo、记录、权利清单</text>
+  </g>
+  <g stroke="#9ca3af" stroke-width="2" fill="none"><path d="M394 245 H435"/><path d="M765 245 H806"/><path d="M971 320 V355 H229 V390"/><path d="M394 465 H435"/><path d="M765 465 H806"/></g>
+  <rect x="64" y="590" width="1072" height="64" rx="12" fill="#eef1f3"/>
+  <text x="88" y="628" font-family="system-ui, sans-serif" font-size="17" fill="#374151">每一轮只改一个变量；先确认能用、能改、权利清楚，再追求“更好听”。</text>
+  <text x="64" y="692" font-family="system-ui, sans-serif" font-size="14" fill="#6b7280">midicn 自绘学习路径图 · 具体工具与模型按项目当日条件核对</text>
+</svg>

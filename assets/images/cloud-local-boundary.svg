@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">云端与本地边界：六项核对</title>
+  <desc id="desc">云端与本地路线按数据去向、保留、训练、跨境、硬件和成本六项逐行比较；敏感数据优先本地，硬件投入与云服务费用按同一交付周期核算。</desc>
+  <rect width="1200" height="720" fill="#ffffff"/>
+  <rect x="64" y="42" width="8" height="66" rx="4" fill="#c65d3b"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    <text x="92" y="74" font-size="34" font-weight="700" fill="#1f2937">云端与本地边界：先问六个问题</text>
+    <text x="92" y="108" font-size="18" fill="#5b6470">Where data goes, how long it stays and what the route really costs</text>
+
+    <rect x="434" y="138" width="332" height="42" rx="21" fill="#f8faf9" stroke="#d7e4da"/>
+    <circle cx="458" cy="159" r="5" fill="#3f7d5a"/>
+    <text x="476" y="165" font-size="16" font-weight="600" fill="#1f2937">输入：敏感数据 + 使用需求</text>
+    <g stroke="#9ca3af" stroke-width="2" fill="none">
+      <path d="M434 159 H284 V194 M766 159 H916 V194"/>
+      <path d="M278 188 L284 196 L290 188 M910 188 L916 196 L922 188"/>
+    </g>
+
+    <rect x="64" y="202" width="440" height="56" rx="14" fill="#f2f7fa" stroke="#c4d9e4"/>
+    <g transform="translate(86 218)" fill="none" stroke="#356a8a" stroke-width="2">
+      <path d="M7 20 A9 9 0 0 1 8 3 A13 13 0 0 1 33 7 A8 8 0 0 1 32 20 Z M12 26 H27"/>
+    </g>
+    <text x="140" y="226" font-size="23" font-weight="700" fill="#356a8a">云端</text>
+    <text x="140" y="247" font-size="13" fill="#5b6470">CLOUD / MANAGED SERVICE</text>
+
+    <rect x="696" y="202" width="440" height="56" rx="14" fill="#f3f8f4" stroke="#c5dccd"/>
+    <g transform="translate(718 216)" fill="none" stroke="#3f7d5a" stroke-width="2">
+      <rect x="0" y="3" width="34" height="24" rx="3"/><path d="M12 27 V31 M22 27 V31 M7 31 H27 M7 10 H27 M17 10 V20"/>
+    </g>
+    <text x="772" y="226" font-size="23" font-weight="700" fill="#3f7d5a">本地</text>
+    <text x="772" y="247" font-size="13" fill="#5b6470">LOCAL / PRIVATE RUNTIME</text>
+
+    <line x1="600" y1="202" x2="600" y2="650" stroke="#c65d3b" stroke-width="2" stroke-dasharray="6 6"/>
+    <rect x="557" y="272" width="86" height="26" rx="13" fill="#ffffff" stroke="#e8c5b7"/>
+    <text x="600" y="290" text-anchor="middle" font-size="12" font-weight="700" fill="#c65d3b">数据边界</text>
+
+    <g>
+      <rect x="64" y="276" width="440" height="54" rx="10" fill="#f8fbfd" stroke="#dbe5eb"/>
+      <text x="84" y="299" font-size="15" font-weight="600" fill="#1f2937">服务商区域、日志与子处理者</text>
+      <text x="84" y="319" font-size="12" fill="#6b7280">需定位实际接收与存储方</text>
+      <rect x="516" y="276" width="168" height="54" rx="10" fill="#ffffff"/>
+      <text x="534" y="298" font-size="12" font-weight="700" fill="#c65d3b">01 / 数据去向</text>
+      <text x="534" y="318" font-size="11" fill="#6b7280">DATA DESTINATION</text>
+      <rect x="696" y="276" width="440" height="54" rx="10" fill="#f8fbf9" stroke="#d7e4da"/>
+      <text x="716" y="299" font-size="15" font-weight="600" fill="#1f2937">本机或私有存储，路径可审计</text>
+      <text x="716" y="319" font-size="12" fill="#6b7280">文件、缓存与临时目录分别管理</text>
+    </g>
+
+    <g>
+      <rect x="64" y="338" width="440" height="54" rx="10" fill="#f8fbfd" stroke="#dbe5eb"/>
+      <text x="84" y="361" font-size="15" font-weight="600" fill="#1f2937">按服务商政策、套餐与条款保留</text>
+      <text x="84" y="381" font-size="12" fill="#6b7280">删除入口不等于备份立即清除</text>
+      <rect x="516" y="338" width="168" height="54" rx="10" fill="#ffffff"/>
+      <text x="534" y="360" font-size="12" font-weight="700" fill="#c65d3b">02 / 保留</text>
+      <text x="534" y="380" font-size="11" fill="#6b7280">RETENTION</text>
+      <rect x="696" y="338" width="440" height="54" rx="10" fill="#f8fbf9" stroke="#d7e4da"/>
+      <text x="716" y="361" font-size="15" font-weight="600" fill="#1f2937">自设保留期，到期删除并验证</text>
+      <text x="716" y="381" font-size="12" fill="#6b7280">同时清理缓存、备份与同步副本</text>
+    </g>
+
+    <g>
+      <rect x="64" y="400" width="440" height="54" rx="10" fill="#f8fbfd" stroke="#dbe5eb"/>
+      <text x="84" y="423" font-size="15" font-weight="600" fill="#1f2937">核对默认设置、Opt-in 与训练条款</text>
+      <text x="84" y="443" font-size="12" fill="#6b7280">“不训练”需有明确政策或合同支持</text>
+      <rect x="516" y="400" width="168" height="54" rx="10" fill="#ffffff"/>
+      <text x="534" y="422" font-size="12" font-weight="700" fill="#c65d3b">03 / 训练</text>
+      <text x="534" y="442" font-size="11" fill="#6b7280">TRAINING USE</text>
+      <rect x="696" y="400" width="440" height="54" rx="10" fill="#f8fbf9" stroke="#d7e4da"/>
+      <text x="716" y="423" font-size="15" font-weight="600" fill="#1f2937">无上传即无远端训练；本地记录另管</text>
+      <text x="716" y="443" font-size="12" fill="#6b7280">本地工具仍可能保存会话或遥测</text>
+    </g>
+
+    <g>
+      <rect x="64" y="462" width="440" height="54" rx="10" fill="#f8fbfd" stroke="#dbe5eb"/>
+      <text x="84" y="485" font-size="15" font-weight="600" fill="#1f2937">确认区域、备份与跨境传输路径</text>
+      <text x="84" y="505" font-size="12" fill="#6b7280">账号地区与数据处理地区可能不同</text>
+      <rect x="516" y="462" width="168" height="54" rx="10" fill="#ffffff"/>
+      <text x="534" y="484" font-size="12" font-weight="700" fill="#c65d3b">04 / 跨境</text>
+      <text x="534" y="504" font-size="11" fill="#6b7280">CROSS-BORDER</text>
+      <rect x="696" y="462" width="440" height="54" rx="10" fill="#f8fbf9" stroke="#d7e4da"/>
+      <text x="716" y="485" font-size="15" font-weight="600" fill="#1f2937">断开外网可消除远端传输路径</text>
+      <text x="716" y="505" font-size="12" fill="#6b7280">更新、同步与远程支持也需单独核对</text>
+    </g>
+
+    <g>
+      <rect x="64" y="524" width="440" height="54" rx="10" fill="#f8fbfd" stroke="#dbe5eb"/>
+      <text x="84" y="547" font-size="15" font-weight="600" fill="#1f2937">免购 GPU；受配额、网络与可用性影响</text>
+      <text x="84" y="567" font-size="12" fill="#6b7280">高峰期可能需要排队或降级</text>
+      <rect x="516" y="524" width="168" height="54" rx="10" fill="#ffffff"/>
+      <text x="534" y="546" font-size="12" font-weight="700" fill="#c65d3b">05 / 硬件</text>
+      <text x="534" y="566" font-size="11" fill="#6b7280">HARDWARE</text>
+      <rect x="696" y="524" width="440" height="54" rx="10" fill="#f8fbf9" stroke="#d7e4da"/>
+      <text x="716" y="547" font-size="15" font-weight="600" fill="#1f2937">承担 GPU、内存与存储投入</text>
+      <text x="716" y="567" font-size="12" fill="#6b7280">按模型精度与并发规模测算</text>
+    </g>
+
+    <g>
+      <rect x="64" y="586" width="440" height="54" rx="10" fill="#f8fbfd" stroke="#dbe5eb"/>
+      <text x="84" y="609" font-size="15" font-weight="600" fill="#1f2937">按生成、订阅或积分计费</text>
+      <text x="84" y="629" font-size="12" fill="#6b7280">把重试、导出与超额用量计入总价</text>
+      <rect x="516" y="586" width="168" height="54" rx="10" fill="#ffffff"/>
+      <text x="534" y="608" font-size="12" font-weight="700" fill="#c65d3b">06 / 成本</text>
+      <text x="534" y="628" font-size="11" fill="#6b7280">TOTAL COST</text>
+      <rect x="696" y="586" width="440" height="54" rx="10" fill="#f8fbf9" stroke="#d7e4da"/>
+      <text x="716" y="609" font-size="15" font-weight="600" fill="#1f2937">前期采购 + 电力 + 维护</text>
+      <text x="716" y="629" font-size="12" fill="#6b7280">按同一交付周期摊销，而非只比单价</text>
+    </g>
+
+    <text x="64" y="674" font-size="14" fill="#4b5563">默认建议：敏感数据优先本地；隐私、硬件与费用必须在同一交付周期内比较。</text>
+    <text x="64" y="698" font-size="12" fill="#6b7280">midicn 自绘示意图 · 服务商政策、数据处理区域与许可条款需按当前版本核对</text>
+  </g>
+</svg>

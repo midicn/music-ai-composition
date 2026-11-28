@@ -6,33 +6,67 @@ title: "反向提示"
 title_en: "Negative Prompts"
 summary: "说清不要什么，往往比反复强调要什么更有效。"
 summary_en: "Saying what you do not want often works better than repeating what you do."
-level: "standard"
+level: "core"
 tags: ["反向提示", "排除项", "生成", "控制"]
 tags_en: ["negative prompt", "exclusions", "generation", "control"]
 alias: ["反向提示", "排除项", "negative prompt"]
 order: 5
 links: ["[[glossary:timbre]]", "[[glossary:tempo]]", "[[glossary:daw]]"]
-instances: ["groove-000000", "cyberhymnal-000003", "thesession-022200"]
-sources: ["反向条件在生成模型中的实现，参考公开模型说明。", "排除项与正面描述的关系；创作实践惯例是主要依据。"]
-updated: "2026-11-03"
+instances:
+  - abcmisc-000000 | 作为单声部参照素材，用它模拟目标编制的正向描述，在副本上做有无排除项的对照，检验排除是否误伤主旋律。
+  - abcmisc-000001 | 含装饰与节奏变化，适合检查排除某项时是否连带损失想保留的质感或装饰音，作为流程对照而非模型输出。
+  - abcmisc-000002 | 结构较完整，适合做多轮对照并记录排除项前后的差异，用来练习一次只改一项的归因方法。
+sources:
+  - https://arxiv.org/abs/1706.03825
+  - https://huggingface.co/docs/diffusers/main/en/using-diffusers/conditional_image_generation
+updated: "2026-11-28"
 ---
 
 ::: zh
-## 问题
+有些生成器提供独立的排除项或 negative prompt，有些只提供普通文本描述。本页不把现有 MIDI 当作排除成功的证据：这些曲目没有在生成器里应用反向提示，只能作为流程对照素材；判断只取自同一任务的对照生成与下面这些可核查的步骤。
 
-有些生成器提供独立的排除项或 negative prompt，有些只提供普通文本描述。先确认当前模型是否支持负面条件；在普通提示里写“不带鼓”不等于调用独立的负面条件通道。效果应通过同一任务的对照生成来检查，不能保证加了排除项就一定生效。
+## 问题：先确认模型支持什么
 
-## 怎么写
+先确认当前模型是否支持负面条件；在普通提示里写"不带鼓"不等于调用独立的负面条件通道。效果应通过同一任务的对照生成来检查，不能保证加了排除项就一定生效。本页的 C1 曲目只用于流程对照，不是 AI 模型输出，也不能证明排除电子鼓机或人声成功。
+
+## 读者前提与学习目标
+
+前提：你能登录一个生成平台，找到它是否有独立排除字段，并能固定随机条件或保留多次输出。学完后你应能做到四件事：分清普通描述与独立负面通道；先写正向目标再列排除项；一次只改一项并保留前后输出；在没有排除功能时用正向编制与筛选完成控制。
+
+## 机制：正向描述与排除项
 
 先把目标写成明确的正向描述，再列当前界面支持的排除项。一次改变一项，避免把音色、配器和空间要求同时混在一起。保留修改前后的提示与输出，检查排除鼓组时是否也损失了想保留的打击质感；不需要给所有模型规定固定的排除项数量。
 
-## 做法
+## 可执行步骤
 
-若没有专门排除功能，可以试写“独奏钢琴、无伴奏”等正向编制说明，并把不符合要求的候选剔除。不要不断加强同一句否定而忽略结果；必要时用剪辑、分离或重新演奏完成控制，但这些后续处理也须验证音质与许可。
+1. 查能力：确认平台是否有独立排除字段；没有就把它记为普通文本描述，不假设负面通道存在。
+2. 写正向：先把目标写成明确的正向描述，例如编制与风格。
+3. 加排除：只列当前界面支持的排除项，一次加一项。
+4. 做对照：固定正向描述、模型和其他参数，分别生成无排除项与有排除项的候选。
+5. 看误伤：记录目标元素是否减少、是否误伤其他声部；若平台不能固定随机过程，多取几次结果再判断。
+6. 换路线：没有专门排除功能时，试写"独奏钢琴、无伴奏"等正向编制说明，剔除不合格候选；必要时用剪辑、分离或重新演奏完成控制，并验证音质与许可。
 
-## 听什么
+## 图示：提示排错四层法
 
-保留相同正向描述、模型和其他参数，分别生成无排除项与有排除项的候选，记录目标元素是否减少、是否误伤其他声部。如果平台不能固定随机过程，应多取几次结果再判断。现有 MIDI 文件没有在生成器里应用反向提示，不能拿它证明排除电子鼓机或人声成功。
+```image
+{"src":"assets/images/prompt-debugging.svg","alt":"提示排错按输入、约束、模型、随机四层排查，先检查输入有效性，再排查约束冲突，随后核对模型能力，最后用固定随机条件做对照。","alt_en":"Prompt debugging proceeds through input, constraints, model and randomness: validate inputs, resolve conflicting instructions, check model capability and run controlled comparisons.","caption":"自绘示意图：逐层定位问题，记录模型版本与参数，避免凭感觉反复修改。","caption_en":"Original diagram: isolate faults layer by layer and record model versions and parameters instead of revising by intuition.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
+```
+
+排除项失效时按输入、约束、模型、随机四层排查：先确认输入有效，再查排除项是否与正面词冲突，再核对模型是否支持负面条件，最后用固定随机条件做对照。
+
+## 具体案例：一次对照
+
+在 C1 曲目 abcmisc-000000 的正向描述上做对照，只改"有无排除项"这一件事，其余参数保持不动。下表是教学用的记录模板，结论以本人对照结果为准。
+
+| 轮次 | 正向描述 | 排除项 | 观察点 |
+|---|---|---|---|
+| 1 | 保持相同 | 无 | 记录基线编制 |
+| 2 | 保持相同 | 只排除鼓组 | 鼓组是否减少，旋律是否受损 |
+| 3 | 保持相同 | 只排除人声 | 人声是否减少，伴奏是否受损 |
+
+若第 2、3 轮都出现其他声部受损，说明排除项不精确或模型不支持，应改用正向编制与筛选，而不是继续加强否定句。
+
+## 听辨素材
 
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","C5","G4","E4","C4","G3"],"label":"单件乐器参照","label_en":"Single-instrument reference","hint":"这里只播放预设乐器，没有运行正向或反向提示。排除条件是否有效需要比较生成器的真实输出。","hint_en":"This plays a preset instrument without running positive or negative prompts. Evaluate exclusions using actual generator outputs."}
@@ -40,24 +74,52 @@ updated: "2026-11-03"
 :::
 
 ::: en
-## The problem
+Some generators offer a separate exclusion or negative-prompt field; others accept ordinary descriptive text only. This page does not treat the existing MIDI as proof of a successful exclusion: those tracks were not generated with negative prompts and serve only as workflow comparison material. The judgement rests on controlled generations of the same task and the checkable steps below.
 
-Some generators provide a separate exclusion or negative-prompt field; others accept ordinary descriptive text only. Confirm what the current model supports. Writing no drums in a normal prompt is not the same as using a dedicated negative-conditioning channel. Test controlled generations rather than assuming exclusions must work.
+## The problem: confirm what the model supports
 
-## How to write them
+Confirm what the current model supports. Writing no drums in a normal prompt is not the same as using a dedicated negative-conditioning channel. Test controlled generations rather than assuming exclusions must work. The C1 tracks here are workflow comparisons, not AI model outputs, and cannot demonstrate successful exclusion of drum machines or vocals.
+
+## Prerequisites and learning goals
+
+You can log into a generation platform, find out whether it has a separate exclusion field, and either fix the random condition or keep several outputs. By the end you should be able to tell ordinary description from a dedicated negative channel; write a positive target before listing exclusions; change one item at a time with before-and-after outputs; and fall back to positive instrumentation and filtering when no exclusion feature exists.
+
+## The mechanism: positive targets and exclusions
 
 Start with a clear positive target, then use exclusions supported by the interface. Change one condition at a time rather than mixing timbre, instrumentation and space at once. Keep prompts and outputs before and after, checking whether removing drums also removes a wanted percussive texture. One fixed exclusion count does not suit every model.
 
-## Practice
+## Executable steps
 
-Without a dedicated exclusion feature, try a positive arrangement description such as solo piano, unaccompanied, and reject unsuitable candidates. Do not keep intensifying one negative phrase without examining the result. Editing, separation or a new performance may provide control, but those later steps also need quality and permission checks.
+1. Check capability: confirm whether the platform has a separate exclusion field; if not, record it as ordinary text and do not assume a negative channel exists.
+2. Write positive: state the target clearly first, for example ensemble and style.
+3. Add exclusions: list only exclusions the interface supports, one at a time.
+4. Run a comparison: keep the positive description, model and settings fixed, then generate with and without exclusions.
+5. Watch for collateral: record whether the target decreases and whether other parts suffer; if randomness cannot be fixed, compare several samples.
+6. Change route: without a dedicated feature, try a positive arrangement description such as solo piano, unaccompanied, and reject unsuitable candidates; editing, separation or a new performance may help, but verify quality and permission.
 
-## What to listen for
+## Diagram: four-layer prompt debugging
 
-Keep the positive description, model and other settings fixed, then generate candidates with and without exclusions. Record whether the target element decreases and whether other parts suffer. If randomness cannot be fixed, compare several samples. The existing MIDI files have not been generated with negative prompts and cannot demonstrate successful exclusion of drum machines or vocals.
+```image
+{"src":"assets/images/prompt-debugging.svg","alt":"提示排错按输入、约束、模型、随机四层排查，先检查输入有效性，再排查约束冲突，随后核对模型能力，最后用固定随机条件做对照。","alt_en":"Prompt debugging proceeds through input, constraints, model and randomness: validate inputs, resolve conflicting instructions, check model capability and run controlled comparisons.","caption":"自绘示意图：逐层定位问题，记录模型版本与参数，避免凭感觉反复修改。","caption_en":"Original diagram: isolate faults layer by layer and record model versions and parameters instead of revising by intuition.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
+```
+
+When an exclusion fails, debug through input, constraints, model and randomness: validate the input, check exclusions against positive terms, confirm the model supports negative conditioning, then run a controlled comparison with fixed randomness.
+
+## Worked case: one controlled comparison
+
+Run a comparison on the positive description of C1 track abcmisc-000000, changing only the presence of exclusions and nothing else. The table below is a teaching record template; the verdict comes from your own comparison.
+
+| Round | Positive description | Exclusion | Watch point |
+|---|---|---|---|
+| 1 | Unchanged | None | Record baseline arrangement |
+| 2 | Unchanged | Drums only | Do drums drop, does melody suffer |
+| 3 | Unchanged | Vocals only | Do vocals drop, does accompaniment suffer |
+
+If rounds two and three both damage other parts, the exclusion is imprecise or the model lacks support; switch to positive instrumentation and filtering instead of intensifying the negative phrase.
+
+## Listening material
 
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","C5","G4","E4","C4","G3"],"label":"Single-instrument reference","label_en":"Single-instrument reference","hint":"This plays a preset instrument without running positive or negative prompts. Evaluate exclusions using actual generator outputs.","hint_en":"This plays a preset instrument without running positive or negative prompts. Evaluate exclusions using actual generator outputs."}
 ```
 :::
-

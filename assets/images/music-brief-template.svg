@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">AI 音乐 Brief 模板</title>
+  <desc id="desc">音乐需求简报包含用途、受众、时长、结构、声音、输入、交付和验收八项，先冻结需求，再生成候选并进行单变量迭代。</desc>
+  <rect width="1200" height="720" fill="#ffffff"/>
+  <rect x="64" y="42" width="8" height="66" rx="4" fill="#c65d3b"/>
+  <text x="92" y="74" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="34" font-weight="700" fill="#1f2937">AI 音乐 Brief：先把需求写完整</text>
+  <text x="92" y="108" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="18" fill="#5b6470">Eight fields before the first generation</text>
+
+  <g font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    <g>
+      <rect x="64" y="154" width="256" height="166" rx="16" fill="#fdf6f2" stroke="#e8c5b7"/>
+      <text x="88" y="187" font-size="13" font-weight="700" letter-spacing="1.5" fill="#c65d3b">01 / PURPOSE</text>
+      <text x="88" y="225" font-size="26" font-weight="700" fill="#1f2937">用途</text>
+      <text x="88" y="259" font-size="17" fill="#374151">音乐要服务什么场景</text>
+      <text x="88" y="290" font-size="15" fill="#6b7280">广告 / 影片 / 游戏 / 歌曲</text>
+    </g>
+    <g>
+      <rect x="340" y="154" width="256" height="166" rx="16" fill="#f2f7fa" stroke="#c4d9e4"/>
+      <text x="364" y="187" font-size="13" font-weight="700" letter-spacing="1.5" fill="#356a8a">02 / AUDIENCE</text>
+      <text x="364" y="225" font-size="26" font-weight="700" fill="#1f2937">受众</text>
+      <text x="364" y="259" font-size="17" fill="#374151">谁会听、在哪里听</text>
+      <text x="364" y="290" font-size="15" fill="#6b7280">年龄 / 语境 / 播放设备</text>
+    </g>
+    <g>
+      <rect x="616" y="154" width="256" height="166" rx="16" fill="#fbf8ef" stroke="#e8d7ad"/>
+      <text x="640" y="187" font-size="13" font-weight="700" letter-spacing="1.5" fill="#b7791f">03 / DURATION</text>
+      <text x="640" y="225" font-size="26" font-weight="700" fill="#1f2937">时长</text>
+      <text x="640" y="259" font-size="17" fill="#374151">总长、可用区间与切点</text>
+      <text x="640" y="290" font-size="15" fill="#6b7280">精确到秒，预留尾音</text>
+    </g>
+    <g>
+      <rect x="892" y="154" width="244" height="166" rx="16" fill="#f3f8f4" stroke="#c5dccd"/>
+      <text x="916" y="187" font-size="13" font-weight="700" letter-spacing="1.5" fill="#3f7d5a">04 / FORM</text>
+      <text x="916" y="225" font-size="26" font-weight="700" fill="#1f2937">结构</text>
+      <text x="916" y="259" font-size="17" fill="#374151">段落顺序与重点</text>
+      <text x="916" y="290" font-size="15" fill="#6b7280">前奏 / 主歌 / 副歌</text>
+    </g>
+
+    <g>
+      <rect x="64" y="338" width="256" height="166" rx="16" fill="#f2f7fa" stroke="#c4d9e4"/>
+      <text x="88" y="371" font-size="13" font-weight="700" letter-spacing="1.5" fill="#356a8a">05 / SOUND</text>
+      <text x="88" y="409" font-size="26" font-weight="700" fill="#1f2937">声音</text>
+      <text x="88" y="443" font-size="17" fill="#374151">风格、配器、速度与情绪</text>
+      <text x="88" y="474" font-size="15" fill="#6b7280">写清要什么，也写清不要什么</text>
+    </g>
+    <g>
+      <rect x="340" y="338" width="256" height="166" rx="16" fill="#fbf8ef" stroke="#e8d7ad"/>
+      <text x="364" y="371" font-size="13" font-weight="700" letter-spacing="1.5" fill="#b7791f">06 / INPUT</text>
+      <text x="364" y="409" font-size="26" font-weight="700" fill="#1f2937">输入</text>
+      <text x="364" y="443" font-size="17" fill="#374151">歌词、参考音频与边界</text>
+      <text x="364" y="474" font-size="15" fill="#6b7280">确认权利、隐私与格式</text>
+    </g>
+    <g>
+      <rect x="616" y="338" width="256" height="166" rx="16" fill="#fdf6f2" stroke="#e8c5b7"/>
+      <text x="640" y="371" font-size="13" font-weight="700" letter-spacing="1.5" fill="#c65d3b">07 / DELIVERY</text>
+      <text x="640" y="409" font-size="26" font-weight="700" fill="#1f2937">交付</text>
+      <text x="640" y="443" font-size="17" fill="#374151">母版、分轨、工程与命名</text>
+      <text x="640" y="474" font-size="15" fill="#6b7280">格式 / 采样率 / 响度规格</text>
+    </g>
+    <g>
+      <rect x="892" y="338" width="244" height="166" rx="16" fill="#f3f8f4" stroke="#c5dccd"/>
+      <text x="916" y="371" font-size="13" font-weight="700" letter-spacing="1.5" fill="#3f7d5a">08 / ACCEPTANCE</text>
+      <text x="916" y="409" font-size="26" font-weight="700" fill="#1f2937">验收</text>
+      <text x="916" y="443" font-size="17" fill="#374151">好听、可改、符合用途</text>
+      <text x="916" y="474" font-size="15" fill="#6b7280">谁验收 / 依据 / 截止时间</text>
+    </g>
+  </g>
+
+  <g font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="600" text-anchor="middle">
+    <rect x="64" y="554" width="250" height="66" rx="33" fill="#1f2937"/>
+    <text x="189" y="594" fill="#ffffff">冻结 Brief 与验收线</text>
+    <rect x="355" y="554" width="250" height="66" rx="33" fill="#ffffff" stroke="#356a8a" stroke-width="2"/>
+    <text x="480" y="594" fill="#356a8a">生成并对比候选</text>
+    <rect x="646" y="554" width="250" height="66" rx="33" fill="#ffffff" stroke="#b7791f" stroke-width="2"/>
+    <text x="771" y="594" fill="#8a5a12">一次只改一个变量</text>
+    <rect x="937" y="554" width="199" height="66" rx="33" fill="#ffffff" stroke="#3f7d5a" stroke-width="2"/>
+    <text x="1036.5" y="594" fill="#3f7d5a">记录并归档</text>
+  </g>
+  <g fill="none" stroke="#9ca3af" stroke-width="2">
+    <path d="M314 587 H355"/>
+    <path d="M605 587 H646"/>
+    <path d="M896 587 H937"/>
+  </g>
+  <text x="64" y="684" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#6b7280">midicn 自绘示意图 · Brief 是共同验收的语言，不是越长的提示词</text>
+</svg>

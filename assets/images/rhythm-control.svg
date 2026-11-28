@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">AI 音乐节奏控制</title>
+  <desc id="desc">节奏从网格、重音、微时序和人性化四方面控制：用网格定位，用重音建立律动，用微时序调整前后关系，再谨慎加入力度与时间变化。</desc>
+  <rect width="1200" height="720" fill="#ffffff"/>
+  <rect x="64" y="42" width="8" height="66" rx="4" fill="#3f7d5a"/>
+  <text x="92" y="74" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="34" font-weight="700" fill="#1f2937">节奏控制：先对齐网格，再决定是否“弹人”</text>
+  <text x="92" y="108" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="18" fill="#5b6470">Grid first, then accents, microtiming and human feel</text>
+
+  <g font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    <rect x="64" y="154" width="1072" height="220" rx="18" fill="#fafafa" stroke="#e5e7eb"/>
+    <text x="88" y="185" font-size="15" font-weight="700" fill="#1f2937">四拍网格 / FOUR-BEAT GRID</text>
+    <g transform="translate(164 204)">
+      <rect x="0" y="0" width="932" height="116" rx="8" fill="#ffffff"/>
+      <g stroke="#e5e7eb" stroke-width="1">
+        <path d="M0 0 V116 M58.25 0 V116 M116.5 0 V116 M174.75 0 V116 M233 0 V116 M291.25 0 V116 M349.5 0 V116 M407.75 0 V116 M466 0 V116 M524.25 0 V116 M582.5 0 V116 M640.75 0 V116 M699 0 V116 M757.25 0 V116 M815.5 0 V116 M873.75 0 V116 M932 0 V116"/>
+        <path d="M0 29 H932 M0 58 H932 M0 87 H932"/>
+      </g>
+      <g stroke="#9ca3af" stroke-width="2">
+        <path d="M0 0 V116 M233 0 V116 M466 0 V116 M699 0 V116 M932 0 V116"/>
+      </g>
+      <g fill="#356a8a">
+        <rect x="12" y="12" width="54" height="14" rx="4"/>
+        <rect x="245" y="70" width="42" height="14" rx="4"/>
+        <rect x="478" y="12" width="54" height="14" rx="4"/>
+        <rect x="711" y="70" width="42" height="14" rx="4"/>
+      </g>
+      <g fill="#c65d3b">
+        <rect x="126" y="40" width="48" height="14" rx="4"/>
+        <rect x="359" y="40" width="48" height="14" rx="4"/>
+        <rect x="592" y="40" width="48" height="14" rx="4"/>
+        <rect x="825" y="40" width="48" height="14" rx="4"/>
+      </g>
+      <g fill="#b7791f">
+        <rect x="60" y="98" width="22" height="10" rx="3"/>
+        <rect x="176" y="94" width="22" height="10" rx="3"/>
+        <rect x="293" y="100" width="22" height="10" rx="3"/>
+        <rect x="409" y="94" width="22" height="10" rx="3"/>
+        <rect x="526" y="98" width="22" height="10" rx="3"/>
+        <rect x="642" y="100" width="22" height="10" rx="3"/>
+        <rect x="759" y="94" width="22" height="10" rx="3"/>
+        <rect x="875" y="98" width="22" height="10" rx="3"/>
+      </g>
+      <g font-size="14" fill="#6b7280" text-anchor="middle">
+        <text x="0" y="143">1</text><text x="233" y="143">2</text><text x="466" y="143">3</text><text x="699" y="143">4</text><text x="932" y="143">下一小节</text>
+      </g>
+    </g>
+    <g font-size="13">
+      <circle cx="952" cy="170" r="5" fill="#356a8a"/><text x="964" y="175" fill="#5b6470">网格</text>
+      <circle cx="1026" cy="170" r="5" fill="#c65d3b"/><text x="1038" y="175" fill="#5b6470">重音</text>
+      <circle cx="952" cy="196" r="5" fill="#b7791f"/><text x="964" y="201" fill="#5b6470">微偏移</text>
+    </g>
+  </g>
+
+  <g font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    <rect x="64" y="408" width="256" height="204" rx="16" fill="#f2f7fa" stroke="#c4d9e4"/>
+    <text x="88" y="446" font-size="25" font-weight="700" fill="#356a8a">01 网格</text>
+    <text x="88" y="480" font-size="16" fill="#374151">先确定速度与拍号</text>
+    <text x="88" y="510" font-size="15" fill="#6b7280">把事件放到可定位的时值</text>
+    <line x1="88" y1="536" x2="296" y2="536" stroke="#c4d9e4"/>
+    <g stroke="#9ca3af">
+      <path d="M88 567 H296 M112 553 V581 M136 553 V581 M160 553 V581 M184 553 V581 M208 553 V581 M232 553 V581 M256 553 V581 M280 553 V581"/>
+    </g>
+    <g fill="#356a8a">
+      <rect x="86" y="562" width="6" height="16" rx="2"/><rect x="134" y="562" width="6" height="16" rx="2"/><rect x="182" y="562" width="6" height="16" rx="2"/><rect x="230" y="562" width="6" height="16" rx="2"/><rect x="278" y="562" width="6" height="16" rx="2"/>
+    </g>
+
+    <rect x="340" y="408" width="256" height="204" rx="16" fill="#fdf6f2" stroke="#e8c5b7"/>
+    <text x="364" y="446" font-size="25" font-weight="700" fill="#c65d3b">02 重音</text>
+    <text x="364" y="480" font-size="16" fill="#374151">建立稳定的律动层级</text>
+    <text x="364" y="510" font-size="15" fill="#6b7280">强拍不一定更大声</text>
+    <line x1="364" y1="536" x2="572" y2="536" stroke="#e8c5b7"/>
+    <g fill="#c65d3b">
+      <rect x="370" y="574" width="34" height="12" rx="3"/><rect x="420" y="562" width="34" height="24" rx="3"/><rect x="470" y="554" width="34" height="32" rx="3"/><rect x="520" y="562" width="34" height="24" rx="3"/>
+    </g>
+    <text x="468" y="600" text-anchor="middle" font-size="12" fill="#6b7280">强 / 弱 / 次强 / 弱</text>
+
+    <rect x="616" y="408" width="256" height="204" rx="16" fill="#fbf8ef" stroke="#e8d7ad"/>
+    <text x="640" y="446" font-size="25" font-weight="700" fill="#b7791f">03 微时序</text>
+    <text x="640" y="480" font-size="16" fill="#374151">调整事件前后的关系</text>
+    <text x="640" y="510" font-size="15" fill="#6b7280">少量偏移，逐轨试听</text>
+    <line x1="640" y1="536" x2="848" y2="536" stroke="#e8d7ad"/>
+    <path d="M650 570 H840" stroke="#9ca3af" stroke-dasharray="4 4"/>
+    <path d="M650 554 V586 M840 554 V586" stroke="#9ca3af"/>
+    <rect x="662" y="560" width="58" height="14" rx="4" fill="#b7791f"/>
+    <path d="M728 567 H760" stroke="#b7791f" stroke-width="2"/>
+    <path d="M754 561 L760 567 L754 573" fill="none" stroke="#b7791f" stroke-width="2"/>
+    <text x="794" y="572" text-anchor="middle" font-size="14" fill="#8a5a12">+ 8 ms</text>
+
+    <rect x="892" y="408" width="244" height="204" rx="16" fill="#f3f8f4" stroke="#c5dccd"/>
+    <text x="916" y="446" font-size="25" font-weight="700" fill="#3f7d5a">04 人性化</text>
+    <text x="916" y="480" font-size="16" fill="#374151">加入力度与时间变化</text>
+    <text x="916" y="510" font-size="15" fill="#6b7280">保持groove，不制造松散</text>
+    <line x1="916" y1="536" x2="1112" y2="536" stroke="#c5dccd"/>
+    <g fill="#3f7d5a">
+      <rect x="922" y="579" width="24" height="10" rx="3"/><rect x="956" y="566" width="24" height="23" rx="3"/><rect x="990" y="557" width="24" height="32" rx="3"/><rect x="1024" y="570" width="24" height="19" rx="3"/><rect x="1058" y="578" width="24" height="11" rx="3"/>
+    </g>
+    <text x="1002" y="600" text-anchor="middle" font-size="12" fill="#6b7280">力度变化 / VELOCITY</text>
+  </g>
+  <text x="64" y="650" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#4b5563">推荐顺序：网格对齐 → 重音建模 → 微时序修正 → 轻度人性化 → 与原参考盲听对比</text>
+  <text x="64" y="684" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#6b7280">midicn 自绘示意图 · 微时序数值仅作示意，实际偏移必须靠听感确认</text>
+</svg>

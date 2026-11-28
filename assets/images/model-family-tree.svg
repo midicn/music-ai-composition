@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">文本到音乐模型路线</title>
+  <desc id="desc">把模型按云端闭源、开放权重和本地部署三条路线比较，分别看输入、可控性、交付与权利核验。</desc>
+  <rect width="1200" height="720" fill="#f9f8f4"/>
+  <text x="64" y="70" font-family="system-ui, sans-serif" font-size="34" font-weight="700" fill="#1f2937">选型先分路线，再比模型名字</text>
+  <text x="64" y="108" font-family="system-ui, sans-serif" font-size="18" fill="#5b6470">Text-to-music model routes</text>
+  <g font-family="system-ui, sans-serif">
+    <rect x="64" y="160" width="340" height="390" rx="12" fill="#e8eef7" stroke="#5b7ba8" stroke-width="2"/>
+    <text x="234" y="204" text-anchor="middle" font-size="22" font-weight="700" fill="#24436b">云端闭源</text>
+    <text x="92" y="250" font-size="17" fill="#40577a">输入：文字、参考音频</text>
+    <text x="92" y="292" font-size="17" fill="#40577a">控制：界面参数为主</text>
+    <text x="92" y="334" font-size="17" fill="#40577a">交付：依赖导出条款</text>
+    <text x="92" y="376" font-size="17" fill="#40577a">成本：订阅、积分、按量</text>
+    <text x="92" y="418" font-size="17" fill="#40577a">隐私：素材需上传</text>
+    <text x="92" y="472" font-size="17" fill="#40577a">适合：快速出样与探索</text>
+
+    <rect x="430" y="160" width="340" height="390" rx="12" fill="#e6f2ea" stroke="#4a8a68" stroke-width="2"/>
+    <text x="600" y="204" text-anchor="middle" font-size="22" font-weight="700" fill="#2c6346">开放权重</text>
+    <text x="458" y="250" font-size="17" fill="#3d7156">输入：文字与自建条件</text>
+    <text x="458" y="292" font-size="17" fill="#3d7156">控制：参数与管线可改</text>
+    <text x="458" y="334" font-size="17" fill="#3d7156">交付：文件与权重可留</text>
+    <text x="458" y="376" font-size="17" fill="#3d7156">成本：算力与运维</text>
+    <text x="458" y="418" font-size="17" fill="#3d7156">隐私：可留在自有环境</text>
+    <text x="458" y="472" font-size="17" fill="#3d7156">适合：需要可复现流程</text>
+
+    <rect x="796" y="160" width="340" height="390" rx="12" fill="#f4e9d7" stroke="#b98a3c" stroke-width="2"/>
+    <text x="966" y="204" text-anchor="middle" font-size="22" font-weight="700" fill="#7c5417">本地部署</text>
+    <text x="824" y="250" font-size="17" fill="#7c5417">输入：本地素材与文字</text>
+    <text x="824" y="292" font-size="17" fill="#7c5417">控制：接口与工程集成</text>
+    <text x="824" y="334" font-size="17" fill="#7c5417">交付：完全自主管理</text>
+    <text x="824" y="376" font-size="17" fill="#7c5417">成本：硬件、电力、维护</text>
+    <text x="824" y="418" font-size="17" fill="#7c5417">隐私：数据不外传</text>
+    <text x="824" y="472" font-size="17" fill="#7c5417">适合：批量与数据约束</text>
+  </g>
+  <rect x="64" y="588" width="1072" height="66" rx="12" fill="#f4d7d0" stroke="#b65a3a" stroke-width="2"/>
+  <text x="88" y="630" font-family="system-ui, sans-serif" font-size="19" font-weight="700" fill="#8f3d24">三条路线都要核对版本、价格、下载、分轨、许可与核验日期，不写永久承诺。</text>
+  <text x="64" y="684" font-family="system-ui, sans-serif" font-size="14" fill="#6b7280">自绘示意图：不对应任何具体产品，易变事实须按官方当前资料复核。</text>
+</svg>

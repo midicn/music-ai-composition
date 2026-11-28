@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">API 与本地流水线</title>
+  <desc id="desc">请求从输入、鉴权和队列进入可替换的推理节点，推理结果按策略重试并写入带版本键的缓存，随后导出音频或 MIDI；监控贯穿任务状态、延迟、失败和用量。</desc>
+  <rect width="1200" height="720" fill="#ffffff"/>
+  <rect x="64" y="42" width="8" height="66" rx="4" fill="#356a8a"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    <text x="92" y="74" font-size="34" font-weight="700" fill="#1f2937">API 与本地流水线：每一步都可追踪</text>
+    <text x="92" y="108" font-size="18" fill="#5b6470">From authenticated input to inference, resilient delivery and observability</text>
+
+    <text x="64" y="150" font-size="13" font-weight="700" letter-spacing="1.4" fill="#356a8a">API 控制面 / REQUEST CONTROL</text>
+    <line x1="292" y1="145" x2="1136" y2="145" stroke="#dbe5eb"/>
+
+    <g>
+      <rect x="64" y="166" width="256" height="146" rx="14" fill="#f2f7fa" stroke="#c4d9e4"/>
+      <text x="86" y="192" font-size="12" font-weight="700" letter-spacing="1" fill="#356a8a">01 / INPUT</text>
+      <text x="86" y="228" font-size="25" font-weight="700" fill="#1f2937">输入</text>
+      <text x="86" y="258" font-size="15" fill="#4b5563">文本 / MIDI / 参考音频</text>
+      <text x="86" y="286" font-size="13" fill="#6b7280">校验格式、长度与权利边界</text>
+      <g transform="translate(266 188)" fill="none" stroke="#356a8a" stroke-width="2">
+        <path d="M0 12 H30 M22 4 L30 12 L22 20 M37 2 V22"/>
+      </g>
+    </g>
+    <g>
+      <rect x="346" y="166" width="256" height="146" rx="14" fill="#fdf6f2" stroke="#e8c5b7"/>
+      <text x="368" y="192" font-size="12" font-weight="700" letter-spacing="1" fill="#c65d3b">02 / AUTH</text>
+      <text x="368" y="228" font-size="25" font-weight="700" fill="#1f2937">鉴权</text>
+      <text x="368" y="258" font-size="15" fill="#4b5563">身份 / 权限 / 配额</text>
+      <text x="368" y="286" font-size="13" fill="#6b7280">失败即拒绝，不进入队列</text>
+      <g transform="translate(552 184)" fill="none" stroke="#c65d3b" stroke-width="2">
+        <rect x="0" y="9" width="22" height="18" rx="3"/><path d="M5 9 V5 A6 6 0 0 1 17 5 V9 M11 15 V20"/>
+      </g>
+    </g>
+    <g>
+      <rect x="628" y="166" width="256" height="146" rx="14" fill="#fbf8ef" stroke="#e8d7ad"/>
+      <text x="650" y="192" font-size="12" font-weight="700" letter-spacing="1" fill="#b7791f">03 / QUEUE</text>
+      <text x="650" y="228" font-size="25" font-weight="700" fill="#1f2937">队列</text>
+      <text x="650" y="258" font-size="15" fill="#4b5563">任务 ID / 状态 / 优先级</text>
+      <text x="650" y="286" font-size="13" fill="#6b7280">限流、排队与取消可追踪</text>
+      <g transform="translate(836 190)" stroke="#b7791f" stroke-width="2" fill="none">
+        <rect x="0" y="0" width="30" height="8" rx="4"/><rect x="0" y="13" width="30" height="8" rx="4"/><rect x="0" y="26" width="30" height="8" rx="4"/>
+        <circle cx="7" cy="4" r="2" fill="#b7791f"/><circle cx="7" cy="17" r="2" fill="#b7791f"/><circle cx="7" cy="30" r="2" fill="#b7791f"/>
+      </g>
+    </g>
+    <g>
+      <rect x="910" y="166" width="226" height="146" rx="14" fill="#f3f8f4" stroke="#c5dccd"/>
+      <text x="932" y="192" font-size="12" font-weight="700" letter-spacing="1" fill="#3f7d5a">04 / INFERENCE</text>
+      <text x="932" y="228" font-size="25" font-weight="700" fill="#1f2937">推理</text>
+      <text x="932" y="258" font-size="15" fill="#4b5563">本地模型 / 远端节点</text>
+      <text x="932" y="286" font-size="13" fill="#6b7280">执行节点可替换、可回滚</text>
+      <g transform="translate(1080 185)" fill="none" stroke="#3f7d5a" stroke-width="2">
+        <rect x="0" y="0" width="28" height="28" rx="5"/><path d="M7 9 H21 M7 14 H21 M7 19 H17 M34 14 H42 M38 10 L42 14 L38 18"/>
+      </g>
+    </g>
+    <g stroke="#9ca3af" stroke-width="2" fill="none">
+      <path d="M320 239 H346 M602 239 H628 M884 239 H910"/>
+      <path d="M338 233 L346 239 L338 245 M620 233 L628 239 L620 245 M902 233 L910 239 L902 245"/>
+    </g>
+
+    <path d="M1023 312 V346 H192 V382" stroke="#3f7d5a" stroke-width="2" fill="none"/>
+    <path d="M186 374 L192 382 L198 374" stroke="#3f7d5a" stroke-width="2" fill="none"/>
+    <rect x="536" y="334" width="244" height="24" rx="12" fill="#ffffff"/>
+    <text x="658" y="351" text-anchor="middle" font-size="12" fill="#3f7d5a">结果与错误统一返回任务记录</text>
+
+    <text x="64" y="382" font-size="13" font-weight="700" letter-spacing="1.4" fill="#3f7d5a">执行面 / RESULT DELIVERY</text>
+    <line x1="348" y1="377" x2="1136" y2="377" stroke="#d7e4da"/>
+
+    <g>
+      <rect x="64" y="402" width="256" height="146" rx="14" fill="#fdf6f2" stroke="#e8c5b7"/>
+      <text x="86" y="428" font-size="12" font-weight="700" letter-spacing="1" fill="#c65d3b">05 / RETRY</text>
+      <text x="86" y="464" font-size="25" font-weight="700" fill="#1f2937">重试</text>
+      <text x="86" y="494" font-size="15" fill="#4b5563">指数退避 / 次数上限</text>
+      <text x="86" y="522" font-size="13" fill="#6b7280">只重试可恢复错误，保留死信</text>
+      <g transform="translate(266 426)" fill="none" stroke="#c65d3b" stroke-width="2">
+        <path d="M22 4 A12 12 0 1 1 10 7 M10 1 V7 H16"/>
+      </g>
+    </g>
+    <g>
+      <rect x="346" y="402" width="256" height="146" rx="14" fill="#f2f7fa" stroke="#c4d9e4"/>
+      <text x="368" y="428" font-size="12" font-weight="700" letter-spacing="1" fill="#356a8a">06 / CACHE</text>
+      <text x="368" y="464" font-size="25" font-weight="700" fill="#1f2937">缓存</text>
+      <text x="368" y="494" font-size="15" fill="#4b5563">输入哈希 / 模型版本键</text>
+      <text x="368" y="522" font-size="13" fill="#6b7280">命中直接复用，失效可解释</text>
+      <g transform="translate(550 424)" fill="none" stroke="#356a8a" stroke-width="2">
+        <ellipse cx="14" cy="5" rx="14" ry="5"/><path d="M0 5 V23 C0 26 6 28 14 28 S28 26 28 23 V5 M0 14 C0 17 6 19 14 19 S28 17 28 14"/>
+      </g>
+    </g>
+    <g>
+      <rect x="628" y="402" width="256" height="146" rx="14" fill="#fbf8ef" stroke="#e8d7ad"/>
+      <text x="650" y="428" font-size="12" font-weight="700" letter-spacing="1" fill="#b7791f">07 / EXPORT</text>
+      <text x="650" y="464" font-size="25" font-weight="700" fill="#1f2937">导出</text>
+      <text x="650" y="494" font-size="15" fill="#4b5563">WAV / MIDI / 分轨</text>
+      <text x="650" y="522" font-size="13" fill="#6b7280">校验格式、响度与文件哈希</text>
+      <g transform="translate(832 424)" fill="none" stroke="#b7791f" stroke-width="2">
+        <path d="M16 0 V20 M9 13 L16 20 L23 13 M4 20 H28 M4 27 H28"/>
+      </g>
+    </g>
+    <g>
+      <rect x="910" y="402" width="226" height="146" rx="14" fill="#f3f8f4" stroke="#c5dccd"/>
+      <text x="932" y="428" font-size="12" font-weight="700" letter-spacing="1" fill="#3f7d5a">08 / MONITOR</text>
+      <text x="932" y="464" font-size="25" font-weight="700" fill="#1f2937">监控</text>
+      <text x="932" y="494" font-size="15" fill="#4b5563">延迟 / 失败 / 用量</text>
+      <text x="932" y="522" font-size="13" fill="#6b7280">贯穿全流程，支持告警</text>
+      <g transform="translate(1080 428)" fill="none" stroke="#3f7d5a" stroke-width="2">
+        <path d="M0 24 H40 M0 24 V0 M4 20 L11 13 L18 18 L26 6 L36 10"/>
+        <circle cx="26" cy="6" r="2" fill="#3f7d5a"/>
+      </g>
+    </g>
+    <g stroke="#9ca3af" stroke-width="2" fill="none">
+      <path d="M320 475 H346 M602 475 H628 M884 475 H910"/>
+      <path d="M338 469 L346 475 L338 481 M620 469 L628 475 L620 481 M902 469 L910 475 L902 481"/>
+    </g>
+
+    <rect x="64" y="580" width="1072" height="54" rx="12" fill="#f8faf9" stroke="#d7e4da"/>
+    <circle cx="92" cy="607" r="6" fill="#3f7d5a"/>
+    <text x="112" y="613" font-size="16" font-weight="600" fill="#1f2937">本地优先：</text>
+    <text x="202" y="613" font-size="16" fill="#4b5563">控制面留在本机；推理节点可本地运行，也可按同一任务协议切换远端。</text>
+    <text x="64" y="684" font-size="14" fill="#6b7280">midicn 自绘示意图 · 节点与协议为通用参考，具体实现需按模型和引擎核对</text>
+  </g>
+</svg>

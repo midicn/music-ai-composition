@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">提示模板结构</title>
+  <desc id="desc">固定骨架、变量槽、排除项和版本记录共同组成可复用提示模板，生成结果经过盲听和单变量修改后归档。</desc>
+  <rect width="1200" height="720" fill="#f9f8f4"/>
+  <text x="64" y="70" font-family="system-ui, sans-serif" font-size="34" font-weight="700" fill="#1f2937">提示模板 = 固定骨架 + 变量槽 + 排除项 + 版本</text>
+  <text x="64" y="108" font-family="system-ui, sans-serif" font-size="18" fill="#5b6470">Prompt template anatomy</text>
+  <rect x="64" y="150" width="330" height="300" rx="18" fill="#efe7df" stroke="#c65d3b" stroke-width="2"/>
+  <text x="92" y="194" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#9f452b">固定骨架</text>
+  <text x="92" y="232" font-family="system-ui, sans-serif" font-size="18" fill="#374151">风格与年代</text>
+  <text x="92" y="268" font-family="system-ui, sans-serif" font-size="18" fill="#374151">配器与音色</text>
+  <text x="92" y="304" font-family="system-ui, sans-serif" font-size="18" fill="#374151">段落与动态</text>
+  <text x="92" y="340" font-family="system-ui, sans-serif" font-size="18" fill="#374151">制作质感</text>
+  <text x="92" y="398" font-family="system-ui, sans-serif" font-size="15" fill="#6b7280">每次项目保持不变</text>
+  <rect x="420" y="150" width="330" height="300" rx="18" fill="#e5eef3" stroke="#356a8a" stroke-width="2"/>
+  <text x="448" y="194" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#356a8a">变量槽</text>
+  <text x="448" y="232" font-family="system-ui, sans-serif" font-size="18" fill="#374151">[ BPM ]</text>
+  <text x="448" y="268" font-family="system-ui, sans-serif" font-size="18" fill="#374151">[ 调性 ]</text>
+  <text x="448" y="304" font-family="system-ui, sans-serif" font-size="18" fill="#374151">[ 主题 ]</text>
+  <text x="448" y="340" font-family="system-ui, sans-serif" font-size="18" fill="#374151">[ 情绪 ]</text>
+  <text x="448" y="398" font-family="system-ui, sans-serif" font-size="15" fill="#6b7280">一次只改一个变量</text>
+  <rect x="776" y="150" width="360" height="140" rx="18" fill="#f3ead6" stroke="#b7791f" stroke-width="2"/>
+  <text x="804" y="194" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#8a5a12">排除项</text>
+  <text x="804" y="232" font-family="system-ui, sans-serif" font-size="18" fill="#374151">不要什么 / 避免什么</text>
+  <text x="804" y="264" font-family="system-ui, sans-serif" font-size="15" fill="#6b7280">先确认模型是否支持</text>
+  <rect x="776" y="310" width="360" height="140" rx="18" fill="#e6efe8" stroke="#3f7d5a" stroke-width="2"/>
+  <text x="804" y="354" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#3f7d5a">版本记录</text>
+  <text x="804" y="392" font-family="system-ui, sans-serif" font-size="18" fill="#374151">模型 / 参数 / 日期 / 结果</text>
+  <text x="804" y="424" font-family="system-ui, sans-serif" font-size="15" fill="#6b7280">模板升级必须重新测试</text>
+  <line x1="120" y1="520" x2="1080" y2="520" stroke="#d8d3ca" stroke-width="2"/>
+  <g font-family="system-ui, sans-serif" font-size="18" font-weight="600" text-anchor="middle">
+    <rect x="70" y="560" width="190" height="70" rx="35" fill="#ffffff" stroke="#c65d3b" stroke-width="2"/>
+    <text x="165" y="603" fill="#9f452b">生成候选</text>
+    <rect x="310" y="560" width="190" height="70" rx="35" fill="#ffffff" stroke="#356a8a" stroke-width="2"/>
+    <text x="405" y="603" fill="#356a8a">盲听评估</text>
+    <rect x="550" y="560" width="230" height="70" rx="35" fill="#ffffff" stroke="#b7791f" stroke-width="2"/>
+    <text x="665" y="603" fill="#8a5a12">单变量修改</text>
+    <rect x="830" y="560" width="250" height="70" rx="35" fill="#ffffff" stroke="#3f7d5a" stroke-width="2"/>
+    <text x="955" y="603" fill="#3f7d5a">记录并归档</text>
+  </g>
+  <g stroke="#9ca3af" stroke-width="2" fill="none">
+    <path d="M260 595 H310"/>
+    <path d="M500 595 H550"/>
+    <path d="M780 595 H830"/>
+  </g>
+  <text x="64" y="684" font-family="system-ui, sans-serif" font-size="14" fill="#6b7280">midicn 自绘示意图 · 不代表任何特定模型的通用语法</text>
+</svg>

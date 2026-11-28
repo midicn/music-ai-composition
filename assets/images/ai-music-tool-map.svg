@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">AI 音乐工具地图</title>
+  <desc id="desc">从需求、提示、生成、筛选到分轨、编辑、混音和交付的八节点流程，按文本到音频、音频到音频、符号和辅助工具分组。</desc>
+  <rect width="1200" height="720" fill="#f9f8f4"/>
+  <text x="64" y="70" font-family="system-ui, sans-serif" font-size="34" font-weight="700" fill="#1f2937">AI 音乐不是一个大工具，而是一条制作链</text>
+  <text x="64" y="108" font-family="system-ui, sans-serif" font-size="18" fill="#5b6470">Tool map by stage, input and output</text>
+  <g font-family="system-ui, sans-serif" font-size="16" font-weight="600">
+    <rect x="64" y="142" width="250" height="42" rx="21" fill="#efe7df"/><text x="189" y="170" text-anchor="middle" fill="#9f452b">文本到音频</text>
+    <rect x="330" y="142" width="250" height="42" rx="21" fill="#e5eef3"/><text x="455" y="170" text-anchor="middle" fill="#356a8a">音频到音频</text>
+    <rect x="596" y="142" width="250" height="42" rx="21" fill="#e6efe8"/><text x="721" y="170" text-anchor="middle" fill="#3f7d5a">符号 / MIDI</text>
+    <rect x="862" y="142" width="274" height="42" rx="21" fill="#f3ead6"/><text x="999" y="170" text-anchor="middle" fill="#8a5a12">辅助处理</text>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="17" font-weight="700" text-anchor="middle">
+    <rect x="64" y="230" width="240" height="120" rx="16" fill="#fff" stroke="#c65d3b" stroke-width="2"/>
+    <text x="184" y="272" fill="#9f452b">01 需求 Brief</text><text x="184" y="306" font-size="14" font-weight="400" fill="#4b5563">用途 · 时长 · 交付</text><text x="184" y="332" font-size="14" font-weight="400" fill="#4b5563">权利 · 验收</text>
+    <rect x="336" y="230" width="240" height="120" rx="16" fill="#fff" stroke="#c65d3b" stroke-width="2"/>
+    <text x="456" y="272" fill="#9f452b">02 提示 / 输入</text><text x="456" y="306" font-size="14" font-weight="400" fill="#4b5563">文字 · 歌词 · 参考</text><text x="456" y="332" font-size="14" font-weight="400" fill="#4b5563">MIDI · 旋律</text>
+    <rect x="608" y="230" width="240" height="120" rx="16" fill="#fff" stroke="#c65d3b" stroke-width="2"/>
+    <text x="728" y="272" fill="#9f452b">03 生成候选</text><text x="728" y="306" font-size="14" font-weight="400" fill="#4b5563">整曲 · 片段 · 音效</text><text x="728" y="332" font-size="14" font-weight="400" fill="#4b5563">批量与变体</text>
+    <rect x="880" y="230" width="256" height="120" rx="16" fill="#fff" stroke="#356a8a" stroke-width="2"/>
+    <text x="1008" y="272" fill="#356a8a">04 试听筛选</text><text x="1008" y="306" font-size="14" font-weight="400" fill="#4b5563">结构 · 音质 · 权利</text><text x="1008" y="332" font-size="14" font-weight="400" fill="#4b5563">盲听与评分</text>
+    <rect x="64" y="410" width="240" height="120" rx="16" fill="#fff" stroke="#356a8a" stroke-width="2"/>
+    <text x="184" y="452" fill="#356a8a">05 分轨 / MIDI</text><text x="184" y="486" font-size="14" font-weight="400" fill="#4b5563">分离 · 转谱 · 导出</text><text x="184" y="512" font-size="14" font-weight="400" fill="#4b5563">共同起点与尾音</text>
+    <rect x="336" y="410" width="240" height="120" rx="16" fill="#fff" stroke="#3f7d5a" stroke-width="2"/>
+    <text x="456" y="452" fill="#3f7d5a">06 编辑 / 编曲</text><text x="456" y="486" font-size="14" font-weight="400" fill="#4b5563">对齐 · 修音 · 结构</text><text x="456" y="512" font-size="14" font-weight="400" fill="#4b5563">局部重绘与接缝</text>
+    <rect x="608" y="410" width="240" height="120" rx="16" fill="#fff" stroke="#b7791f" stroke-width="2"/>
+    <text x="728" y="452" fill="#8a5a12">07 混音 / 母带</text><text x="728" y="486" font-size="14" font-weight="400" fill="#4b5563">平衡 · 动态 · 空间</text><text x="728" y="512" font-size="14" font-weight="400" fill="#4b5563">响度与单声道</text>
+    <rect x="880" y="410" width="256" height="120" rx="16" fill="#fff" stroke="#3f7d5a" stroke-width="2"/>
+    <text x="1008" y="452" fill="#3f7d5a">08 交付 / 归档</text><text x="1008" y="486" font-size="14" font-weight="400" fill="#4b5563">文件 · 规格 · 版本</text><text x="1008" y="512" font-size="14" font-weight="400" fill="#4b5563">来源与授权记录</text>
+  </g>
+  <g stroke="#9ca3af" stroke-width="2" fill="none">
+    <path d="M304 290 H336"/><path d="M576 290 H608"/><path d="M848 290 H880"/>
+    <path d="M1008 350 V380 H184 V410"/><path d="M304 470 H336"/><path d="M576 470 H608"/><path d="M848 470 H880"/>
+  </g>
+  <rect x="64" y="576" width="1072" height="76" rx="14" fill="#eef1f3"/>
+  <text x="88" y="608" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#374151">选型顺序</text>
+  <text x="88" y="636" font-family="system-ui, sans-serif" font-size="16" fill="#4b5563">先定交付物 → 再定可控性 → 再定文件格式 → 最后比较音质、成本、隐私与许可</text>
+  <text x="64" y="684" font-family="system-ui, sans-serif" font-size="14" fill="#6b7280">midicn 自绘示意图 · 工具会变化，流程与验收维度保持稳定</text>
+</svg>

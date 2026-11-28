@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">AI 歌词写作与演唱检查</title><desc id="desc">歌词从主题、叙事、押韵和段落结构出发，再经过音节、重音、换气和实际演唱检查。</desc>
+  <rect width="1200" height="720" fill="#f9f8f4"/><text x="64" y="70" font-family="system-ui,sans-serif" font-size="34" font-weight="700" fill="#1f2937">歌词先能唱，再谈漂亮</text><text x="64" y="108" font-family="system-ui,sans-serif" font-size="18" fill="#5b6470">Lyric writing for sung output</text>
+  <g font-family="system-ui,sans-serif" font-size="17" font-weight="700" text-anchor="middle">
+    <rect x="64" y="170" width="250" height="120" rx="14" fill="#efe7df" stroke="#c65d3b" stroke-width="2"/><text x="189" y="212" fill="#9f452b">主题</text><text x="189" y="246" font-size="14" font-weight="400" fill="#4b5563">一句核心情绪</text><text x="189" y="272" font-size="14" font-weight="400" fill="#4b5563">一个具体画面</text>
+    <rect x="350" y="170" width="250" height="120" rx="14" fill="#e5eef3" stroke="#356a8a" stroke-width="2"/><text x="475" y="212" fill="#356a8a">叙事</text><text x="475" y="246" font-size="14" font-weight="400" fill="#4b5563">主歌推进</text><text x="475" y="272" font-size="14" font-weight="400" fill="#4b5563">副歌回回答题</text>
+    <rect x="636" y="170" width="250" height="120" rx="14" fill="#e6efe8" stroke="#3f7d5a" stroke-width="2"/><text x="761" y="212" fill="#3f7d5a">押韵</text><text x="761" y="246" font-size="14" font-weight="400" fill="#4b5563">句尾可重复</text><text x="761" y="272" font-size="14" font-weight="400" fill="#4b5563">不牺牲自然语气</text>
+    <rect x="922" y="170" width="214" height="120" rx="14" fill="#f3ead6" stroke="#b7791f" stroke-width="2"/><text x="1029" y="212" fill="#8a5a12">段落</text><text x="1029" y="246" font-size="14" font-weight="400" fill="#4b5563">标签清晰</text><text x="1029" y="272" font-size="14" font-weight="400" fill="#4b5563">钩子可独立</text>
+  </g>
+  <rect x="64" y="350" width="1072" height="190" rx="16" fill="#ffffff" stroke="#d8d3ca" stroke-width="2"/><text x="92" y="394" font-family="system-ui,sans-serif" font-size="22" font-weight="700" fill="#1f2937">实际演唱检查</text><g font-family="system-ui,sans-serif" font-size="17" fill="#374151"><text x="92" y="438">音节数是否挤 · 重音是否落在正确字 · 换气是否够 · 辅音是否清楚</text><text x="92" y="478">副歌是否记住 · 段落标签是否被唱出 · 多语言版本是否逐语种复核</text><text x="92" y="518">把问题写成时间点与句子，不要只写“AI 唱得不像”</text></g>
+  <text x="64" y="684" font-family="system-ui,sans-serif" font-size="14" fill="#6b7280">midicn 自绘示意图 · 歌词写作、声音权利与模型能力分开核对</text>
+</svg>

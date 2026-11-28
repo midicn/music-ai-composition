@@ -1,0 +1,2423 @@
+{
+  "schema": "midicn.content-matrix.v1",
+  "generated_on": "2026-11-28",
+  "modules": [
+    {
+      "id": "foundations",
+      "name": "基础与AI原理",
+      "description": "建立 AI 音乐生成的能力边界、概率采样观念与人机协作判断，先判断何时该用、何时该回到人的制作。",
+      "priority": "P0"
+    },
+    {
+      "id": "tools",
+      "name": "工具模型与选型",
+      "description": "按任务、输入输出、控制粒度、部署方式、成本与许可选择工具和模型，并维护可核验的模型档案。",
+      "priority": "P0"
+    },
+    {
+      "id": "prompts",
+      "name": "提示词与条件控制",
+      "description": "用可测试的音乐要求、参考音频、段落结构与排错方法获得可控结果，并沉淀可复用模板。",
+      "priority": "P0"
+    },
+    {
+      "id": "song-vocal",
+      "name": "歌曲歌词与人声",
+      "description": "处理歌词可唱性、语言发音、合成人声、表演细节与人类表达的平衡。",
+      "priority": "P0"
+    },
+    {
+      "id": "midi-arrangement",
+      "name": "MIDI编曲与器乐",
+      "description": "围绕和声、旋律、节奏、结构、MIDI 后期与分轨编辑完成可演奏、可修改的编曲。",
+      "priority": "P1"
+    },
+    {
+      "id": "post-production",
+      "name": "分轨编辑混音母带",
+      "description": "从 AI 分轨的接受检查、增益、平衡、空间、动态到响度与母带，形成可复核的后期链路。",
+      "priority": "P1"
+    },
+    {
+      "id": "sound-design",
+      "name": "声音设计与音效",
+      "description": "生成并验收循环、单音、采样、氛围与音效，关注瞬态、尾音、单声道和可用性。",
+      "priority": "P1"
+    },
+    {
+      "id": "film-video-podcast",
+      "name": "影视短视频播客",
+      "description": "让音乐与人声服务画面、旁白、字幕和时长，覆盖提示表、同步剪辑、配音与多版本交付。",
+      "priority": "P1"
+    },
+    {
+      "id": "game-interactive",
+      "name": "游戏与交互",
+      "description": "设计可循环、可触发、可分层和可切换的游戏音频，并满足引擎交付与运行时可复现要求。",
+      "priority": "P1"
+    },
+    {
+      "id": "api-local",
+      "name": "API本地与自动化",
+      "description": "在本地或 API 流程中组织生成、批处理、版本、成本与可复现性，避免把手工流程直接自动化。",
+      "priority": "P1"
+    },
+    {
+      "id": "evaluation-rights",
+      "name": "评测成本隐私版权伦理",
+      "description": "用盲听、量表和验收条件评价输出，同时核算成本、隐私、训练数据、许可、披露与伦理风险。",
+      "priority": "P0"
+    },
+    {
+      "id": "projects-career",
+      "name": "项目职业与维护",
+      "description": "管理需求、客户沟通、工作流、归档、版本、交付与职业影响，保证项目可接管、可追溯、可维护。",
+      "priority": "P1"
+    }
+  ],
+  "entries": [
+    {
+      "id": "about",
+      "current_cat": "META",
+      "title": "关于 AI 做音乐",
+      "module": "foundations",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "reference",
+      "visual_need": "none",
+      "notes": "站点范围页保留；随 12 模块导航更新阅读入口与边界说明。"
+    },
+    {
+      "id": "accent-and-language",
+      "current_cat": "E",
+      "title": "口音与语言",
+      "module": "song-vocal",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "reference",
+      "visual_need": "comparison",
+      "notes": "保留口音与音色分离的解释，用语种对照表支持可选提示词。"
+    },
+    {
+      "id": "adaptive-music-with-ai",
+      "current_cat": "F",
+      "title": "自适应音乐",
+      "module": "game-interactive",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tutorial",
+      "visual_need": "ui-flow",
+      "notes": "保留分层与重排的共同速度、调性、小节线前提。"
+    },
+    {
+      "id": "ai-api-cost-map",
+      "current_cat": "A",
+      "title": "调用成本与配额",
+      "module": "evaluation-rights",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "reference",
+      "visual_need": "data-viz",
+      "notes": "保留计费单位与返工成本估算；价格只写可核验日期，不做静态报价榜。"
+    },
+    {
+      "id": "ai-data-residency",
+      "current_cat": "A",
+      "title": "数据驻留与隐私",
+      "module": "evaluation-rights",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "checklist",
+      "visual_need": "process",
+      "notes": "保留上传前四问与地区不等于辖区的区分，作为隐私高风险入口。"
+    },
+    {
+      "id": "ai-for-film-scoring",
+      "current_cat": "F",
+      "title": "影视配乐",
+      "module": "film-video-podcast",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tutorial",
+      "visual_need": "process",
+      "notes": "保留 temp score 与短 cue 的用途，长弧线与主题发展仍由作曲者负责。"
+    },
+    {
+      "id": "ai-for-game-audio",
+      "current_cat": "F",
+      "title": "游戏音频",
+      "module": "game-interactive",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tutorial",
+      "visual_need": "process",
+      "notes": "保留游戏需要可循环可触发资产而非成品歌的核心定位。"
+    },
+    {
+      "id": "ai-model-matrix",
+      "current_cat": "A",
+      "title": "模型横向对照",
+      "module": "tools",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "reference",
+      "visual_need": "comparison",
+      "notes": "作为选型枢纽保留，吸收工具地图与通用选型文章的重复判断框架。"
+    },
+    {
+      "id": "ai-music-tool-map",
+      "current_cat": "A",
+      "title": "工具地图",
+      "module": "tools",
+      "action": "merge",
+      "priority": "P1",
+      "content_type": "reference",
+      "visual_need": "ui-flow",
+      "notes": "合并到 ai-model-matrix；保留按制作阶段的地图，去掉与 ai-model-matrix 重复的选型段落。"
+    },
+    {
+      "id": "ai-vendor-exit",
+      "current_cat": "A",
+      "title": "退出与迁移",
+      "module": "projects-career",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "checklist",
+      "visual_need": "process",
+      "notes": "保留可迁移资产与退出红旗；吸收 tool-churn-and-lock-in 的重复内容。"
+    },
+    {
+      "id": "api-vs-app",
+      "current_cat": "A",
+      "title": "接口与应用",
+      "module": "tools",
+      "action": "upgrade",
+      "priority": "P0",
+      "content_type": "reference",
+      "visual_need": "comparison",
+      "notes": "保留重复频率与自动化程度的判断框架，不把 API 默认当成更优解。"
+    },
+    {
+      "id": "archive-formats",
+      "current_cat": "H",
+      "title": "归档格式",
+      "module": "projects-career",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "reference",
+      "visual_need": "comparison",
+      "notes": "保留十年可打开原则，作为归档格式主文章。"
+    },
+    {
+      "id": "archiving-ai-work",
+      "current_cat": "H",
+      "title": "存档",
+      "module": "projects-career",
+      "action": "merge",
+      "priority": "P1",
+      "content_type": "checklist",
+      "visual_need": "process",
+      "notes": "合并到 archive-formats；统一工程资产、许可证据与保留期，并入 archive-formats。"
+    },
+    {
+      "id": "arrangement-control",
+      "current_cat": "C",
+      "title": "编曲控制",
+      "module": "midi-arrangement",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "tutorial",
+      "visual_need": "process",
+      "notes": "保留用音区与声部角色控制密度，不以堆叠层数替代编曲。"
+    },
+    {
+      "id": "attribution-and-disclosure",
+      "current_cat": "G",
+      "title": "署名与披露",
+      "module": "evaluation-rights",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "reference",
+      "visual_need": "none",
+      "notes": "保留署名与披露的区分，要求简短、具体且可执行。"
+    },
+    {
+      "id": "balance-and-masking-ai",
+      "current_cat": "D",
+      "title": "平衡与遮蔽",
+      "module": "post-production",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "tutorial",
+      "visual_need": "process",
+      "notes": "保留先调音区和密度再 EQ 的诊断顺序。"
+    },
+    {
+      "id": "blind-listening-tests",
+      "current_cat": "H",
+      "title": "盲听测试",
+      "module": "evaluation-rights",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "lab",
+      "visual_need": "process",
+      "notes": "保留无标签、匹配电平、随机顺序三要素。"
+    },
+    {
+      "id": "breath-and-phrasing",
+      "current_cat": "E",
+      "title": "换气与句读",
+      "module": "song-vocal",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tutorial",
+      "visual_need": "process",
+      "notes": "保留气口、句尾与辅音的检查，链接发音验收表。"
+    },
+    {
+      "id": "bus-processing-ai",
+      "current_cat": "D",
+      "title": "总线处理",
+      "module": "post-production",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tutorial",
+      "visual_need": "process",
+      "notes": "保留总线胶合与饱和的适用边界，不把已平混音越压越平。"
+    },
+    {
+      "id": "choose-for-film-cue",
+      "current_cat": "K",
+      "title": "影视 cue 选型",
+      "module": "tools",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "project",
+      "visual_need": [
+        "process",
+        "before-after"
+      ],
+      "notes": "保留以画面落点与交付期限选工具的路线，链接影视项目。"
+    },
+    {
+      "id": "choose-for-game",
+      "current_cat": "K",
+      "title": "游戏音频选型",
+      "module": "tools",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "project",
+      "visual_need": [
+        "process",
+        "before-after"
+      ],
+      "notes": "保留循环、分层与运行时行为优先于音色的选型路线。"
+    },
+    {
+      "id": "choose-for-restore",
+      "current_cat": "K",
+      "title": "修复选型",
+      "module": "tools",
+      "action": "keep",
+      "priority": "P2",
+      "content_type": "project",
+      "visual_need": [
+        "process",
+        "before-after"
+      ],
+      "notes": "保留先定修复边界再选工具，强调无法恢复源素材不存在的信息。"
+    },
+    {
+      "id": "choose-for-sample-pack",
+      "current_cat": "K",
+      "title": "采样包选型",
+      "module": "tools",
+      "action": "keep",
+      "priority": "P2",
+      "content_type": "project",
+      "visual_need": [
+        "process",
+        "before-after"
+      ],
+      "notes": "保留许可、元数据与文件数量分离的选型原则。"
+    },
+    {
+      "id": "choose-for-song-demo",
+      "current_cat": "K",
+      "title": "做歌 Demo 选型",
+      "module": "tools",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "project",
+      "visual_need": [
+        "process",
+        "before-after"
+      ],
+      "notes": "保留今晚三个版本与逐音符可编辑之间的路线选择。"
+    },
+    {
+      "id": "choose-for-vocal",
+      "current_cat": "K",
+      "title": "人声 Demo 选型",
+      "module": "tools",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "project",
+      "visual_need": [
+        "process",
+        "before-after"
+      ],
+      "notes": "保留声音归自己、借用或合成的前置判断，再进入工具选型。"
+    },
+    {
+      "id": "choosing-a-tool",
+      "current_cat": "A",
+      "title": "选型方法",
+      "module": "tools",
+      "action": "merge",
+      "priority": "P0",
+      "content_type": "reference",
+      "visual_need": "comparison",
+      "notes": "合并到 ai-model-matrix；统一交付物、控制需求和权利限制三条筛选线，避免与模型矩阵重复。"
+    },
+    {
+      "id": "chord-lock",
+      "current_cat": "C",
+      "title": "和弦锁定",
+      "module": "midi-arrangement",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "tutorial",
+      "visual_need": "process",
+      "notes": "保留级数和声、低音与转调检查；吸收 harmony-control 的重复内容。"
+    },
+    {
+      "id": "client-review-workflow",
+      "current_cat": "H",
+      "title": "客户审阅",
+      "module": "projects-career",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "checklist",
+      "visual_need": "process",
+      "notes": "保留每阶段三选项、结构化反馈与修订边界。"
+    },
+    {
+      "id": "cloud-vs-local-models",
+      "current_cat": "A",
+      "title": "云端与本地模型",
+      "module": "tools",
+      "action": "upgrade",
+      "priority": "P0",
+      "content_type": "reference",
+      "visual_need": "comparison",
+      "notes": "保留数据、硬件与成本权衡；补可核验的部署检查项。"
+    },
+    {
+      "id": "common-mix-problems-ai",
+      "current_cat": "D",
+      "title": "常见混音问题",
+      "module": "post-production",
+      "action": "upgrade",
+      "priority": "P1",
+      "content_type": "reference",
+      "visual_need": "process",
+      "notes": "保留五类症状与第一步处理，作为诊断入口而非万能配方。"
+    },
+    {
+      "id": "contract-checklist",
+      "current_cat": "G",
+      "title": "AI 合同清单",
+      "module": "evaluation-rights",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "checklist",
+      "visual_need": "process",
+      "notes": "保留范围、披露、权利、修订与退出清单；不把不确定权利写进承诺。"
+    },
+    {
+      "id": "copyright-of-ai-output",
+      "current_cat": "G",
+      "title": "AI 输出与版权",
+      "module": "evaluation-rights",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "reference",
+      "visual_need": "none",
+      "notes": "保留生成物权利不确定性；只描述可主张的人工贡献，避免确定性结论。"
+    },
+    {
+      "id": "cross-border-rights",
+      "current_cat": "G",
+      "title": "跨境使用与权利",
+      "module": "evaluation-rights",
+      "action": "keep",
+      "priority": "P2",
+      "content_type": "reference",
+      "visual_need": "none",
+      "notes": "保留权利分层与跨境发行、配音、出口管制三类问题。"
+    },
+    {
+      "id": "cue-sheet-template",
+      "current_cat": "F",
+      "title": "配乐时间表：把画面事件写成音乐任务",
+      "module": "film-video-podcast",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "checklist",
+      "visual_need": "process",
+      "notes": "保留 spotting sheet 制作表，并明确它不等于权利 cue sheet。"
+    },
+    {
+      "id": "dataset-bias",
+      "current_cat": "G",
+      "title": "数据偏差",
+      "module": "evaluation-rights",
+      "action": "keep",
+      "priority": "P2",
+      "content_type": "reference",
+      "visual_need": "none",
+      "notes": "保留语料偏差说明；提醒英语流行和欧洲古典的偏置不是默认标准。"
+    },
+    {
+      "id": "daw-import-checklist",
+      "current_cat": "C",
+      "title": "DAW导入检查单：让素材回到工程",
+      "module": "midi-arrangement",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "checklist",
+      "visual_need": "process",
+      "notes": "保留混音、分轨、MIDI 与工程的区别及导入前后检查。"
+    },
+    {
+      "id": "daw-integration",
+      "current_cat": "A",
+      "title": "AI 与 DAW 集成",
+      "module": "tools",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tutorial",
+      "visual_need": "comparison",
+      "notes": "保留以实际导出物和对齐为起点的 DAW 接入方法，补依赖检查。"
+    },
+    {
+      "id": "delivering-to-engine",
+      "current_cat": "F",
+      "title": "交付到引擎",
+      "module": "game-interactive",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "checklist",
+      "visual_need": "process",
+      "notes": "保留采样率、循环点、响度与命名四项引擎交付检查。"
+    },
+    {
+      "id": "delivery-manifest-template",
+      "current_cat": "H",
+      "title": "交付清单：文件、规格与版本记录",
+      "module": "projects-career",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "checklist",
+      "visual_need": "process",
+      "notes": "保留可独立打开的目录与文件清单，不交付临时链接。"
+    },
+    {
+      "id": "delivery-qc",
+      "current_cat": "H",
+      "title": "交付前检查",
+      "module": "projects-career",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "checklist",
+      "visual_need": "process",
+      "notes": "保留按约定验收文件、分轨、响度与完整性，吸收通用质量门清单。"
+    },
+    {
+      "id": "describing-instrumentation",
+      "current_cat": "B",
+      "title": "描述配器",
+      "module": "prompts",
+      "action": "upgrade",
+      "priority": "P1",
+      "content_type": "prompt-recipe",
+      "visual_need": [
+        "process",
+        "before-after"
+      ],
+      "notes": "保留谁演奏、如何演奏、占多少空间的描述法，替代“丰富”等空词。"
+    },
+    {
+      "id": "documentary-scoring",
+      "current_cat": "F",
+      "title": "纪录片配乐",
+      "module": "film-video-podcast",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tutorial",
+      "visual_need": "process",
+      "notes": "保留纪录片长段铺底与采访让位原则。"
+    },
+    {
+      "id": "documentation-of-process",
+      "current_cat": "H",
+      "title": "过程记录",
+      "module": "projects-career",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "checklist",
+      "visual_need": "process",
+      "notes": "保留工具、版本、提示、种子与编辑记录，支持复核与抗辩。"
+    },
+    {
+      "id": "dynamic-range-decisions",
+      "current_cat": "D",
+      "title": "动态范围取舍",
+      "module": "post-production",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tutorial",
+      "visual_need": "data-viz",
+      "notes": "保留动态是审美选择而非单一设置，先判断素材是否已经过平。"
+    },
+    {
+      "id": "environmental-cost",
+      "current_cat": "G",
+      "title": "算力与环境",
+      "module": "evaluation-rights",
+      "action": "keep",
+      "priority": "P2",
+      "content_type": "reference",
+      "visual_need": "none",
+      "notes": "保留算力与发票、环境成本的关系；避免无来源的排放数字。"
+    },
+    {
+      "id": "evaluating-generations",
+      "current_cat": "H",
+      "title": "评估生成结果",
+      "module": "evaluation-rights",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "checklist",
+      "visual_need": "process",
+      "notes": "保留先形式后混音的判断顺序，忽略后期可修项。"
+    },
+    {
+      "id": "evaluation-rubric",
+      "current_cat": "H",
+      "title": "生成结果评估量表",
+      "module": "evaluation-rights",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "lab",
+      "visual_need": "data-viz",
+      "notes": "保留四维独立评分，不用总分掩盖失败维度。"
+    },
+    {
+      "id": "extending-and-continuing",
+      "current_cat": "C",
+      "title": "续写与接续",
+      "module": "midi-arrangement",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tutorial",
+      "visual_need": "process",
+      "notes": "保留续写失败常发生在结构决策处的解释，补接缝验收。"
+    },
+    {
+      "id": "file-formats-and-stems",
+      "current_cat": "H",
+      "title": "文件与分轨",
+      "module": "projects-career",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "reference",
+      "visual_need": "process",
+      "notes": "保留交付包为下一位继续工作者准备的定位。"
+    },
+    {
+      "id": "fixing-artifacts",
+      "current_cat": "C",
+      "title": "修复伪影",
+      "module": "midi-arrangement",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tutorial",
+      "visual_need": "process",
+      "notes": "保留先区分生成伪影与表演选择，再决定修复或重生成。"
+    },
+    {
+      "id": "gain-staging-ai",
+      "current_cat": "D",
+      "title": "AI 分轨的增益结构",
+      "module": "post-production",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tutorial",
+      "visual_need": "process",
+      "notes": "保留峰值、听音增益与内部动态的区分，维持分轨相对电平。"
+    },
+    {
+      "id": "game-trailer-ai",
+      "current_cat": "F",
+      "title": "游戏预告片音乐",
+      "module": "film-video-podcast",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tutorial",
+      "visual_need": "process",
+      "notes": "保留画面落点、三段结构与版本裁切；吸收通用 trailer 文。"
+    },
+    {
+      "id": "generation-review-sheet",
+      "current_cat": "H",
+      "title": "候选试听记录表：从多版里选定一版",
+      "module": "evaluation-rights",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "checklist",
+      "visual_need": "process",
+      "notes": "保留候选文件、时间戳与可执行修订记录，避免第一印象选片。"
+    },
+    {
+      "id": "generation-variants",
+      "current_cat": "C",
+      "title": "生成变体",
+      "module": "midi-arrangement",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "lab",
+      "visual_need": "process",
+      "notes": "保留候选、实际设置与可选种子的记录，避免把变体当确定性复现。"
+    },
+    {
+      "id": "genre-and-reference-words",
+      "current_cat": "B",
+      "title": "风格与参考词",
+      "module": "prompts",
+      "action": "upgrade",
+      "priority": "P1",
+      "content_type": "reference",
+      "visual_need": [
+        "process",
+        "before-after"
+      ],
+      "notes": "保留风格词作为快捷方式与陷阱的说明，优先参考曲与可测要求。"
+    },
+    {
+      "id": "harmony-control",
+      "current_cat": "C",
+      "title": "和声控制",
+      "module": "midi-arrangement",
+      "action": "merge",
+      "priority": "P1",
+      "content_type": "tutorial",
+      "visual_need": "process",
+      "notes": "合并到 chord-lock；把和声进行、低音与转位检查并入 chord-lock，避免两篇选型重复。"
+    },
+    {
+      "id": "hybrid-human-ai-performance",
+      "current_cat": "E",
+      "title": "人机混合演奏",
+      "module": "song-vocal",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "concept",
+      "visual_need": "process",
+      "notes": "保留人声与生成声部先确定拍点归属、再讨论音色的原则。"
+    },
+    {
+      "id": "inpainting-and-editing",
+      "current_cat": "C",
+      "title": "局部重绘与编辑",
+      "module": "midi-arrangement",
+      "action": "merge",
+      "priority": "P1",
+      "content_type": "tutorial",
+      "visual_need": "process",
+      "notes": "合并到 local-edit-repair-plan；把局部重生成机制接到 local-edit-repair-plan 的可执行工作表。"
+    },
+    {
+      "id": "instrumental-timbres-ai",
+      "current_cat": "E",
+      "title": "音色选择",
+      "module": "song-vocal",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "reference",
+      "visual_need": "process",
+      "notes": "保留采样、合成与生成音色的选角逻辑；用对照示例而非音质排行。"
+    },
+    {
+      "id": "interactive-dialogue",
+      "current_cat": "F",
+      "title": "互动对白与音乐",
+      "module": "game-interactive",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tutorial",
+      "visual_need": "ui-flow",
+      "notes": "保留对白优先、ducking 与状态接缝设计。"
+    },
+    {
+      "id": "interactive-layers",
+      "current_cat": "F",
+      "title": "交互分层",
+      "module": "game-interactive",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tutorial",
+      "visual_need": "ui-flow",
+      "notes": "保留可独立切换的分层设计，重点检查任意小节切换的接缝。"
+    },
+    {
+      "id": "iterative-refinement",
+      "current_cat": "B",
+      "title": "迭代修改",
+      "module": "prompts",
+      "action": "upgrade",
+      "priority": "P1",
+      "content_type": "tutorial",
+      "visual_need": [
+        "process",
+        "before-after"
+      ],
+      "notes": "保留一次只改一个变量并保留上一版的方法，作为提示词迭代基础。"
+    },
+    {
+      "id": "licensing-ai-output",
+      "current_cat": "G",
+      "title": "授权 AI 输出",
+      "module": "evaluation-rights",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "reference",
+      "visual_need": "none",
+      "notes": "保留只授权实际取得权利的部分，不确定项排除在合同之外。"
+    },
+    {
+      "id": "local-edit-repair-plan",
+      "current_cat": "C",
+      "title": "局部返修单：把“不满意”变成可操作修改",
+      "module": "midi-arrangement",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "checklist",
+      "visual_need": "process",
+      "notes": "保留局部修复工作表：时间范围、保留材料、修改与接缝检查。"
+    },
+    {
+      "id": "localization-and-dubbing",
+      "current_cat": "F",
+      "title": "本地化配音",
+      "module": "film-video-podcast",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tutorial",
+      "visual_need": "process",
+      "notes": "保留配音的时长、重音、发音与同意四道检查。"
+    },
+    {
+      "id": "loudness-targets-ai",
+      "current_cat": "D",
+      "title": "响度目标",
+      "module": "post-production",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "reference",
+      "visual_need": "data-viz",
+      "notes": "保留平台目标与真峰值约束，比较前先匹配响度。"
+    },
+    {
+      "id": "lyric-intelligibility",
+      "current_cat": "E",
+      "title": "咬字清晰度",
+      "module": "song-vocal",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "tutorial",
+      "visual_need": "process",
+      "notes": "保留辅音与词尾的可懂度诊断，链接发音检查表。"
+    },
+    {
+      "id": "lyric-writing-for-ai",
+      "current_cat": "B",
+      "title": "为 AI 写词",
+      "module": "song-vocal",
+      "action": "upgrade",
+      "priority": "P0",
+      "content_type": "prompt-recipe",
+      "visual_need": [
+        "process",
+        "before-after"
+      ],
+      "notes": "保留重音、气口、韵脚与可唱性规则，作为歌词进入合成前的检查。"
+    },
+    {
+      "id": "mastering-ai-generated",
+      "current_cat": "D",
+      "title": "母带处理",
+      "module": "post-production",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tutorial",
+      "visual_need": "process",
+      "notes": "保留自动母带的能力边界，不能判断结构、呼吸与意图。"
+    },
+    {
+      "id": "mastering-ai-tools",
+      "current_cat": "A",
+      "title": "母带 AI 工具",
+      "module": "post-production",
+      "action": "merge",
+      "priority": "P1",
+      "content_type": "tool-guide",
+      "visual_need": "comparison",
+      "notes": "合并到 tool-ai-mastering；统一自动母带能做什么与不能做什么，并入 tool-ai-mastering。"
+    },
+    {
+      "id": "melody-control",
+      "current_cat": "C",
+      "title": "旋律控制",
+      "module": "midi-arrangement",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tutorial",
+      "visual_need": "process",
+      "notes": "保留哼唱、MIDI 与参考音频三种输入的后果和适用边界。"
+    },
+    {
+      "id": "metadata-and-credits",
+      "current_cat": "H",
+      "title": "元数据与署名",
+      "module": "projects-career",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "reference",
+      "visual_need": "process",
+      "notes": "保留录音身份字段与具体署名、披露的层级。"
+    },
+    {
+      "id": "midi-generation-tools",
+      "current_cat": "A",
+      "title": "MIDI 生成工具",
+      "module": "tools",
+      "action": "merge",
+      "priority": "P1",
+      "content_type": "tool-guide",
+      "visual_need": "comparison",
+      "notes": "合并到 model-midi-ai；保留 MIDI 与音频产出的可编辑性差异，作为 model-midi-ai 的导览段。"
+    },
+    {
+      "id": "midi-post-editing",
+      "current_cat": "C",
+      "title": "MIDI 后期编辑",
+      "module": "midi-arrangement",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "tutorial",
+      "visual_need": "before-after",
+      "notes": "保留力度、微时间与音长编辑，正确音高只是起点。"
+    },
+    {
+      "id": "mixing-ai-stems",
+      "current_cat": "D",
+      "title": "混 AI 分轨",
+      "module": "post-production",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "tutorial",
+      "visual_need": "process",
+      "notes": "保留 AI 分轨特殊的工序起点，先接受检查再推子。"
+    },
+    {
+      "id": "model-ace-studio",
+      "current_cat": "I",
+      "title": "ACE Studio（合成演唱）",
+      "module": "song-vocal",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "model-profile",
+      "visual_need": [
+        "comparison",
+        "ui-flow"
+      ],
+      "notes": "保留歌词、旋律与音高曲线档案；授权和替代路线按版本核验。"
+    },
+    {
+      "id": "model-adobe-enhance",
+      "current_cat": "I",
+      "title": "Adobe 人声增强",
+      "module": "post-production",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "model-profile",
+      "visual_need": [
+        "comparison",
+        "ui-flow"
+      ],
+      "notes": "保留语音修复档案；区分降噪增强与可恢复的原始信息。"
+    },
+    {
+      "id": "model-cards",
+      "current_cat": "G",
+      "title": "模型卡怎么读",
+      "module": "evaluation-rights",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "reference",
+      "visual_need": "none",
+      "notes": "保留模型卡的局限、训练数据与评测口径阅读方法，作为权利与评测交叉入口。"
+    },
+    {
+      "id": "model-demucs",
+      "current_cat": "I",
+      "title": "Demucs 系分轨模型",
+      "module": "post-production",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "model-profile",
+      "visual_need": [
+        "comparison",
+        "ui-flow"
+      ],
+      "notes": "保留离线分轨模型族档案；说明批次处理、残留与源文件限制。"
+    },
+    {
+      "id": "model-diff-singer",
+      "current_cat": "I",
+      "title": "DiffSinger 系（开源歌声合成）",
+      "module": "song-vocal",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "model-profile",
+      "visual_need": [
+        "comparison",
+        "ui-flow"
+      ],
+      "notes": "保留本地歌声合成档案；区分推理与自定义声音训练所需数据、标注和许可。"
+    },
+    {
+      "id": "model-diffrhythm",
+      "current_cat": "I",
+      "title": "DiffRhythm",
+      "module": "tools",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "model-profile",
+      "visual_need": [
+        "comparison",
+        "ui-flow"
+      ],
+      "notes": "保留快速整歌草图定位；结构、重复与漏句必须人工复核。"
+    },
+    {
+      "id": "model-elevenlabs-music",
+      "current_cat": "I",
+      "title": "ElevenLabs 音乐与声音",
+      "module": "sound-design",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "model-profile",
+      "visual_need": [
+        "comparison",
+        "ui-flow"
+      ],
+      "notes": "保留音效、配音与短音乐 API 档案；配音同意与音乐授权分开核验。"
+    },
+    {
+      "id": "model-google-musicfx",
+      "current_cat": "I",
+      "title": "Google MusicFX / Lyria 系",
+      "module": "tools",
+      "action": "rewrite",
+      "priority": "P2",
+      "content_type": "model-profile",
+      "visual_need": [
+        "comparison",
+        "ui-flow"
+      ],
+      "notes": "按版本核对能力，明确区分早期 MusicFX 与当前 Lyria，避免混写。"
+    },
+    {
+      "id": "model-izotope-ai",
+      "current_cat": "I",
+      "title": "iZotope 的 AI 助手",
+      "module": "post-production",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "model-profile",
+      "visual_need": [
+        "comparison",
+        "ui-flow"
+      ],
+      "notes": "保留修复、混音、母带助手档案；建议可编辑但不能替代判断。"
+    },
+    {
+      "id": "model-kunlun-tiangong",
+      "current_cat": "I",
+      "title": "昆仑万维天工 SkyMusic",
+      "module": "tools",
+      "action": "keep",
+      "priority": "P2",
+      "content_type": "model-profile",
+      "visual_need": [
+        "comparison",
+        "ui-flow"
+      ],
+      "notes": "升级版本与入口信息；保留早期八十秒格式的历史限定，不暗示当前能力。"
+    },
+    {
+      "id": "model-lalal",
+      "current_cat": "I",
+      "title": "LALAL.AI 在线分轨",
+      "module": "post-production",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "model-profile",
+      "visual_need": [
+        "comparison",
+        "ui-flow"
+      ],
+      "notes": "保留在线分轨服务档案；上传隐私、残留和导出规格需先核验。"
+    },
+    {
+      "id": "model-lyric-ai",
+      "current_cat": "I",
+      "title": "歌词辅助模型",
+      "module": "song-vocal",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "model-profile",
+      "visual_need": [
+        "comparison",
+        "ui-flow"
+      ],
+      "notes": "保留歌词候选工具定位；可唱性与语气必须回到人工演唱验收。"
+    },
+    {
+      "id": "model-magenta",
+      "current_cat": "I",
+      "title": "Magenta",
+      "module": "midi-arrangement",
+      "action": "keep",
+      "priority": "P2",
+      "content_type": "model-profile",
+      "visual_need": [
+        "comparison",
+        "ui-flow"
+      ],
+      "notes": "保留研究工具箱定位；突出 MIDI 实验、归档维护与许可，不按消费级产品推荐。"
+    },
+    {
+      "id": "model-midi-ai",
+      "current_cat": "I",
+      "title": "MIDI 生成模型",
+      "module": "midi-arrangement",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "model-profile",
+      "visual_need": [
+        "comparison",
+        "ui-flow"
+      ],
+      "notes": "保留符号 MIDI 生成档案；注明结构仍需人工完成，并吸收通用 MIDI 工具导览。"
+    },
+    {
+      "id": "model-minimax-music",
+      "current_cat": "I",
+      "title": "MiniMax Music",
+      "module": "tools",
+      "action": "rewrite",
+      "priority": "P2",
+      "content_type": "model-profile",
+      "visual_need": [
+        "comparison",
+        "ui-flow"
+      ],
+      "notes": "分别核对既有 API、MiniMax Audio 与开放权重路线，避免混为一谈。"
+    },
+    {
+      "id": "model-musicgen",
+      "current_cat": "I",
+      "title": "MusicGen",
+      "module": "api-local",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "model-profile",
+      "visual_need": [
+        "comparison",
+        "ui-flow"
+      ],
+      "notes": "保留本地运行、旋律条件检查点与非商业许可边界；部署按版本核验。"
+    },
+    {
+      "id": "model-musiclm",
+      "current_cat": "I",
+      "title": "MusicLM 研究线",
+      "module": "api-local",
+      "action": "keep",
+      "priority": "P2",
+      "content_type": "model-profile",
+      "visual_need": [
+        "comparison",
+        "ui-flow"
+      ],
+      "notes": "保留研究脉络参考，不作为可购买产品入口；优先说明方法与可用性限制。"
+    },
+    {
+      "id": "model-netease-tianyin",
+      "current_cat": "I",
+      "title": "网易天音",
+      "module": "song-vocal",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "model-profile",
+      "visual_need": [
+        "comparison",
+        "ui-flow"
+      ],
+      "notes": "保留作词、编曲、演唱三段流程；中文草稿的模板化与导出限制需标明。"
+    },
+    {
+      "id": "model-orchestration-ai",
+      "current_cat": "I",
+      "title": "配器辅助模型",
+      "module": "midi-arrangement",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "model-profile",
+      "visual_need": [
+        "comparison",
+        "ui-flow"
+      ],
+      "notes": "保留配器助手档案；强调复制时间收益与听感平衡仍需人工判断。"
+    },
+    {
+      "id": "model-riffusion",
+      "current_cat": "I",
+      "title": "Riffusion（早期频谱模型）",
+      "module": "sound-design",
+      "action": "retire",
+      "priority": "P2",
+      "content_type": "model-profile",
+      "visual_need": [
+        "comparison",
+        "ui-flow"
+      ],
+      "notes": "历史型号降为归档，停止常规维护；保留早期频谱扩散边界，从当前选型主推荐移除。"
+    },
+    {
+      "id": "model-stable-audio-open",
+      "current_cat": "I",
+      "title": "Stable Audio Open",
+      "module": "sound-design",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "model-profile",
+      "visual_need": [
+        "comparison",
+        "ui-flow"
+      ],
+      "notes": "保留开放权重、四十七秒限制与商业门槛；硬件和许可按版本核对。"
+    },
+    {
+      "id": "model-stable-audio",
+      "current_cat": "I",
+      "title": "Stable Audio",
+      "module": "sound-design",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "model-profile",
+      "visual_need": [
+        "comparison",
+        "ui-flow"
+      ],
+      "notes": "保留音乐、音效与编辑模型族档案；输入、时长和部署按版本拆分。"
+    },
+    {
+      "id": "model-suno",
+      "current_cat": "I",
+      "title": "Suno",
+      "module": "tools",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "model-profile",
+      "visual_need": [
+        "comparison",
+        "ui-flow"
+      ],
+      "notes": "保留歌曲候选与 Studio 导出档案；逐项核验分轨、MIDI 与账户权限。"
+    },
+    {
+      "id": "model-tme-tianqin",
+      "current_cat": "I",
+      "title": "腾讯音乐天琴",
+      "module": "post-production",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "model-profile",
+      "visual_need": [
+        "comparison",
+        "ui-flow"
+      ],
+      "notes": "保留平台工具链定位；突出导出限制与替代路线，不写成一键歌曲工具。"
+    },
+    {
+      "id": "model-udio",
+      "current_cat": "I",
+      "title": "Udio",
+      "module": "tools",
+      "action": "rewrite",
+      "priority": "P0",
+      "content_type": "model-profile",
+      "visual_need": [
+        "comparison",
+        "ui-flow"
+      ],
+      "notes": "按官方帮助的下载状态重写编辑能力，标明 2026-11-02 的核验日期。"
+    },
+    {
+      "id": "model-vocaloid-family",
+      "current_cat": "I",
+      "title": "歌声合成：VOCALOID 系",
+      "module": "song-vocal",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "model-profile",
+      "visual_need": [
+        "comparison",
+        "ui-flow"
+      ],
+      "notes": "保留 VOCALOID 与 Synthesizer V 共通工作流；精确音高不等于自动获得演绎。"
+    },
+    {
+      "id": "model-yue",
+      "current_cat": "I",
+      "title": "YuE",
+      "module": "api-local",
+      "action": "keep",
+      "priority": "P2",
+      "content_type": "model-profile",
+      "visual_need": [
+        "comparison",
+        "ui-flow"
+      ],
+      "notes": "保留版本拆分与代码、权重许可说明；部署文件和路线需重新核验。"
+    },
+    {
+      "id": "mono-check-ai",
+      "current_cat": "D",
+      "title": "AI 混音的单声道兼容",
+      "module": "post-production",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "checklist",
+      "visual_need": "before-after",
+      "notes": "保留单声道塌陷检查与不可逆损失说明，和宽度文章互链。"
+    },
+    {
+      "id": "music-brief-template",
+      "current_cat": "B",
+      "title": "项目需求单：先把交付写清楚",
+      "module": "prompts",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "checklist",
+      "visual_need": "process",
+      "notes": "保留可填需求单，把用途、段落、输入与验收标准放在生成前。"
+    },
+    {
+      "id": "music-for-short-form",
+      "current_cat": "F",
+      "title": "短视频音乐",
+      "module": "film-video-podcast",
+      "action": "merge",
+      "priority": "P1",
+      "content_type": "tutorial",
+      "visual_need": "process",
+      "notes": "合并到 vertical-video-scoring；把前两秒钩子与循环重复验收并入 vertical-video-scoring。"
+    },
+    {
+      "id": "musician-livelihood",
+      "current_cat": "G",
+      "title": "音乐人生计",
+      "module": "evaluation-rights",
+      "action": "keep",
+      "priority": "P2",
+      "content_type": "reference",
+      "visual_need": "none",
+      "notes": "保留对会话工作、曲库与试唱人声影响的分析，不做无来源的就业预测。"
+    },
+    {
+      "id": "negative-prompts",
+      "current_cat": "B",
+      "title": "反向提示",
+      "module": "prompts",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "prompt-recipe",
+      "visual_need": [
+        "process",
+        "before-after"
+      ],
+      "notes": "保留排除项写法，同时说明负向提示不能替代正向结构要求。"
+    },
+    {
+      "id": "opt-out-robots",
+      "current_cat": "G",
+      "title": "退出、robots 与抓取",
+      "module": "evaluation-rights",
+      "action": "keep",
+      "priority": "P2",
+      "content_type": "checklist",
+      "visual_need": "process",
+      "notes": "保留 robots.txt 只是请求、需书面退出并留存证据的边界。"
+    },
+    {
+      "id": "platform-terms",
+      "current_cat": "G",
+      "title": "平台条款",
+      "module": "evaluation-rights",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "reference",
+      "visual_need": "none",
+      "notes": "保留上传、带走与残留三类条款检查，链接退出策略。"
+    },
+    {
+      "id": "preserving-human-expression",
+      "current_cat": "E",
+      "title": "保留人味",
+      "module": "foundations",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "concept",
+      "visual_need": "process",
+      "notes": "保留人类表达原则；与呼吸、语气、调音文章交叉链接而非重复步骤。"
+    },
+    {
+      "id": "prompt-anatomy",
+      "current_cat": "B",
+      "title": "提示词结构",
+      "module": "prompts",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "prompt-recipe",
+      "visual_need": "before-after",
+      "notes": "保留可测试音乐要求与验收写法；吸收 prompt-grammar 的重复骨架。"
+    },
+    {
+      "id": "prompt-debugging",
+      "current_cat": "B",
+      "title": "提示排错",
+      "module": "prompts",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "checklist",
+      "visual_need": "ui-flow",
+      "notes": "保留输入、约束、模型、随机性四层排错，先定位再改形容词。"
+    },
+    {
+      "id": "prompt-grammar",
+      "current_cat": "B",
+      "title": "提示语法与结构标记",
+      "module": "prompts",
+      "action": "merge",
+      "priority": "P1",
+      "content_type": "prompt-recipe",
+      "visual_need": [
+        "process",
+        "before-after"
+      ],
+      "notes": "合并到 prompt-anatomy；把子句、段落标记与约束顺序并入 prompt-anatomy 的进阶段落。"
+    },
+    {
+      "id": "prompt-multilingual",
+      "current_cat": "B",
+      "title": "多语言提示",
+      "module": "prompts",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "prompt-recipe",
+      "visual_need": [
+        "process",
+        "before-after"
+      ],
+      "notes": "保留语言变化对声调、重音与音节数的影响，不把换语言当简单翻译。"
+    },
+    {
+      "id": "prompt-templates",
+      "current_cat": "B",
+      "title": "提示模板",
+      "module": "prompts",
+      "action": "upgrade",
+      "priority": "P0",
+      "content_type": "prompt-recipe",
+      "visual_need": [
+        "process",
+        "before-after"
+      ],
+      "notes": "保留只改变量、固定模板的复用方法；链接工作流与版本记录。"
+    },
+    {
+      "id": "provenance-c2pa",
+      "current_cat": "G",
+      "title": "来源凭证与 C2PA",
+      "module": "evaluation-rights",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "reference",
+      "visual_need": "ui-flow",
+      "notes": "保留来源凭证记录过程而非所有权的核心区别。"
+    },
+    {
+      "id": "quality-checklists",
+      "current_cat": "H",
+      "title": "质量清单",
+      "module": "projects-career",
+      "action": "merge",
+      "priority": "P1",
+      "content_type": "checklist",
+      "visual_need": "process",
+      "notes": "合并到 delivery-qc；把质量门按返工成本排序后纳入 delivery-qc。"
+    },
+    {
+      "id": "quantization-of-generated-parts",
+      "current_cat": "C",
+      "title": "生成结果的量化",
+      "module": "midi-arrangement",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tutorial",
+      "visual_need": "process",
+      "notes": "保留只量化偏离网格的音符，避免整体量化抹掉演奏。"
+    },
+    {
+      "id": "reference-audio-conditioning",
+      "current_cat": "B",
+      "title": "参考音频条件",
+      "module": "prompts",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "lab",
+      "visual_need": [
+        "process",
+        "before-after"
+      ],
+      "notes": "保留旋律条件、音频变换与风格参考的区分，先核对工具实际支持项。"
+    },
+    {
+      "id": "reference-loudness",
+      "current_cat": "D",
+      "title": "参考响度对齐",
+      "module": "post-production",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "lab",
+      "visual_need": "before-after",
+      "notes": "保留参考曲先对齐整合响度的方法，避免只比较音量。"
+    },
+    {
+      "id": "reference-matching",
+      "current_cat": "D",
+      "title": "参考曲匹配",
+      "module": "post-production",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tutorial",
+      "visual_need": "process",
+      "notes": "保留参考作为标尺而非模板的原则，一次只比较一个维度。"
+    },
+    {
+      "id": "reference-vs-description",
+      "current_cat": "B",
+      "title": "参考音频与文字的分工",
+      "module": "prompts",
+      "action": "upgrade",
+      "priority": "P0",
+      "content_type": "reference",
+      "visual_need": [
+        "process",
+        "before-after"
+      ],
+      "notes": "保留文本与参考音频的对照方法，不推测不存在的工具机制。"
+    },
+    {
+      "id": "reproducibility",
+      "current_cat": "H",
+      "title": "可复现",
+      "module": "api-local",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "lab",
+      "visual_need": "process",
+      "notes": "保留过程复现而非波形复现的定位；吸收种子文章并链接版本管理。"
+    },
+    {
+      "id": "reverb-and-space-ai",
+      "current_cat": "D",
+      "title": "空间与混响",
+      "module": "post-production",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tutorial",
+      "visual_need": "process",
+      "notes": "保留素材自带空间与新增混响的冲突判断。"
+    },
+    {
+      "id": "rhythm-control",
+      "current_cat": "C",
+      "title": "节奏控制",
+      "module": "midi-arrangement",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "tutorial",
+      "visual_need": "process",
+      "notes": "保留重音与微时间形成的 groove，用节奏示例辅助说明。"
+    },
+    {
+      "id": "sample-generation",
+      "current_cat": "E",
+      "title": "样本生成",
+      "module": "song-vocal",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tutorial",
+      "visual_need": "process",
+      "notes": "保留单音与循环的长度、调性、尾音、权利检查；吸收工具导览。"
+    },
+    {
+      "id": "sample-realism",
+      "current_cat": "E",
+      "title": "让采样听起来真实",
+      "module": "song-vocal",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tutorial",
+      "visual_need": "process",
+      "notes": "保留轮替、力度、连奏与释放的拟真检查；提醒过度修正会抹掉演奏。"
+    },
+    {
+      "id": "section-by-section-generation",
+      "current_cat": "B",
+      "title": "分段生成",
+      "module": "prompts",
+      "action": "upgrade",
+      "priority": "P1",
+      "content_type": "tutorial",
+      "visual_need": [
+        "process",
+        "before-after"
+      ],
+      "notes": "保留长曲分段生成与接缝检查，避免一次生成导致结构崩塌。"
+    },
+    {
+      "id": "seed-and-reproducibility",
+      "current_cat": "C",
+      "title": "种子与可复现",
+      "module": "api-local",
+      "action": "merge",
+      "priority": "P1",
+      "content_type": "reference",
+      "visual_need": "process",
+      "notes": "合并到 reproducibility；把种子作为版本字段并入 reproducibility，避免重复解释随机性。"
+    },
+    {
+      "id": "sound-design-with-ai",
+      "current_cat": "E",
+      "title": "AI 声音设计",
+      "module": "song-vocal",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tutorial",
+      "visual_need": "process",
+      "notes": "保留纹理生成到单声道、电平验收的流程；吸收音效生成文。"
+    },
+    {
+      "id": "sound-effects-generation",
+      "current_cat": "F",
+      "title": "音效生成",
+      "module": "evaluation-rights",
+      "action": "merge",
+      "priority": "P1",
+      "content_type": "tutorial",
+      "visual_need": "process",
+      "notes": "合并到 sound-design-with-ai；把瞬态、尾音与单声道验收并入 sound-design-with-ai。"
+    },
+    {
+      "id": "stem-acceptance-sheet",
+      "current_cat": "H",
+      "title": "分轨验收表：先确认拿到的是什么",
+      "module": "projects-career",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "checklist",
+      "visual_need": "process",
+      "notes": "保留分轨来源、对齐、尾音、泄漏与可编辑性的接受检查。"
+    },
+    {
+      "id": "stem-level-editing",
+      "current_cat": "C",
+      "title": "分轨级编辑",
+      "module": "post-production",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tutorial",
+      "visual_need": "process",
+      "notes": "保留分轨近似性提醒，所有单轨修改都要回听总和。"
+    },
+    {
+      "id": "stem-naming",
+      "current_cat": "H",
+      "title": "分轨命名规范",
+      "module": "projects-career",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "reference",
+      "visual_need": "process",
+      "notes": "保留压缩包、工程与 recipient 三套命名的映射规则。"
+    },
+    {
+      "id": "stem-separation-tools",
+      "current_cat": "A",
+      "title": "分轨分离工具",
+      "module": "post-production",
+      "action": "merge",
+      "priority": "P1",
+      "content_type": "tool-guide",
+      "visual_need": "comparison",
+      "notes": "合并到 tool-ai-stems-in-daw；集中在线、离线与宿主内分轨的残留风险，并入宿主分轨导览。"
+    },
+    {
+      "id": "stereo-and-width",
+      "current_cat": "D",
+      "title": "声场与宽度",
+      "module": "post-production",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tutorial",
+      "visual_need": "before-after",
+      "notes": "保留宽度不等于深度，并通过单声道检查验证。"
+    },
+    {
+      "id": "structure-control",
+      "current_cat": "C",
+      "title": "段落结构控制",
+      "module": "midi-arrangement",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "tutorial",
+      "visual_need": "process",
+      "notes": "保留小节数、进入点与转场先后顺序，段落名本身不构成结构。"
+    },
+    {
+      "id": "style-mimicry",
+      "current_cat": "G",
+      "title": "风格模仿",
+      "module": "evaluation-rights",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "reference",
+      "visual_need": "none",
+      "notes": "保留学习创作手法与售卖在世艺人名义的边界，必要时转向权利文章。"
+    },
+    {
+      "id": "sync-and-cue-editing",
+      "current_cat": "F",
+      "title": "同步与 cue 剪辑",
+      "module": "film-video-podcast",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tutorial",
+      "visual_need": "before-after",
+      "notes": "保留乐句尾剪辑与混响尾限制，避免切在重音或尾音里。"
+    },
+    {
+      "id": "synthetic-vocals",
+      "current_cat": "E",
+      "title": "合成人声",
+      "module": "song-vocal",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "tutorial",
+      "visual_need": "process",
+      "notes": "保留合成人声用途与长音、情绪暴露的边界，避免替代人工表达建议。"
+    },
+    {
+      "id": "tempo-drift-fix",
+      "current_cat": "C",
+      "title": "速度漂移修复",
+      "module": "midi-arrangement",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tutorial",
+      "visual_need": "process",
+      "notes": "保留先判断 splice 与表情时序，再按代价选择拉伸或重生成。"
+    },
+    {
+      "id": "tempo-key-and-form-in-prompts",
+      "current_cat": "B",
+      "title": "速度、调性与曲式",
+      "module": "prompts",
+      "action": "upgrade",
+      "priority": "P1",
+      "content_type": "prompt-recipe",
+      "visual_need": [
+        "process",
+        "before-after"
+      ],
+      "notes": "保留数字速度、具名调性与段落结构写法，减少不可测形容词。"
+    },
+    {
+      "id": "text-to-music-models",
+      "current_cat": "A",
+      "title": "文本生成音乐模型",
+      "module": "foundations",
+      "action": "upgrade",
+      "priority": "P0",
+      "content_type": "concept",
+      "visual_need": "comparison",
+      "notes": "保留概率采样与人工筛选的基础解释，不写成产品排行榜。"
+    },
+    {
+      "id": "tool-ai-api-pipeline",
+      "current_cat": "J",
+      "title": "API 流水线",
+      "module": "tools",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "tutorial",
+      "visual_need": "ui-flow",
+      "notes": "保留批处理管线，必须同时记录版本、成本和可复现性。"
+    },
+    {
+      "id": "tool-ai-audiobook",
+      "current_cat": "J",
+      "title": "有声书工具",
+      "module": "film-video-podcast",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tool-guide",
+      "visual_need": "comparison",
+      "notes": "保留按章切分、发音词典与章节交付，合成语音不替代全部内容判断。"
+    },
+    {
+      "id": "tool-ai-browser",
+      "current_cat": "J",
+      "title": "网页生成工具",
+      "module": "tools",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tool-guide",
+      "visual_need": "comparison",
+      "notes": "保留浏览器生成的导出格式、额度、公开范围与账号条款检查。"
+    },
+    {
+      "id": "tool-ai-game-middleware",
+      "current_cat": "J",
+      "title": "游戏中间件里的 AI",
+      "module": "game-interactive",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tool-guide",
+      "visual_need": "ui-flow",
+      "notes": "保留中间件的运行时与可复现性难点，不把音频生成当成全部实现。"
+    },
+    {
+      "id": "tool-ai-lyric-video",
+      "current_cat": "J",
+      "title": "歌词视频工具",
+      "module": "film-video-podcast",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tool-guide",
+      "visual_need": "ui-flow",
+      "notes": "保留先同步再模板的画幅与安全区流程，歌词和录音权利分别清理。"
+    },
+    {
+      "id": "tool-ai-mastering",
+      "current_cat": "J",
+      "title": "自动母带服务",
+      "module": "post-production",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tool-guide",
+      "visual_need": "comparison",
+      "notes": "保留自动母带服务导览；响度与动态决策链接后期模块。"
+    },
+    {
+      "id": "tool-ai-mobile",
+      "current_cat": "J",
+      "title": "移动端音乐工具",
+      "module": "tools",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tool-guide",
+      "visual_need": "comparison",
+      "notes": "保留手机捕捉灵感、桌面完成制作与交付的分工。"
+    },
+    {
+      "id": "tool-ai-notation",
+      "current_cat": "J",
+      "title": "记谱与音频转谱",
+      "module": "tools",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tool-guide",
+      "visual_need": "comparison",
+      "notes": "保留音频转可编辑谱的逐小节校对要求。"
+    },
+    {
+      "id": "tool-ai-plugins",
+      "current_cat": "J",
+      "title": "AI 插件（分离/修音/母带）",
+      "module": "tools",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tool-guide",
+      "visual_need": "comparison",
+      "notes": "保留宿主插件的格式与许可约束，不把 assistants 当自动判断。"
+    },
+    {
+      "id": "tool-ai-sample-gen",
+      "current_cat": "J",
+      "title": "采样生成器",
+      "module": "sound-design",
+      "action": "merge",
+      "priority": "P1",
+      "content_type": "tool-guide",
+      "visual_need": "comparison",
+      "notes": "合并到 sample-generation；把工具路线并入 sample-generation，统一采样可用性与权利检查。"
+    },
+    {
+      "id": "tool-ai-stems-in-daw",
+      "current_cat": "J",
+      "title": "DAW 内分轨",
+      "module": "post-production",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tool-guide",
+      "visual_need": "comparison",
+      "notes": "保留宿主内分轨导览；吸收通用分轨工具的选择与伪影检查。"
+    },
+    {
+      "id": "tool-ai-video-sync",
+      "current_cat": "J",
+      "title": "视频配乐辅助",
+      "module": "film-video-podcast",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tool-guide",
+      "visual_need": "ui-flow",
+      "notes": "保留画面 temp score 与 conforms、清权的成本边界。"
+    },
+    {
+      "id": "tool-ai-voice-in-daw",
+      "current_cat": "J",
+      "title": "人声合成接入",
+      "module": "film-video-podcast",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tool-guide",
+      "visual_need": "comparison",
+      "notes": "保留发音、表达、权利三道入会话检查。"
+    },
+    {
+      "id": "tool-churn-and-lock-in",
+      "current_cat": "A",
+      "title": "工具更替与锁定",
+      "module": "projects-career",
+      "action": "merge",
+      "priority": "P1",
+      "content_type": "checklist",
+      "visual_need": "process",
+      "notes": "合并到 ai-vendor-exit；统一平台锁定、条款留存与独立播放验证，删除退出文章中的重复段落。"
+    },
+    {
+      "id": "tool-daw-ai-features",
+      "current_cat": "J",
+      "title": "DAW 内置 AI 功能",
+      "module": "tools",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tool-guide",
+      "visual_need": "ui-flow",
+      "notes": "保留 DAW 内置生成、对齐与和声建议的省时边界。"
+    },
+    {
+      "id": "trailer-music-ai",
+      "current_cat": "F",
+      "title": "预告片音乐",
+      "module": "film-video-podcast",
+      "action": "merge",
+      "priority": "P1",
+      "content_type": "tutorial",
+      "visual_need": "process",
+      "notes": "合并到 game-trailer-ai；把通用预告片静音与落点原则并入 game-trailer-ai。"
+    },
+    {
+      "id": "training-data-and-consent",
+      "current_cat": "G",
+      "title": "训练数据与同意",
+      "module": "evaluation-rights",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "reference",
+      "visual_need": "none",
+      "notes": "保留训练数据与同意问题的伦理入口，避免推断未公开的训练集。"
+    },
+    {
+      "id": "versioning-ai-projects",
+      "current_cat": "H",
+      "title": "版本管理",
+      "module": "api-local",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "checklist",
+      "visual_need": "process",
+      "notes": "保留提示、种子、编辑与渲染同存的版本定义，作为自动化流程基础。"
+    },
+    {
+      "id": "vertical-video-scoring",
+      "current_cat": "F",
+      "title": "竖屏视频配乐",
+      "module": "film-video-podcast",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tutorial",
+      "visual_need": "process",
+      "notes": "保留三秒、字幕安全区、循环与横屏习惯差异；吸收短视频通用文。"
+    },
+    {
+      "id": "vocal-doubling-and-harmony",
+      "current_cat": "E",
+      "title": "叠录与和声",
+      "module": "song-vocal",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tutorial",
+      "visual_need": "process",
+      "notes": "保留叠唱与和声的相位、密度控制，链接单声道检查。"
+    },
+    {
+      "id": "vocal-pronunciation-checksheet",
+      "current_cat": "E",
+      "title": "AI歌声校对表：逐句检查咬字与换气",
+      "module": "song-vocal",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "checklist",
+      "visual_need": "process",
+      "notes": "保留可复制工作表，按歌词、音节、音符与时间戳定位问题。"
+    },
+    {
+      "id": "vocal-tuning-ai",
+      "current_cat": "E",
+      "title": "人声修音",
+      "module": "song-vocal",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tutorial",
+      "visual_need": "process",
+      "notes": "保留音高与时间修正边界；优先防止颤音和人性被过度处理。"
+    },
+    {
+      "id": "voice-and-likeness-rights",
+      "current_cat": "G",
+      "title": "声音与肖像权",
+      "module": "evaluation-rights",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "reference",
+      "visual_need": "none",
+      "notes": "保留声音指向具体个人的判断，使用前取得可出示的同意。"
+    },
+    {
+      "id": "voice-cloning-consent",
+      "current_cat": "E",
+      "title": "声音克隆的同意",
+      "module": "evaluation-rights",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "checklist",
+      "visual_need": "process",
+      "notes": "保留目的、期限、撤回与标注记录，归入权利伦理模块。"
+    },
+    {
+      "id": "voice-cloning-tools",
+      "current_cat": "A",
+      "title": "人声克隆工具",
+      "module": "tools",
+      "action": "upgrade",
+      "priority": "P1",
+      "content_type": "tool-guide",
+      "visual_need": "comparison",
+      "notes": "保留工具路线概览；授权与同意流程必须链接到 rights 模块。"
+    },
+    {
+      "id": "when-not-to-use-ai",
+      "current_cat": "H",
+      "title": "何时不该用 AI",
+      "module": "foundations",
+      "action": "upgrade",
+      "priority": "P0",
+      "content_type": "concept",
+      "visual_need": "none",
+      "notes": "保留适用边界，作为基础模块与项目决策的共同入口。"
+    },
+    {
+      "id": "work-30s-ad",
+      "current_cat": "K",
+      "title": "三十秒广告",
+      "module": "film-video-podcast",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "project",
+      "visual_need": [
+        "process",
+        "before-after"
+      ],
+      "notes": "保留两秒钩子与 15、6 秒裁切版本的项目验收。"
+    },
+    {
+      "id": "work-audiobook",
+      "current_cat": "K",
+      "title": "做一集有声书",
+      "module": "film-video-podcast",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "project",
+      "visual_need": [
+        "process",
+        "before-after"
+      ],
+      "notes": "保留先分章、试唱与交付完整章节的项目流程。"
+    },
+    {
+      "id": "work-church-service",
+      "current_cat": "K",
+      "title": "礼拜与教会活动配乐",
+      "module": "song-vocal",
+      "action": "keep",
+      "priority": "P2",
+      "content_type": "project",
+      "visual_need": [
+        "process",
+        "before-after"
+      ],
+      "notes": "保留礼拜流程项目；会众调性、现场与录音权利、流程单分别验收。"
+    },
+    {
+      "id": "work-cover",
+      "current_cat": "K",
+      "title": "翻唱",
+      "module": "song-vocal",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "project",
+      "visual_need": [
+        "process",
+        "before-after"
+      ],
+      "notes": "保留翻唱项目；区分作品许可与录音母带许可，改词另算。"
+    },
+    {
+      "id": "work-deliver-client",
+      "current_cat": "K",
+      "title": "给客户交付",
+      "module": "projects-career",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "project",
+      "visual_need": "process",
+      "notes": "保留客户交付项目，把文件、清单与独立打开验证作为完成标准。"
+    },
+    {
+      "id": "work-game-loop",
+      "current_cat": "K",
+      "title": "游戏循环",
+      "module": "game-interactive",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "project",
+      "visual_need": "ui-flow",
+      "notes": "保留游戏循环项目，以循环点、分层和状态切换为验收线。"
+    },
+    {
+      "id": "work-game-trailer",
+      "current_cat": "K",
+      "title": "做游戏预告片",
+      "module": "game-interactive",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "project",
+      "visual_need": "process",
+      "notes": "保留游戏预告片项目，先标落点再创作并交付带许可版本。"
+    },
+    {
+      "id": "work-jingle",
+      "current_cat": "K",
+      "title": "品牌音效",
+      "module": "sound-design",
+      "action": "keep",
+      "priority": "P2",
+      "content_type": "project",
+      "visual_need": [
+        "process",
+        "before-after"
+      ],
+      "notes": "保留 3–5 秒品牌声音项目；重点验收手机扬声器与可识别性。"
+    },
+    {
+      "id": "work-language-version",
+      "current_cat": "K",
+      "title": "多语言版本",
+      "module": "song-vocal",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "project",
+      "visual_need": [
+        "process",
+        "before-after"
+      ],
+      "notes": "保留多语言版本项目；同一伴奏下重写歌词并对每语种做母语检查。"
+    },
+    {
+      "id": "work-live-stream",
+      "current_cat": "K",
+      "title": "直播配乐与音效",
+      "module": "film-video-podcast",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "project",
+      "visual_need": [
+        "process",
+        "before-after"
+      ],
+      "notes": "保留无限循环、短触发、推流与回放许可检查。"
+    },
+    {
+      "id": "work-meditation",
+      "current_cat": "K",
+      "title": "长时氛围",
+      "module": "sound-design",
+      "action": "keep",
+      "priority": "P2",
+      "content_type": "project",
+      "visual_need": [
+        "process",
+        "before-after"
+      ],
+      "notes": "保留二十分钟无事件氛围项目；循环接缝与许可优先于曲目数量。"
+    },
+    {
+      "id": "work-podcast-intro",
+      "current_cat": "K",
+      "title": "播客片头",
+      "module": "film-video-podcast",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "project",
+      "visual_need": [
+        "process",
+        "before-after"
+      ],
+      "notes": "保留每周可复用片头项目，人声清晰优先于花哨铺底。"
+    },
+    {
+      "id": "work-remix",
+      "current_cat": "K",
+      "title": "重混",
+      "module": "post-production",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "project",
+      "visual_need": [
+        "process",
+        "before-after"
+      ],
+      "notes": "保留混音项目；先取得分轨与许可，再处理人声时间和音高。"
+    },
+    {
+      "id": "work-sample-flip",
+      "current_cat": "K",
+      "title": "采样再创作",
+      "module": "sound-design",
+      "action": "keep",
+      "priority": "P2",
+      "content_type": "project",
+      "visual_need": [
+        "process",
+        "before-after"
+      ],
+      "notes": "保留采样翻转项目；先清权再切割，区分采样包与旧唱片规则。"
+    },
+    {
+      "id": "work-short-film",
+      "current_cat": "K",
+      "title": "短片配乐",
+      "module": "film-video-podcast",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "project",
+      "visual_need": [
+        "process",
+        "before-after"
+      ],
+      "notes": "保留先做提示表、再处理对白与静音的短片项目。"
+    },
+    {
+      "id": "work-slides",
+      "current_cat": "K",
+      "title": "给演示文稿配乐",
+      "module": "film-video-podcast",
+      "action": "keep",
+      "priority": "P2",
+      "content_type": "project",
+      "visual_need": [
+        "process",
+        "before-after"
+      ],
+      "notes": "保留演示音频的打开、桥接、关闭分工；避免歌词和长旋律抢注意力。"
+    },
+    {
+      "id": "work-wedding-video",
+      "current_cat": "K",
+      "title": "婚礼视频配乐",
+      "module": "film-video-podcast",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "project",
+      "visual_need": [
+        "process",
+        "before-after"
+      ],
+      "notes": "保留婚礼情绪曲线、客户试片与多版本交付项目。"
+    },
+    {
+      "id": "work-yoga-class",
+      "current_cat": "K",
+      "title": "瑜伽课音乐",
+      "module": "sound-design",
+      "action": "keep",
+      "priority": "P2",
+      "content_type": "project",
+      "visual_need": [
+        "process",
+        "before-after"
+      ],
+      "notes": "保留六十分钟课程音频项目；分段、电平与突发音检查优先。"
+    },
+    {
+      "id": "work-youtube-bgm",
+      "current_cat": "K",
+      "title": "视频背景乐",
+      "module": "film-video-podcast",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "project",
+      "visual_need": [
+        "process",
+        "before-after"
+      ],
+      "notes": "保留十分钟重复与不抢画面的背景音乐项目。"
+    },
+    {
+      "id": "workflow-from-idea-to-master",
+      "current_cat": "B",
+      "title": "从想法到母带",
+      "module": "prompts",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "tutorial",
+      "visual_need": "ui-flow",
+      "notes": "保留每阶段产物与检查点，作为项目总工作流入口。"
+    },
+    {
+      "id": "learn/song-demo",
+      "current_cat": "B",
+      "title": "零基础 AI 歌曲 Demo",
+      "module": "projects-career",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "tutorial",
+      "visual_need": [
+        "process",
+        "ui-flow"
+      ],
+      "notes": "2026-11-28 新增第一条完整学习路径，串联 Brief、提示词构建器、候选评估、编辑与交付。"
+    },
+    {
+      "id": "learn/producer-daw",
+      "current_cat": "C",
+      "title": "AI 素材进 DAW",
+      "module": "post-production",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "tutorial",
+      "visual_need": [
+        "process",
+        "ui-flow"
+      ],
+      "notes": "2026-11-28 新增制作人学习路径，串联候选、分轨、DAW 对齐、编辑、混音与交付。"
+    },
+    {
+      "id": "learn/film-video",
+      "current_cat": "F",
+      "title": "影视与短视频配乐",
+      "module": "film-video-podcast",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tutorial",
+      "visual_need": [
+        "process",
+        "before-after"
+      ],
+      "notes": "2026-11-28 新增影视短视频学习路径，串联 Brief、Cue、同步、口播避让、多版本与交付。"
+    },
+    {
+      "id": "learn/game-audio",
+      "current_cat": "F",
+      "title": "游戏交互音乐",
+      "module": "game-interactive",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tutorial",
+      "visual_need": [
+        "process",
+        "ui-flow"
+      ],
+      "notes": "2026-11-28 新增游戏音频学习路径，串联循环、分层、状态切换、中间件与运行时验收。"
+    },
+    {
+      "id": "learn/api-local",
+      "current_cat": "A",
+      "title": "API 与本地模型",
+      "module": "api-local",
+      "action": "keep",
+      "priority": "P1",
+      "content_type": "tutorial",
+      "visual_need": [
+        "process",
+        "ui-flow"
+      ],
+      "notes": "2026-11-28 新增 API 与本地模型学习路径，串联任务、队列、重试、缓存、评测、成本与监控。"
+    },
+    {
+      "id": "learn/commercial-rights",
+      "current_cat": "G",
+      "title": "商业交付与权利",
+      "module": "evaluation-rights",
+      "action": "keep",
+      "priority": "P0",
+      "content_type": "tutorial",
+      "visual_need": [
+        "process",
+        "comparison"
+      ],
+      "notes": "2026-11-28 新增商业交付与权利学习路径，串联用途、授权链、合同、披露、验收、归档与争议处理。"
+    }
+  ]
+}

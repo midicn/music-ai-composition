@@ -2,16 +2,16 @@
   "workbench": true,
   "hero": {
     "kicker": {
-      "zh": "AI 做音乐 · 制作资料与工作表",
-      "en": "AI MUSIC · GUIDES AND WORKSHEETS"
+      "zh": "AI 做音乐 · 从学习到交付",
+      "en": "AI MUSIC · LEARN, MAKE AND DELIVER"
     },
     "title": {
-      "zh": "把 AI 音乐接入制作流程",
-      "en": "Bring AI music into production"
+      "zh": "学会用 AI 做音乐，并把作品做完",
+      "en": "Learn to make music with AI and finish the work"
     },
     "lead": {
-      "zh": "选工具、做小样、处理音频，再把结果接回工程。按任务查资料，带着工作表完成每一步。",
-      "en": "Choose tools, draft music and edit audio, then bring the result into a production session. Find a task and work through its checklist."
+      "zh": "从需求、提示词和模型选型，到生成、编辑、版权与交付。先选一条学习路径，再用实战项目把知识变成作品。",
+      "en": "Move from brief and prompt to model choice, generation, editing, rights and delivery. Start with a learning path, then turn knowledge into work through projects."
     }
   },
   "needs": [
@@ -194,7 +194,84 @@
       "href": "delivery-manifest-template"
     }
   ],
+  "collections": [
+    {
+      "id": "paths",
+      "title": {"zh": "按目标选择学习路径", "en": "Choose a learning path by goal"},
+      "lead": {"zh": "从零基础到制作、游戏、开发与商业交付，每一步都有练习、产出物和验收。", "en": "From first steps to production, games, development and commercial delivery, with practice, outputs and acceptance at every step."},
+      "items": [
+        {"id": "learn/song-demo", "meta": {"zh": "零基础 · 6 步 · 30–90 秒 Demo", "en": "Beginner · 6 steps · 30–90s demo"}},
+        {"id": "learn/producer-daw", "meta": {"zh": "制作人 · 分轨进工程 · 混音交付", "en": "Producer · stems to session · mix and delivery"}},
+        {"id": "learn/film-video", "meta": {"zh": "影视短视频 · Cue · 同步 · 多版本", "en": "Film and short video · cues · sync · cutdowns"}},
+        {"id": "learn/game-audio", "meta": {"zh": "游戏 · 循环 · 分层 · 状态切换", "en": "Games · loops · layers · state changes"}},
+        {"id": "learn/api-local", "meta": {"zh": "开发者 · API · 本地 · 自动化", "en": "Developers · API · local · automation"}},
+        {"id": "learn/commercial-rights", "meta": {"zh": "商业 · 权利 · 合同 · 交付", "en": "Commercial · rights · contracts · delivery"}}
+      ]
+    },
+    {
+      "id": "core",
+      "title": {"zh": "核心制作课程", "en": "Core production lessons"},
+      "lead": {"zh": "按提示、结构、节奏、分轨与混音逐项补齐能力。", "en": "Build capability across prompting, structure, rhythm, stems and mixing."},
+      "items": [
+        {"id": "prompt-anatomy", "meta": {"zh": "提示词系统", "en": "Prompt system"}},
+        {"id": "structure-control", "meta": {"zh": "结构控制", "en": "Structure control"}},
+        {"id": "arrangement-control", "meta": {"zh": "编曲控制", "en": "Arrangement control"}},
+        {"id": "lyric-intelligibility", "meta": {"zh": "咬字与清晰度", "en": "Lyric intelligibility"}},
+        {"id": "mixing-ai-stems", "meta": {"zh": "分轨混音", "en": "Stem mixing"}},
+        {"id": "mono-check-ai", "meta": {"zh": "单声道兼容", "en": "Mono compatibility"}}
+      ]
+    },
+    {
+      "id": "labs",
+      "title": {"zh": "互动实验", "en": "Interactive labs"},
+      "lead": {"zh": "不只阅读：构建提示、评分候选、核对权利与成本。", "en": "Do more than read: build prompts, score candidates and check rights and cost."},
+      "items": [
+        {"id": "prompt-templates", "meta": {"zh": "提示词构建器", "en": "Prompt builder"}},
+        {"id": "evaluation-rubric", "meta": {"zh": "盲听评分实验", "en": "Blind scoring lab"}},
+        {"id": "choosing-a-tool", "meta": {"zh": "选型决策实验", "en": "Selection lab"}}
+      ]
+    },
+    {
+      "id": "projects",
+      "title": {"zh": "带着真实任务做项目", "en": "Learn through real production tasks"},
+      "lead": {"zh": "从 Brief 到交付，完成可放进作品集的完整案例。", "en": "Go from brief to delivery with portfolio-ready worked projects."},
+      "items": [
+        {"id": "work-30s-ad", "meta": {"zh": "广告 · 30/15/6 秒", "en": "Advertising · 30/15/6s"}},
+        {"id": "work-short-film", "meta": {"zh": "影视 · Cue 与同步", "en": "Film · Cue and sync"}},
+        {"id": "work-game-loop", "meta": {"zh": "游戏 · 循环与分层", "en": "Games · Loops and layers"}}
+      ]
+    },
+    {
+      "id": "tools",
+      "title": {"zh": "工具与模型速查", "en": "Tool and model quick references"},
+      "lead": {"zh": "先看输入、输出、可控性和权利，再决定用哪一个。", "en": "Compare inputs, outputs, control and rights before choosing."},
+      "items": [
+        {"id": "ai-music-tool-map", "meta": {"zh": "流程地图", "en": "Workflow map"}},
+        {"id": "ai-model-matrix", "meta": {"zh": "模型横向对照", "en": "Model comparison"}},
+        {"id": "cloud-vs-local-models", "meta": {"zh": "云端与本地", "en": "Cloud versus local"}},
+        {"id": "tool-ai-api-pipeline", "meta": {"zh": "API 流水线", "en": "API pipeline"}},
+        {"id": "model-musicgen", "meta": {"zh": "本地模型档案", "en": "Local model profile"}}
+      ]
+    },
+    {
+      "id": "updates",
+      "title": {"zh": "最近升级", "en": "Recently upgraded"},
+      "lead": {"zh": "先读这些新样板：完整步骤、失败案例、练习和图解。", "en": "Start with the new golden samples: full procedures, failure cases, exercises and diagrams."},
+      "items": [
+        {"id": "prompt-templates", "meta": {"zh": "提示词系统", "en": "Prompt system"}},
+        {"id": "evaluation-rubric", "meta": {"zh": "评估实验", "en": "Evaluation lab"}},
+        {"id": "work-30s-ad", "meta": {"zh": "项目实战", "en": "Worked project"}}
+      ]
+    }
+  ],
   "featured": [
+    "learn/song-demo",
+    "learn/producer-daw",
+    "learn/film-video",
+    "learn/game-audio",
+    "learn/api-local",
+    "learn/commercial-rights",
+    "ai-model-matrix",
     "music-brief-template",
     "generation-review-sheet",
     "daw-import-checklist",

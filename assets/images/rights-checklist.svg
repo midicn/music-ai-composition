@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">AI 音乐权利核验清单</title>
+  <desc id="desc">用途、来源、声音同意、模型条款、署名披露与地域期限六项逐项核验，任一未知都不能放行。</desc>
+  <rect width="1200" height="720" fill="#f9f8f4"/>
+  <text x="64" y="70" font-family="system-ui, sans-serif" font-size="34" font-weight="700" fill="#1f2937">平台许可不等于著作权，也不等于不侵权</text>
+  <text x="64" y="108" font-family="system-ui, sans-serif" font-size="18" fill="#5b6470">Rights checklist for AI music work</text>
+  <g font-family="system-ui, sans-serif">
+    <rect x="64" y="160" width="330" height="112" rx="12" fill="#f3e8ee" stroke="#a85a7e" stroke-width="2"/>
+    <text x="229" y="204" text-anchor="middle" font-size="21" font-weight="700" fill="#7b3457">用途与交付</text>
+    <text x="229" y="240" text-anchor="middle" font-size="16" fill="#8c4c6c">商用、媒介、客户范围</text>
+    <rect x="435" y="160" width="330" height="112" rx="12" fill="#f3e8ee" stroke="#a85a7e" stroke-width="2"/>
+    <text x="600" y="204" text-anchor="middle" font-size="21" font-weight="700" fill="#7b3457">素材来源</text>
+    <text x="600" y="240" text-anchor="middle" font-size="16" fill="#8c4c6c">参考、采样、训练数据</text>
+    <rect x="806" y="160" width="330" height="112" rx="12" fill="#f3e8ee" stroke="#a85a7e" stroke-width="2"/>
+    <text x="971" y="204" text-anchor="middle" font-size="21" font-weight="700" fill="#7b3457">声音同意</text>
+    <text x="971" y="240" text-anchor="middle" font-size="16" fill="#8c4c6c">本人、期限、可撤回</text>
+    <rect x="64" y="312" width="330" height="112" rx="12" fill="#f3e8ee" stroke="#a85a7e" stroke-width="2"/>
+    <text x="229" y="356" text-anchor="middle" font-size="21" font-weight="700" fill="#7b3457">模型条款</text>
+    <text x="229" y="392" text-anchor="middle" font-size="16" fill="#8c4c6c">输出权、再分发、版本</text>
+    <rect x="435" y="312" width="330" height="112" rx="12" fill="#f3e8ee" stroke="#a85a7e" stroke-width="2"/>
+    <text x="600" y="356" text-anchor="middle" font-size="21" font-weight="700" fill="#7b3457">署名与披露</text>
+    <text x="600" y="392" text-anchor="middle" font-size="16" fill="#8c4c6c">谁署名、在哪披露</text>
+    <rect x="806" y="312" width="330" height="112" rx="12" fill="#f3e8ee" stroke="#a85a7e" stroke-width="2"/>
+    <text x="971" y="356" text-anchor="middle" font-size="21" font-weight="700" fill="#7b3457">地域与期限</text>
+    <text x="971" y="392" text-anchor="middle" font-size="16" fill="#8c4c6c">跨境、有效期、撤回</text>
+  </g>
+  <rect x="64" y="476" width="1072" height="140" rx="12" fill="#f4d7d0" stroke="#b65a3a" stroke-width="2"/>
+  <text x="88" y="518" font-family="system-ui, sans-serif" font-size="21" font-weight="700" fill="#8f3d24">任一为「未知」即进待确认，任一为「否」即阻断</text>
+  <text x="88" y="556" font-family="system-ui, sans-serif" font-size="17" fill="#8f3d24">把证据链接、条款截图和核验日期写进项目台账；清单不是法律意见。</text>
+  <text x="64" y="684" font-family="system-ui, sans-serif" font-size="14" fill="#6b7280">自绘示意图：仅供制作前自查，不替代具体许可条款核实。</text>
+</svg>

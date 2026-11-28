@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">候选评审流程</title>
+  <desc id="desc">候选进入评审池后先盲听初筛，再写明拒绝理由，随后单变量复测，通过后归档并记录版本。</desc>
+  <rect width="1200" height="720" fill="#f9f8f4"/>
+  <text x="64" y="70" font-family="system-ui, sans-serif" font-size="34" font-weight="700" fill="#1f2937">候选评审要留下理由，而不只留下文件名</text>
+  <text x="64" y="108" font-family="system-ui, sans-serif" font-size="18" fill="#5b6470">Generation review flow</text>
+  <g font-family="system-ui, sans-serif">
+    <rect x="64" y="170" width="200" height="116" rx="12" fill="#e6f2ea" stroke="#4a8a68" stroke-width="2"/>
+    <text x="164" y="212" text-anchor="middle" font-size="21" font-weight="700" fill="#2c6346">候选池</text>
+    <text x="164" y="246" text-anchor="middle" font-size="16" fill="#3d7156">编号与版本</text>
+    <rect x="326" y="170" width="200" height="116" rx="12" fill="#e6f2ea" stroke="#4a8a68" stroke-width="2"/>
+    <text x="426" y="212" text-anchor="middle" font-size="21" font-weight="700" fill="#2c6346">盲听初筛</text>
+    <text x="426" y="246" text-anchor="middle" font-size="16" fill="#3d7156">等电平、随机序</text>
+    <rect x="588" y="170" width="200" height="116" rx="12" fill="#e6f2ea" stroke="#4a8a68" stroke-width="2"/>
+    <text x="688" y="212" text-anchor="middle" font-size="21" font-weight="700" fill="#2c6346">写拒绝理由</text>
+    <text x="688" y="246" text-anchor="middle" font-size="16" fill="#3d7156">定位到具体段落</text>
+    <rect x="850" y="170" width="200" height="116" rx="12" fill="#e6f2ea" stroke="#4a8a68" stroke-width="2"/>
+    <text x="950" y="212" text-anchor="middle" font-size="21" font-weight="700" fill="#2c6346">单变量复测</text>
+    <text x="950" y="246" text-anchor="middle" font-size="16" fill="#3d7156">一次只改一项</text>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#4a8a68" stroke="#4a8a68" stroke-width="3">
+    <path d="M264 228 L326 228" fill="none"/><path d="M526 228 L588 228" fill="none"/><path d="M788 228 L850 228" fill="none"/>
+  </g>
+  <rect x="64" y="356" width="1072" height="106" rx="12" fill="#f4e9d7" stroke="#b98a3c" stroke-width="2"/>
+  <text x="88" y="398" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#7c5417">通过线：可用、可改、一致、权利四项都有证据，才进入归档</text>
+  <text x="88" y="434" font-family="system-ui, sans-serif" font-size="17" fill="#7c5417">归档时保存提示版本、种子、参数、音频与评审表，方便日后复现。</text>
+  <rect x="64" y="498" width="1072" height="142" rx="12" fill="#f4d7d0" stroke="#b65a3a" stroke-width="2"/>
+  <text x="88" y="540" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#8f3d24">不要这样做</text>
+  <text x="88" y="576" font-family="system-ui, sans-serif" font-size="17" fill="#8f3d24">同时改提示和参考音频；用“感觉更好”作唯一理由；只保留最终文件。</text>
+  <text x="88" y="608" font-family="system-ui, sans-serif" font-size="17" fill="#8f3d24">这些做法会让下一轮无法判断是改进还是重新抽签。</text>
+  <text x="64" y="684" font-family="system-ui, sans-serif" font-size="14" fill="#6b7280">自绘示意图：流程适用于本地评审记录，不依赖任何平台账号。</text>
+</svg>

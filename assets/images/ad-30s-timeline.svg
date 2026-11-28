@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">30 秒广告配乐时间线</title>
+  <desc id="desc">三十秒广告时间线标出前两秒钩子、口播避让、品牌落点和收尾，并说明十五秒与六秒剪版的切点；响度目标按客户和平台规格确定。</desc>
+  <rect width="1200" height="720" fill="#f9f8f4"/>
+  <text x="64" y="70" font-family="system-ui, sans-serif" font-size="34" font-weight="700" fill="#1f2937">30 秒广告：先画时间线，再生成音乐</text>
+  <text x="64" y="108" font-family="system-ui, sans-serif" font-size="18" fill="#5b6470">Cue timeline for a 30-second spot</text>
+  <rect x="64" y="160" width="1072" height="250" rx="18" fill="#ffffff" stroke="#d8d3ca" stroke-width="2"/>
+  <g font-family="system-ui, sans-serif" font-size="15" fill="#6b7280">
+    <text x="84" y="198">0s</text><text x="300" y="198">5s</text><text x="540" y="198">10s</text><text x="780" y="198">20s</text><text x="1040" y="198">30s</text>
+  </g>
+  <rect x="84" y="220" width="72" height="54" rx="8" fill="#c65d3b"/>
+  <text x="120" y="253" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#ffffff">钩子</text>
+  <rect x="166" y="220" width="374" height="54" rx="8" fill="#e5eef3"/>
+  <text x="353" y="253" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" fill="#356a8a">口播为主 · 音乐避让</text>
+  <rect x="550" y="220" width="230" height="54" rx="8" fill="#efe7df"/>
+  <text x="665" y="253" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" fill="#9f452b">产品展示 · 能量提升</text>
+  <rect x="790" y="220" width="250" height="54" rx="8" fill="#e6efe8"/>
+  <text x="915" y="253" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" fill="#3f7d5a">品牌落点 · 完整收尾</text>
+  <line x1="156" y1="210" x2="156" y2="290" stroke="#c65d3b" stroke-width="2" stroke-dasharray="4 4"/>
+  <line x1="540" y1="210" x2="540" y2="290" stroke="#356a8a" stroke-width="2" stroke-dasharray="4 4"/>
+  <line x1="780" y1="210" x2="780" y2="290" stroke="#3f7d5a" stroke-width="2" stroke-dasharray="4 4"/>
+  <text x="84" y="326" font-family="system-ui, sans-serif" font-size="15" fill="#6b7280">0–2 秒决定是否继续听；切点尽量落在乐句收尾，不要切在重音和混响尾音里。</text>
+  <text x="84" y="356" font-family="system-ui, sans-serif" font-size="15" fill="#6b7280">15 秒与 6 秒版本不是机械裁剪，而要重新安排钩子、产品信息和品牌落点。</text>
+  <rect x="64" y="446" width="510" height="170" rx="16" fill="#e5eef3"/>
+  <text x="92" y="486" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#356a8a">生成前写清</text>
+  <text x="92" y="524" font-family="system-ui, sans-serif" font-size="17" fill="#374151">用途 / 受众 / 时长 / 段落</text>
+  <text x="92" y="556" font-family="system-ui, sans-serif" font-size="17" fill="#374151">配器 / 速度 / 情绪 / 排除项</text>
+  <text x="92" y="588" font-family="system-ui, sans-serif" font-size="17" fill="#374151">口播位置 / 切点 / 交付规格</text>
+  <rect x="606" y="446" width="530" height="170" rx="16" fill="#f3ead6"/>
+  <text x="634" y="486" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#8a5a12">验收前核对</text>
+  <text x="634" y="524" font-family="system-ui, sans-serif" font-size="17" fill="#374151">响度与真峰值按客户 / 平台规范</text>
+  <text x="634" y="556" font-family="system-ui, sans-serif" font-size="17" fill="#374151">单声道、手机外放、口播可懂度</text>
+  <text x="634" y="588" font-family="system-ui, sans-serif" font-size="17" fill="#374151">15s / 6s / 器乐版 / 分轨版</text>
+  <text x="64" y="684" font-family="system-ui, sans-serif" font-size="14" fill="#6b7280">midicn 自绘示意图 · 不把单一响度数字当作所有投放平台的通用标准</text>
+</svg>
