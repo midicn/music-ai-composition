@@ -521,6 +521,12 @@
     "lab-rights-check-one-project",
     "lab-cost-rework",
     "learn/sound-design",
-    "learn/evaluation"
+    "learn/evaluation",
+    "project-first-verified-track",
+    "project-local-batch-pipeline",
+    "project-api-cost-control",
+    "project-game-level-audio",
+    "project-client-revision-system",
+    "project-portfolio-maintenance"
   ]
 }

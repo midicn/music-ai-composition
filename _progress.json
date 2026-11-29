@@ -3,8 +3,8 @@
   "host": "ai.midicn.com",
   "name": "AI 做音乐",
   "updated": "2026-11-29",
-  "total_planned": 223,
-  "done": 223,
+  "total_planned": 229,
+  "done": 229,
   "batches": [
     {
       "id": "M9-a",
@@ -97,6 +97,20 @@
         "learn/evaluation"
       ],
       "note": "基础原理/API本地/游戏交互/声音设计各补 4 条；新增声音设计与评测两条学习路径；10 条可复现实测；不重做已升级的 195 条。"
+    },
+    {
+      "id": "professional-p3",
+      "title": "项目型补强：四个薄模块的从需求到交付",
+      "status": "done",
+      "entries": [
+        "project-first-verified-track",
+        "project-local-batch-pipeline",
+        "project-api-cost-control",
+        "project-game-level-audio",
+        "project-client-revision-system",
+        "project-portfolio-maintenance"
+      ],
+      "note": "基础原理/API本地/游戏交互/项目维护各补 project 型实战；不重做已升级的 223 条。"
     }
   ]
 }

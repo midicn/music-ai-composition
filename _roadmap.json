@@ -2726,6 +2726,72 @@
       "content_type": "tutorial",
       "visual_need": "diagram",
       "notes": "P2 内容补强：可执行步骤、具体案例、失败排查、练习与验收；不重做已升级条目。"
+    },
+    {
+      "id": "project-first-verified-track",
+      "current_cat": "A",
+      "title": "第一段可验证曲",
+      "module": "foundations",
+      "action": "add",
+      "priority": "P1",
+      "content_type": "project",
+      "visual_need": "diagram",
+      "notes": "P3 项目型补强：四个薄模块各补从需求到交付的完整案例，可核查验收；不重做已升级条目。"
+    },
+    {
+      "id": "project-local-batch-pipeline",
+      "current_cat": "A",
+      "title": "本地批量生成流水线",
+      "module": "api-local",
+      "action": "add",
+      "priority": "P1",
+      "content_type": "project",
+      "visual_need": "diagram",
+      "notes": "P3 项目型补强：四个薄模块各补从需求到交付的完整案例，可核查验收；不重做已升级条目。"
+    },
+    {
+      "id": "project-api-cost-control",
+      "current_cat": "A",
+      "title": "API 成本与返工控制",
+      "module": "api-local",
+      "action": "add",
+      "priority": "P1",
+      "content_type": "project",
+      "visual_need": "diagram",
+      "notes": "P3 项目型补强：四个薄模块各补从需求到交付的完整案例，可核查验收；不重做已升级条目。"
+    },
+    {
+      "id": "project-game-level-audio",
+      "current_cat": "F",
+      "title": "一个关卡的音频层",
+      "module": "game-interactive",
+      "action": "add",
+      "priority": "P1",
+      "content_type": "project",
+      "visual_need": "diagram",
+      "notes": "P3 项目型补强：四个薄模块各补从需求到交付的完整案例，可核查验收；不重做已升级条目。"
+    },
+    {
+      "id": "project-client-revision-system",
+      "current_cat": "H",
+      "title": "客户改稿与版本管理",
+      "module": "projects-career",
+      "action": "add",
+      "priority": "P1",
+      "content_type": "project",
+      "visual_need": "diagram",
+      "notes": "P3 项目型补强：四个薄模块各补从需求到交付的完整案例，可核查验收；不重做已升级条目。"
+    },
+    {
+      "id": "project-portfolio-maintenance",
+      "current_cat": "H",
+      "title": "作品集长期维护",
+      "module": "projects-career",
+      "action": "add",
+      "priority": "P1",
+      "content_type": "project",
+      "visual_need": "diagram",
+      "notes": "P3 项目型补强：四个薄模块各补从需求到交付的完整案例，可核查验收；不重做已升级条目。"
     }
   ]
 }
