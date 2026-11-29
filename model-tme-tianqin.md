@@ -16,7 +16,7 @@ model_form: "网页服务"
 model_input: ["音频", "文本"]
 model_output: ["分轨", "音频"]
 model_licence: "上传素材、产出与商用范围按腾讯音乐相关产品条款；账号类型与授权范围需逐项确认"
-model_verified: "2026-11-29"
+model_verified: "2026-11-28"
 links: ["[[glossary:stems]]", "[[instrument:erhu]]", "[[glossary:sample-rate]]"]
 instances: []
 sources:

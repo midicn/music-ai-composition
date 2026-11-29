@@ -16,7 +16,7 @@ model_form: "本地模型"
 model_input: ["歌词", "文本"]
 model_output: ["音频"]
 model_licence: "代码以 Apache 2.0 放出，权重与后续版本（含 DiffRhythm+）的商用范围另行标注，以仓库与模型卡为准"
-model_verified: "2026-11-29"
+model_verified: "2026-11-28"
 links: ["[[glossary:diffusion]]", "[[glossary:tempo]]", "[[glossary:binary-form]]"]
 instances: []
 sources:

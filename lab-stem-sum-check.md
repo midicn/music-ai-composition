@@ -18,7 +18,7 @@ links: []
 sources:
   - https://github.com/facebookresearch/demucs
   - https://www.izotope.com/en/products/rx.html
-  - https://www.ableton.com/en/manual/audio-fx/
+  - https://www.ableton.com/en/live-manual/12/live-audio-effect-reference/
 updated: "2026-11-29"
 ---
 

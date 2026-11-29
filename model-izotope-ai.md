@@ -16,7 +16,7 @@ model_form: "插件"
 model_input: ["音频", "分轨"]
 model_output: ["音频", "母带", "分轨"]
 model_licence: "买断或订阅、机器授权与离线激活、EULA 对产出的权利主张需自行核对，助手不会替你做法律判断"
-model_verified: "2026-11-29"
+model_verified: "2026-11-28"
 links: ["[[glossary:mastering]]", "[[glossary:noise-floor]]", "[[glossary:limiter]]"]
 instances: []
 sources:

@@ -74,9 +74,22 @@ AI 音乐的商业交付不是“文件能下载”就结束。你要证明输�
 
 ## 第六步：归档与争议准备
 
-归档保存 Brief、输入哈希、提示、模型与版本、账号与条款日期、人工修改、同意书、合同、交付哈希和验收记录。设置访问权限与保留期限，敏感材料不进入公开仓库。
+归档保存 Brief、输入哈希、提示、模型与版本、账号与条款日期、人工修改、同意书、合同、交付哈希和验收记录。设置访问权限与保留期限，敏感材料不进入公开仓库。归档字段与做法见[交付清单](../../work-deliver-client/)，披露口径见[署名与披露](../../attribution-and-disclosure/)。
 
 出现争议时先冻结相关版本和记录，核对原始证据与当前条款，必要时交法务。不要静默改字或删除历史记录；纠正应留下旧表述、新表述、证据、影响页面和复核人。
+
+## 具体案例：一条有声书的商业交付
+
+客户要一部 40 分钟有声书片头与章尾音乐，用于付费平台播放在中国大陆发行，要求可重制分轨、写明 AI 参与范围。制作前先把权利链写成表：文字由客户提供并附授权，声音素材自录并留存同意书，生成平台条款在制作日截图，模型版本与参数逐条记录，人工剪辑与混音的工程可重开。成本用[成本地图](../../ai-api-cost-map/)估出生成、返工、人工与订阅四项并设预算闸门。交付前用[版权判定](../../copyright-of-ai-output/)逐条核对用途、素材来源与平台条款，未知项阻断而非放行。交付包含母版、分轨、工程、同意书、条款截图与一页 readme，客户签收后连同哈希归档。半年后客户要在其他媒介复用，凭归档的用途与期限记录重新核对，而不是默认原始许可覆盖新媒介。
+
+## 失败案例与排查
+
+- 把平台许可当成著作权转让：平台允许导出不等于你拥有底层权利，结论必须分开写，见[版权判定](../../copyright-of-ai-output/)。
+- 声音克隆没有主体与范围同意：补同意书并记录用途、期限与撤回方式；缺少同意即阻断，见[声音同意链](../../voice-cloning-consent/)。
+- 交付包只有成品 mp3：补分轨、工程与 readme，让对方能重开与重混，见[交付清单](../../work-deliver-client/)。
+- 修改轮次没有写进合同：客户反复要求免费改，回到合同补轮次与计费边界，见[客户评审流程](../../client-review-workflow/)。
+- 披露口径前后不一致：统一 AI 参与范围的书面表述并与平台要求核对，别在各处写不同版本。
+- 争议时静默改字或删记录：冻结版本，保留旧表述与证据链，交法务而不自行抹除历史。
 
 ## 结课项目：一份可交付的商业项目包
 
@@ -147,9 +160,22 @@ Acceptance records identify version, date, scope and unresolved items. Revisions
 
 ## Step 6: archive and prepare for disputes
 
-Retain the brief, input hashes, prompts, model and version, account and terms dates, human edits, consents, contract, delivery hashes and acceptance. Apply access controls and retention periods; sensitive material does not enter public repositories.
+Retain the brief, input hashes, prompts, model and version, account and terms dates, human edits, consents, contract, delivery hashes and acceptance. Apply access controls and retention periods; sensitive material does not enter public repositories. See [client delivery](../../work-deliver-client/) for the archive fields and [attribution and disclosure](../../attribution-and-disclosure/) for disclosure wording.
 
 For a dispute, freeze relevant versions and records, check original evidence and current terms, and involve legal review where needed. Do not silently rewrite or delete history; corrections retain old and new wording, evidence, affected pages and reviewer.
+
+## Worked case: a commercial audiobook delivery
+
+A client wants opening and closing music for a 40-minute audiobook, for a paid platform distributed in mainland China, with editable stems and a written statement of AI involvement. Write the rights chain as a table before production: text supplied by the client with a licence, self-recorded voice material with consent on file, platform terms screenshotted on the production date, model version and parameters logged, and a re-openable session for manual edits and mixing. Use the [cost map](../../ai-api-cost-map/) to estimate generation, rework, labour and subscription, then set a budget gate. Before delivery, run the [copyright decision](../../copyright-of-ai-output/) item by item over use, asset provenance and platform terms; unknown items block rather than pass. The package contains master, stems, session, consent, terms screenshots and a one-page readme; after sign-off, archive it with checksums. Six months later the client wants to reuse it in another medium: re-check against the recorded use and term, never assume the original permission covers a new medium.
+
+## Failure cases and checks
+
+- Platform permission was treated as a copyright transfer: exporting is allowed, but that is not ownership of underlying rights. Keep the two conclusions separate; see [copyright decision](../../copyright-of-ai-output/).
+- Voice cloning lacked subject and scope consent: obtain consent recording use, term and withdrawal; without it, block delivery; see [voice consent chain](../../voice-cloning-consent/).
+- The package contained only a finished mp3: add stems, session and readme so the recipient can reopen and remix; see [client delivery](../../work-deliver-client/).
+- Revision rounds were not in the contract: the client asks for unlimited free changes; return to the contract and add round limits and billing boundaries; see [client review workflow](../../client-review-workflow/).
+- Disclosure wording was inconsistent: unify the written statement of AI involvement and check it against platform requirements; do not write different versions in different places.
+- A dispute was handled by quietly editing or deleting records: freeze the version, retain the old wording and evidence chain, and escalate to legal rather than erasing history.
 
 ## Capstone: a commercial project package
 

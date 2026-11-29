@@ -20,7 +20,7 @@ model_output: ["音频"]
 model_output_en: ["Audio"]
 model_licence: "AudioCraft 代码为 MIT；官方 MusicGen 权重为 CC BY-NC 4.0，衍生权重另查"
 model_licence_en: "AudioCraft code is MIT; official MusicGen weights are CC BY-NC 4.0; check derivatives separately"
-model_verified: "2026-11-29"
+model_verified: "2026-11-28"
 links: ["[[glossary:melody]]", "[[glossary:midi-protocol]]", "[[instrument:piano]]"]
 instances: ["mutopia-000059", "abcmisc-001329", "groove-000002", "oga-000005"]
 sources: ["https://github.com/facebookresearch/audiocraft", "https://github.com/facebookresearch/audiocraft/blob/main/docs/MUSICGEN.md", "https://github.com/facebookresearch/audiocraft/blob/main/model_cards/MUSICGEN_MODEL_CARD.md", "https://github.com/facebookresearch/audiocraft/blob/main/LICENSE_weights", "https://github.com/facebookresearch/audiocraft/blob/main/CHANGELOG.md", "https://github.com/facebookresearch/audiocraft/blob/main/docs/MUSICGEN_STYLE.md", "https://github.com/facebookresearch/audiocraft/blob/main/model_cards/MUSICGEN_STYLE_MODEL_CARD.md", "2026-11-28 核对 Meta AudioCraft 官方文档、模型卡、权重许可与更新记录；未执行模型推理、微调、商用授权或音质实测，练习为复现协议。"]

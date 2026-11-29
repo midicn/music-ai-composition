@@ -16,7 +16,7 @@ model_form: "网页服务"
 model_input: ["文本", "歌词", "参考音频"]
 model_output: ["音频", "分轨"]
 model_licence: "词曲编唱的产出归属、商用与发行按网易天音与网易云音乐的服务条款；活动规则与付费档会变"
-model_verified: "2026-11-29"
+model_verified: "2026-11-28"
 links: ["[[glossary:strophic-form]]", "[[instrument:zheng]]", "[[glossary:mechanical-license]]"]
 instances: []
 sources:

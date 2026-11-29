@@ -16,7 +16,7 @@ model_form: "本地模型"
 model_input: ["文本", "音频"]
 model_output: ["音频"]
 model_licence: "Stability AI 社区许可：年收入低于门槛可商用，超过需企业许可；开放权重不等于无条件开源"
-model_verified: "2026-11-29"
+model_verified: "2026-11-28"
 links: ["[[glossary:sampler]]", "[[instrument:polysynth]]", "[[glossary:sample-rate]]"]
 instances: []
 sources: ["https://huggingface.co/stabilityai/stable-audio-open-1.0", "https://huggingface.co/stabilityai/stable-audio-open-1.0/blob/main/LICENSE.md", "https://stability.ai/news-updates/introducing-stable-audio-open", "https://stability.ai/news-updates/stable-audio-open-research-paper", "https://stability.ai/license", "https://stability.ai/news-updates/meet-stable-audio-3-the-model-family-built-for-artistic-experimentation-with-open-weight-models", "https://docs.stability.ai/stable-audio.md", "https://github.com/Stability-AI/stable-audio-tools", "Stability AI 官方资料于 2026-11-28 核对；未执行本地推理，练习为复现协议而非实测报告。"]

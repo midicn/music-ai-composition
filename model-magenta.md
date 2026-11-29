@@ -16,7 +16,7 @@ model_form: "开源工具集"
 model_input: ["MIDI", "音频", "文本"]
 model_output: ["MIDI", "音频"]
 model_licence: "代码以 Apache 2.0 为主，各模型与预训练权重分别标注，商用前看具体仓库"
-model_verified: "2026-11-29"
+model_verified: "2026-11-28"
 links: ["[[glossary:midi-protocol]]", "[[instrument:piano]]", "[[glossary:ternary-form]]"]
 instances: []
 sources:

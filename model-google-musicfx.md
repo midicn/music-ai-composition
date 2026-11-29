@@ -16,7 +16,7 @@ model_form: "网页或接口（依具体产品）"
 model_input: ["文本（其他输入依入口核对）"]
 model_output: ["音频"]
 model_licence: "商用与再分发范围随产品与云服务条款变化，需逐项核对"
-model_verified: "2026-11-29"
+model_verified: "2026-11-28"
 links: ["[[glossary:timbre]]", "[[instrument:violin]]", "[[period:contemporary]]"]
 instances: []
 sources:

@@ -24,7 +24,7 @@ instances:
   - oga-000001 | 旋律线朴素，便于对照品牌名放在重拍时是否仍能被听清。
   - oga-000002 | 密度适中的段落，可用来检查小喇叭上中频是否站得住。
 sources:
-  - https://www.ableton.com/en/manual/audio-fx/
+  - https://www.ableton.com/en/live-manual/12/live-audio-effect-reference/
   - https://tech.ebu.ch/publications/r128
 updated: "2026-11-28"
 ---

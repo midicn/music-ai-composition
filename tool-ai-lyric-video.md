@@ -18,7 +18,7 @@ tool_form: "视频编辑器"
 tool_platforms: ["macOS", "Windows", "iOS", "Android"]
 tool_price: "免费 + 订阅"
 tool_jobs: ["字幕", "视频", "发布"]
-tool_verified: "2026-11-29"
+tool_verified: "2026-11-28"
 instances: []
 sources:
   - https://www.w3.org/TR/webvtt1/

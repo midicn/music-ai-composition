@@ -18,7 +18,7 @@ tool_form: "桌面应用"
 tool_platforms: ["macOS", "Windows"]
 tool_price: "订阅"
 tool_jobs: ["视频配乐", "交付", "剪辑"]
-tool_verified: "2026-11-29"
+tool_verified: "2026-11-28"
 instances: []
 sources:
   - https://helpx.adobe.com/premiere/desktop/add-audio-effects/apply-audio-effects/remix-in-premiere.html

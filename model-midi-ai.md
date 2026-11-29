@@ -16,7 +16,7 @@ model_form: "本地模型"
 model_input: ["MIDI", "风格提示", "乐器组合"]
 model_output: ["MIDI"]
 model_licence: "各项目的代码与权重许可不同，训练 MIDI 的来源与商用范围需按仓库说明核对"
-model_verified: "2026-11-29"
+model_verified: "2026-11-28"
 links: ["[[glossary:midi-protocol]]", "[[glossary:phrase]]", "[[instrument:piano]]"]
 instances: []
 sources:

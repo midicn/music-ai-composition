@@ -13,7 +13,7 @@ alias: ["拟音合成层叠", "音效分层", "foley synthesis layering"]
 order: 293
 links: []
 sources:
-  - https://www.ableton.com/en/manual/audio-fx/
+  - https://www.ableton.com/en/live-manual/12/live-audio-effect-reference/
   - https://github.com/facebookresearch/audiocraft
   - https://www.fmod.com/docs/2.04/studio/glossary.html
 updated: "2026-11-29"

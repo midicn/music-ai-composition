@@ -13,7 +13,7 @@ alias: ["音效分类", "音效任务单", "sound design brief"]
 order: 291
 links: []
 sources:
-  - https://www.ableton.com/en/manual/audio-fx/
+  - https://www.ableton.com/en/live-manual/12/live-audio-effect-reference/
   - https://www.fmod.com/docs/2.04/studio/glossary.html
   - https://www.audiokinetic.com/
 updated: "2026-11-29"

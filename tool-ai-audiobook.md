@@ -18,7 +18,7 @@ tool_form: "服务"
 tool_platforms: ["浏览器", "macOS", "Windows"]
 tool_price: "按量 + 订阅"
 tool_jobs: ["有声书", "旁白", "本地化"]
-tool_verified: "2026-11-29"
+tool_verified: "2026-11-28"
 instances: []
 sources:
   - https://www.w3.org/TR/speech-synthesis/

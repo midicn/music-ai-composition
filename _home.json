@@ -261,6 +261,13 @@
             "zh": "补强路径 · 8 节 · 可验收",
             "en": "Added path · 8 steps · checkable"
           }
+        },
+        {
+          "id": "learn/foundations",
+          "meta": {
+            "zh": "基础原理 · 9 步 · 可验收",
+            "en": "Foundations · 9 steps · checkable"
+          }
         }
       ]
     },
@@ -527,6 +534,19 @@
     "project-api-cost-control",
     "project-game-level-audio",
     "project-client-revision-system",
-    "project-portfolio-maintenance"
+    "project-portfolio-maintenance",
+    "project-evaluation-gate",
+    "project-midi-arrangement",
+    "project-prompt-versioning",
+    "lab-capability-boundary",
+    "lab-model-selection",
+    "lab-revision-cost",
+    "reference-film-formats",
+    "reference-game-loop-formats",
+    "reference-midi-protocols",
+    "concept-when-not-to-use",
+    "concept-evaluation-tradeoffs",
+    "concept-midi-vs-audio",
+    "learn/foundations"
   ]
 }

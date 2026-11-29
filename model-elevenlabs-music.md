@@ -16,7 +16,7 @@ model_form: "网页服务"
 model_input: ["文本", "参考音频", "人声"]
 model_output: ["音频", "音效", "人声轨"]
 model_licence: "商用范围按订阅与声音授权核对，克隆声音需取得本人同意"
-model_verified: "2026-11-29"
+model_verified: "2026-11-28"
 links: ["[[glossary:sync-license]]", "[[instrument:voice]]", "[[glossary:reverb]]"]
 instances: []
 sources:

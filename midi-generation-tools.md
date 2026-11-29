@@ -17,8 +17,8 @@ instances:
   - abcmisc-000001 | A Good Night 短小、句读清楚，适合做主题与伴奏骨架草稿，对照力度与微时序是否有呼吸。
   - abcmisc-000002 | Braneles Chasene 装饰音多，适合检查生成 MIDI 是否把装饰并进主音、切分是否被规整。
 sources:
-  - https://www.midi.org/specifications
-  - https://music21.readthedocs.io/
+  - https://www.music21.org/music21docs/
+  - https://www.midi.org/specifications/midi-1-0-detailed-specification/
 updated: "2026-11-28"
 ---
 

@@ -16,7 +16,7 @@ model_form: "网页服务"
 model_input: ["文本", "主题", "韵脚约束"]
 model_output: ["文本"]
 model_licence: "输出可否商用、输入是否用于训练、模仿在世词作者的限制需按各服务条款核对，训练语料中的歌词授权亦需确认"
-model_verified: "2026-11-29"
+model_verified: "2026-11-28"
 links: ["[[glossary:text-painting]]", "[[glossary:melody]]", "[[instrument:voice]]"]
 instances: []
 sources:

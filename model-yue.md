@@ -16,7 +16,7 @@ model_form: "本地模型 / 项目在线入口"
 model_input: ["歌词", "文本"]
 model_output: ["音频"]
 model_licence: "代码与模型权重分别授权；原始 YuE、YuE2 及公司商用按对应版本许可核对"
-model_verified: "2026-11-29"
+model_verified: "2026-11-28"
 links: ["[[glossary:strophic-form]]", "[[glossary:timbre]]", "[[glossary:stems]]"]
 instances: []
 sources:

@@ -20,7 +20,7 @@ model_output: ["频谱表示", "还原音频"]
 model_output_en: ["Spectrogram representations", "Reconstructed audio"]
 model_licence: "riffusion-hobby 代码为 MIT；模型权重许可及后续在线条款分别核对"
 model_licence_en: "riffusion-hobby code is MIT; check model-weight licences and later online-service terms separately"
-model_verified: "2026-11-29"
+model_verified: "2026-11-28"
 links: ["[[glossary:sampler]]", "[[glossary:tempo]]", "[[instrument:electronic-drums]]"]
 instances:
   - atepp-000001 | 用固定音符的短动机做频谱重建对照，检查首尾接缝与瞬态是否被抹平。

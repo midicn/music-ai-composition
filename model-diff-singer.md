@@ -20,7 +20,7 @@ model_output: ["合成歌声音频"]
 model_output_en: ["Synthesized singing audio"]
 model_licence: "原始仓库代码为 MIT；分支、声库与数据许可分别核对"
 model_licence_en: "Original repository code is MIT; check fork, voice and data licences separately"
-model_verified: "2026-11-29"
+model_verified: "2026-11-28"
 links: ["[[instrument:voice]]", "[[glossary:pitch]]", "[[glossary:vibrato]]"]
 instances: []
 sources:

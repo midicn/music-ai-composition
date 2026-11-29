@@ -18,7 +18,7 @@ links: []
 sources:
   - https://tech.ebu.ch/publications/r128
   - https://www.itu.int/rec/R-REC-BS.1116-3-201502-I/en
-  - https://www.ableton.com/en/manual/audio-fx/
+  - https://www.ableton.com/en/live-manual/12/live-audio-effect-reference/
 updated: "2026-11-29"
 ---
 

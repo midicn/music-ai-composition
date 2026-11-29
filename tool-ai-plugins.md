@@ -18,7 +18,7 @@ tool_form: "插件"
 tool_platforms: ["macOS", "Windows"]
 tool_price: "买断"
 tool_jobs: ["混音", "母带", "人声制作"]
-tool_verified: "2026-11-29"
+tool_verified: "2026-11-28"
 instances: []
 sources:
   - https://helpcenter.celemony.com/M5/doc/melodyneAssistant5/en/M5tour_QuickStart_assistant?env=live

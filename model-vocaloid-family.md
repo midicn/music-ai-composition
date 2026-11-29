@@ -16,7 +16,7 @@ model_form: "本地模型"
 model_input: ["MIDI", "歌词", "音符"]
 model_output: ["人声", "音频"]
 model_licence: "声库与编辑器的商用条款、署名要求、声优同意范围需按各声库的 EULA 核对，录音与训练来源以厂商说明为准"
-model_verified: "2026-11-29"
+model_verified: "2026-11-28"
 links: ["[[glossary:vibrato]]", "[[glossary:timbre]]", "[[instrument:voice]]"]
 instances: []
 sources:

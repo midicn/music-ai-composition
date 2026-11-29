@@ -2610,7 +2610,7 @@
       "id": "lab-seed-repeatability",
       "current_cat": "C",
       "title": "种子复现实测",
-      "module": "generation-and-editing",
+      "module": "prompts",
       "action": "add",
       "priority": "P1",
       "content_type": "lab",
@@ -2792,6 +2792,149 @@
       "content_type": "project",
       "visual_need": "diagram",
       "notes": "P3 项目型补强：四个薄模块各补从需求到交付的完整案例，可核查验收；不重做已升级条目。"
+    },
+    {
+      "id": "project-evaluation-gate",
+      "current_cat": "H",
+      "title": "候选验收闸门",
+      "module": "evaluation-rights",
+      "action": "add",
+      "priority": "P1",
+      "content_type": "project",
+      "visual_need": "diagram",
+      "notes": "P4 内容深化：补齐零覆盖模块的项目/实测/参考/概念类型，可核查验收；不重做已升级条目。"
+    },
+    {
+      "id": "project-midi-arrangement",
+      "current_cat": "C",
+      "title": "MIDI 编曲交付",
+      "module": "midi-arrangement",
+      "action": "add",
+      "priority": "P1",
+      "content_type": "project",
+      "visual_need": "diagram",
+      "notes": "P4 内容深化：补齐零覆盖模块的项目/实测/参考/概念类型，可核查验收；不重做已升级条目。"
+    },
+    {
+      "id": "project-prompt-versioning",
+      "current_cat": "B",
+      "title": "提示词版本管理",
+      "module": "prompts",
+      "action": "add",
+      "priority": "P1",
+      "content_type": "project",
+      "visual_need": "diagram",
+      "notes": "P4 内容深化：补齐零覆盖模块的项目/实测/参考/概念类型，可核查验收；不重做已升级条目。"
+    },
+    {
+      "id": "lab-capability-boundary",
+      "current_cat": "A",
+      "title": "能力边界判别实验",
+      "module": "foundations",
+      "action": "add",
+      "priority": "P1",
+      "content_type": "lab",
+      "visual_need": "diagram",
+      "notes": "P4 内容深化：补齐零覆盖模块的项目/实测/参考/概念类型，可核查验收；不重做已升级条目。"
+    },
+    {
+      "id": "lab-model-selection",
+      "current_cat": "I",
+      "title": "模型选型对照实验",
+      "module": "tools",
+      "action": "add",
+      "priority": "P1",
+      "content_type": "lab",
+      "visual_need": "diagram",
+      "notes": "P4 内容深化：补齐零覆盖模块的项目/实测/参考/概念类型，可核查验收；不重做已升级条目。"
+    },
+    {
+      "id": "lab-revision-cost",
+      "current_cat": "H",
+      "title": "改稿成本核算实验",
+      "module": "projects-career",
+      "action": "add",
+      "priority": "P1",
+      "content_type": "lab",
+      "visual_need": "diagram",
+      "notes": "P4 内容深化：补齐零覆盖模块的项目/实测/参考/概念类型，可核查验收；不重做已升级条目。"
+    },
+    {
+      "id": "reference-film-formats",
+      "current_cat": "F",
+      "title": "影视音频交付格式",
+      "module": "film-video-podcast",
+      "action": "add",
+      "priority": "P1",
+      "content_type": "reference",
+      "visual_need": "diagram",
+      "notes": "P4 内容深化：补齐零覆盖模块的项目/实测/参考/概念类型，可核查验收；不重做已升级条目。"
+    },
+    {
+      "id": "reference-game-loop-formats",
+      "current_cat": "F",
+      "title": "游戏循环格式对照",
+      "module": "game-interactive",
+      "action": "add",
+      "priority": "P1",
+      "content_type": "reference",
+      "visual_need": "diagram",
+      "notes": "P4 内容深化：补齐零覆盖模块的项目/实测/参考/概念类型，可核查验收；不重做已升级条目。"
+    },
+    {
+      "id": "reference-midi-protocols",
+      "current_cat": "C",
+      "title": "MIDI 协议与格式对照",
+      "module": "midi-arrangement",
+      "action": "add",
+      "priority": "P1",
+      "content_type": "reference",
+      "visual_need": "diagram",
+      "notes": "P4 内容深化：补齐零覆盖模块的项目/实测/参考/概念类型，可核查验收；不重做已升级条目。"
+    },
+    {
+      "id": "concept-when-not-to-use",
+      "current_cat": "A",
+      "title": "何时不该用 AI",
+      "module": "game-interactive",
+      "action": "add",
+      "priority": "P1",
+      "content_type": "concept",
+      "visual_need": "diagram",
+      "notes": "P4 内容深化：补齐零覆盖模块的项目/实测/参考/概念类型，可核查验收；不重做已升级条目。"
+    },
+    {
+      "id": "concept-evaluation-tradeoffs",
+      "current_cat": "H",
+      "title": "评测的四种权衡",
+      "module": "evaluation-rights",
+      "action": "add",
+      "priority": "P1",
+      "content_type": "concept",
+      "visual_need": "diagram",
+      "notes": "P4 内容深化：补齐零覆盖模块的项目/实测/参考/概念类型，可核查验收；不重做已升级条目。"
+    },
+    {
+      "id": "concept-midi-vs-audio",
+      "current_cat": "C",
+      "title": "MIDI 与音频的差别",
+      "module": "midi-arrangement",
+      "action": "add",
+      "priority": "P1",
+      "content_type": "concept",
+      "visual_need": "diagram",
+      "notes": "P4 内容深化：补齐零覆盖模块的项目/实测/参考/概念类型，可核查验收；不重做已升级条目。"
+    },
+    {
+      "id": "learn/foundations",
+      "current_cat": "A",
+      "title": "基础原理路径",
+      "module": "foundations",
+      "action": "add",
+      "priority": "P1",
+      "content_type": "path",
+      "visual_need": "diagram",
+      "notes": "P4 内容深化：补 foundations 零路径入口，覆盖 12 模块全路径入口。"
     }
   ]
 }

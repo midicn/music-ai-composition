@@ -14,7 +14,7 @@ order: 305
 links: []
 instances: []
 sources:
-  - https://www.ableton.com/en/manual/audio-fx/
+  - https://www.ableton.com/en/live-manual/12/live-audio-effect-reference/
   - https://www.ableton.com/en/live-manual/12/live-audio-effect-reference/
   - https://www.izotope.com/en/products/rx.html
   - https://github.com/facebookresearch/demucs

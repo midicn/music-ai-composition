@@ -17,8 +17,8 @@ instances:
   - abcmisc-000001 | A Good Night 是 96 秒的传统短曲，句读清楚、落点明确，适合对照文字走向描述与起音、最高音、落点的指定。
   - abcmisc-000002 | Braneles Chasene 出自 Dave Tarras，带滑音与装饰，适合检查参考片段是否借走整段旋律以及主动改三处的复核。
 sources:
-  - https://www.midi.org/specifications
-  - https://music21.readthedocs.io/
+  - https://www.music21.org/music21docs/
+  - https://www.midi.org/specifications/midi-1-0-detailed-specification/
 updated: "2026-11-28"
 ---
 

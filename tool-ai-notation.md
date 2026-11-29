@@ -18,7 +18,7 @@ tool_form: "桌面应用"
 tool_platforms: ["macOS", "Windows"]
 tool_price: "买断"
 tool_jobs: ["记谱", "编曲", "交付"]
-tool_verified: "2026-11-29"
+tool_verified: "2026-11-28"
 instances: []
 sources:
   - https://basicpitch.spotify.com/about?wptouch_preview_theme=enabled

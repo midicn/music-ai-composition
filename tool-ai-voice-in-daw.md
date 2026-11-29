@@ -18,7 +18,7 @@ tool_form: "插件"
 tool_platforms: ["macOS", "Windows"]
 tool_price: "订阅"
 tool_jobs: ["人声制作", "编曲", "样带"]
-tool_verified: "2026-11-29"
+tool_verified: "2026-11-28"
 instances: []
 sources:
   - https://docs.acestudio.ai/daw-integration

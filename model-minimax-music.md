@@ -16,7 +16,7 @@ model_form: "服务 / 开放权重"
 model_input: ["歌词", "文本（其他输入依入口核对）"]
 model_output: ["音频"]
 model_licence: "在线服务、代码和模型权重分别适用对应条款，使用前核对所选版本"
-model_verified: "2026-11-29"
+model_verified: "2026-11-28"
 links: ["[[glossary:stems]]", "[[glossary:tempo]]", "[[instrument:polysynth]]"]
 instances: []
 sources:

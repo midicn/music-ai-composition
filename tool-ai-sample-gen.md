@@ -18,7 +18,7 @@ tool_form: "服务"
 tool_platforms: ["macOS", "Windows"]
 tool_price: "订阅"
 tool_jobs: ["声音设计", "编曲", "采样"]
-tool_verified: "2026-11-29"
+tool_verified: "2026-11-28"
 instances: []
 sources:
   - https://stability.ai/guides/stable-audio-3-prompt-guide

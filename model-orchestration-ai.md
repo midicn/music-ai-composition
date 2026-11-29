@@ -16,7 +16,7 @@ model_form: "网页服务"
 model_input: ["MIDI", "钢琴谱", "风格描述"]
 model_output: ["MIDI", "音频"]
 model_licence: "生成式服务的产出归属与署名要求随档位变化，规则式功能的产出按软件许可，均需按官方条款核对"
-model_verified: "2026-11-29"
+model_verified: "2026-11-28"
 links: ["[[glossary:voicing]]", "[[instrument:violin]]", "[[period:romantic]]"]
 instances: []
 sources:

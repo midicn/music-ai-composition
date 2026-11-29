@@ -71,6 +71,19 @@ updated: "2026-11-28"
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","C5","G4","E4","C4","G3"],"label":"单件乐器参照","label_en":"Single-instrument reference","hint":"这里只播放预设乐器，没有运行正向或反向提示。排除条件是否有效需要比较生成器的真实输出。","hint_en":"This plays a preset instrument without running positive or negative prompts. Evaluate exclusions using actual generator outputs."}
 ```
+
+## 失败案例与排查
+
+- 把"不要鼓组"写进普通描述就当排除项：先确认平台是否有独立的负面条件字段，普通文字里写否定不等于启用该通道。
+- 一次改动多个条件：把配器、音色、空间一起改，无法判断是哪一项起了作用，回到一次只改一件事。
+- 排除鼓组后连想要的打击质感也消失：缩小排除范围，或改用正向编制描述，不要继续加强否定句。
+- 随机条件未固定就下结论：多生成几条再比较；只凭一条输出判断排除是否生效并不可靠。
+- 用现成 MIDI 证明排除成功：这些曲目并非用负面提示生成，只能作流程对照，不能当模型能力证据。
+- 平台不支持负面条件却反复试：改用正向描述（如独奏钢琴、无人声）并筛选候选，必要时编辑或分轨，同时核对素材权利。
+
+## 练习与验收标准
+
+选一个目标编制，先写清正向描述，再在支持排除项的平台上做"有无排除项"的对照，一次只改一项并保留前后输出。验收标准是：先确认了平台能力并如实记录；正向描述在两次生成中完全一致；只改一个排除项；记录了目标是否下降与其他声部是否受损；随机不可固定时用多条样本比较；无负面条件时改用正向编制与筛选并核对权利。把提示、输出与判定放在一起，交给另一位读者只凭记录复述你的结论；若对方需要追问哪一项起了作用，就说明对照还不够干净。
 :::
 
 ::: en
@@ -122,4 +135,17 @@ If rounds two and three both damage other parts, the exclusion is imprecise or t
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","C5","G4","E4","C4","G3"],"label":"Single-instrument reference","label_en":"Single-instrument reference","hint":"This plays a preset instrument without running positive or negative prompts. Evaluate exclusions using actual generator outputs.","hint_en":"This plays a preset instrument without running positive or negative prompts. Evaluate exclusions using actual generator outputs."}
 ```
+
+## Failure cases and checks
+
+- "No drums" written into an ordinary prompt was treated as an exclusion: first confirm whether the platform has a dedicated negative-conditioning field; a negation in plain text is not that channel.
+- Several conditions were changed at once: instrumentation, timbre and space together make it impossible to attribute the effect. Return to changing one item at a time.
+- Removing drums also removed a wanted percussive texture: narrow the exclusion or switch to a positive arrangement description rather than strengthening the negation.
+- A verdict was reached without fixing randomness: generate several samples before comparing; one output is not enough to judge an exclusion.
+- Existing MIDI was used to prove a successful exclusion: those tracks were not generated with negative prompts and can only serve as workflow comparisons, not capability evidence.
+- The platform has no negative feature but attempts continue: use a positive arrangement such as solo piano or no vocals, reject unsuitable candidates, and verify asset permissions where editing or separation is needed.
+
+## Exercise and acceptance criteria
+
+Pick a target ensemble, write the positive description first, then run a with-and-without-exclusion comparison on a platform that supports exclusions, changing one item at a time and keeping both outputs. Criteria: capability was confirmed and recorded honestly; the positive description is identical in both runs; only one exclusion changed; the record notes whether the target decreased and whether other parts suffered; several samples were compared where randomness could not be fixed; and without a negative feature a positive arrangement plus filtering was used with permissions checked. Keep prompts, outputs and the verdict together, and ask another reader to restate your conclusion from the record alone; if they must ask which item had the effect, the comparison is not clean enough.
 :::

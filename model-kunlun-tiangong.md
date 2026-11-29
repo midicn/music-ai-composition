@@ -16,7 +16,7 @@ model_form: "网页服务"
 model_input: ["文本", "歌词", "参考音频"]
 model_output: ["音频"]
 model_licence: "生成歌曲的使用、商用与发行按天工与 Mureka 的当前条款；公测期的免费策略不代表现在的授权"
-model_verified: "2026-11-29"
+model_verified: "2026-11-28"
 links: ["[[glossary:timbre]]", "[[instrument:pipa]]", "[[glossary:binary-form]]"]
 instances: []
 sources:

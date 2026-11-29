@@ -3,8 +3,8 @@
   "host": "ai.midicn.com",
   "name": "AI 做音乐",
   "updated": "2026-11-29",
-  "total_planned": 229,
-  "done": 229,
+  "total_planned": 242,
+  "done": 242,
   "batches": [
     {
       "id": "M9-a",
@@ -111,6 +111,27 @@
         "project-portfolio-maintenance"
       ],
       "note": "基础原理/API本地/游戏交互/项目维护各补 project 型实战；不重做已升级的 223 条。"
+    },
+    {
+      "id": "professional-p4",
+      "title": "内容深化：内容类型缺口与概念深度",
+      "status": "done",
+      "entries": [
+        "project-evaluation-gate",
+        "project-midi-arrangement",
+        "project-prompt-versioning",
+        "lab-capability-boundary",
+        "lab-model-selection",
+        "lab-revision-cost",
+        "reference-film-formats",
+        "reference-game-loop-formats",
+        "reference-midi-protocols",
+        "concept-when-not-to-use",
+        "concept-evaluation-tradeoffs",
+        "concept-midi-vs-audio",
+        "learn/foundations"
+      ],
+      "note": "补齐 project/lab/reference/concept 零覆盖缺口共 12 条，新增基础原理路径；修 3 条深度缺项；不重做已升级条目。"
     }
   ]
 }

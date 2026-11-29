@@ -20,7 +20,7 @@ model_output: ["音频（时长及编辑功能按版本）"]
 model_output_en: ["Audio with version-specific duration and editing features"]
 model_licence: "托管服务、开放权重和企业合同分别核对许可；以具体模型和入口为准"
 model_licence_en: "Check hosted-service, open-weight and enterprise terms separately for the exact model and interface"
-model_verified: "2026-11-29"
+model_verified: "2026-11-28"
 links: ["[[glossary:sampler]]", "[[instrument:polysynth]]", "[[glossary:reverb]]"]
 instances:
   - atepp-000001 | 作为固定织体参照，检查生成段落的低频与编制是否贴合同一素材。
