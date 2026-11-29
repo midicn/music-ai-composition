@@ -16,7 +16,7 @@ model_form: "本地模型"
 model_input: ["混音音频"]
 model_output: ["分轨"]
 model_licence: "代码许可与预训练权重许可要分开核对，训练素材的授权范围以官方仓库与数据集说明为准"
-model_verified: "2026-10-30"
+model_verified: "2026-11-29"
 links: ["[[glossary:stems]]", "[[glossary:phase]]", "[[instrument:drum-kit]]"]
 instances: []
 sources:

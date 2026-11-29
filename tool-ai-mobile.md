@@ -18,7 +18,7 @@ tool_form: "手机应用"
 tool_platforms: ["iOS", "Android"]
 tool_price: "免费 + 订阅"
 tool_jobs: ["录音", "编曲", "分享"]
-tool_verified: "2026-10-31"
+tool_verified: "2026-11-29"
 instances: []
 sources:
   - https://support.apple.com/en-gb/guide/garageband-iphone/chs39284d66/ios

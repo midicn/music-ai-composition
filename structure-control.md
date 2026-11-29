@@ -14,8 +14,8 @@ order: 131
 links: ["[[glossary:ternary-form]]", "[[glossary:strophic-form]]", "[[glossary:cadence]]"]
 instances: ["thesession-015842", "atepp-007103", "mutopia-000498", "cyberhymnal-001486"]
 sources:
-  - "Walter Piston, Harmony 与 William Caplin, Classical Form（Oxford）中关于段落划分与终止式的判断。"
-  - "文本提示里的段落标记与结构控制，依据公开模型文档与制作实践。"
+  - https://help.suno.com/en/articles/6141505
+  - https://www.ableton.com/en/manual/
 updated: "2026-11-28"
 ---
 

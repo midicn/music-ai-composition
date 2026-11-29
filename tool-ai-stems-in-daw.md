@@ -18,7 +18,7 @@ tool_form: "插件"
 tool_platforms: ["macOS", "Windows"]
 tool_price: "买断"
 tool_jobs: ["混音", "剪辑", "声音设计"]
-tool_verified: "2026-10-30"
+tool_verified: "2026-11-29"
 instances: []
 sources:
   - https://support.apple.com/en-lamr/guide/logicpro/lgcp61bae908/12.3/mac/15.6

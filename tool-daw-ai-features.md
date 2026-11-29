@@ -18,7 +18,7 @@ tool_form: "桌面应用"
 tool_platforms: ["macOS", "Windows"]
 tool_price: "买断或订阅，以厂商当前页面为准"
 tool_jobs: ["编曲", "剪辑", "混音"]
-tool_verified: "2026-11-28"
+tool_verified: "2026-11-29"
 instances: []
 sources:
   - https://support.apple.com/en-ca/guide/logicpro/lgcpbf624405/mac

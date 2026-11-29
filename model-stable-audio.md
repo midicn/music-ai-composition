@@ -20,7 +20,7 @@ model_output: ["音频（时长及编辑功能按版本）"]
 model_output_en: ["Audio with version-specific duration and editing features"]
 model_licence: "托管服务、开放权重和企业合同分别核对许可；以具体模型和入口为准"
 model_licence_en: "Check hosted-service, open-weight and enterprise terms separately for the exact model and interface"
-model_verified: "2026-11-02"
+model_verified: "2026-11-29"
 links: ["[[glossary:sampler]]", "[[instrument:polysynth]]", "[[glossary:reverb]]"]
 instances:
   - atepp-000001 | 作为固定织体参照，检查生成段落的低频与编制是否贴合同一素材。
@@ -35,7 +35,7 @@ updated: "2026-11-28"
 ::: zh
 ## 读者前提与学习目标
 
-前提：你能打开官网或具体模型入口并读到条款，能导出音频并检查文件属性；不需要先跑通生成。学完后你应该能分清系列中不同代际与用途的模型，按具体版本核对输入、时长与编辑功能，用固定织体参照检查结构、音色与结尾，并把本地维护与在线服务的成本分别比较。本页把官方声明、编辑实测与编辑推断分开写：版本与功能来自官方页面，导出验收是可复算的操作，选型建议是推断，均按核验日 2026-11-02 记录，不写永久承诺。
+前提：你能打开官网或具体模型入口并读到条款，能导出音频并检查文件属性；不需要先跑通生成。学完后你应该能分清系列中不同代际与用途的模型，按具体版本核对输入、时长与编辑功能，用固定织体参照检查结构、音色与结尾，并把本地维护与在线服务的成本分别比较。本页把官方声明、编辑实测与编辑推断分开写：版本与功能来自官方页面，导出验收是可复算的操作，选型建议是推断，均按核验日 2026-11-29 记录，不写永久承诺。
 
 ## 具体的产出
 

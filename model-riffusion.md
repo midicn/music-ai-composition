@@ -20,7 +20,7 @@ model_output: ["频谱表示", "还原音频"]
 model_output_en: ["Spectrogram representations", "Reconstructed audio"]
 model_licence: "riffusion-hobby 代码为 MIT；模型权重许可及后续在线条款分别核对"
 model_licence_en: "riffusion-hobby code is MIT; check model-weight licences and later online-service terms separately"
-model_verified: "2026-11-02"
+model_verified: "2026-11-29"
 links: ["[[glossary:sampler]]", "[[glossary:tempo]]", "[[instrument:electronic-drums]]"]
 instances:
   - atepp-000001 | 用固定音符的短动机做频谱重建对照，检查首尾接缝与瞬态是否被抹平。
@@ -35,7 +35,7 @@ updated: "2026-11-28"
 ::: zh
 ## 读者前提与学习目标
 
-前提：你能读开源仓库的 README 并区分早期 riffusion-hobby 与后续在线产品，能导出音频并检查首尾接缝；不需要先跑通模型。学完后你应该能写清仓库版本与模型权重，保存提示和采样参数，用固定音符参照检查频谱重建伪影、瞬态与循环接缝，并把在线产品的能力另按其当前文档核验。本页把官方声明、编辑实测与编辑推断分开写：代码许可与项目范围来自仓库，接缝核对是可复算的操作，产品对照是推断，均按核验日 2026-11-02 记录，不写永久承诺。
+前提：你能读开源仓库的 README 并区分早期 riffusion-hobby 与后续在线产品，能导出音频并检查首尾接缝；不需要先跑通模型。学完后你应该能写清仓库版本与模型权重，保存提示和采样参数，用固定音符参照检查频谱重建伪影、瞬态与循环接缝，并把在线产品的能力另按其当前文档核验。本页把官方声明、编辑实测与编辑推断分开写：代码许可与项目范围来自仓库，接缝核对是可复算的操作，产品对照是推断，均按核验日 2026-11-29 记录，不写永久承诺。
 
 ## 用武之地
 

@@ -20,7 +20,7 @@ model_output: ["合成歌声", "音频导出或桥接回传"]
 model_output_en: ["Synthesized vocals", "Audio export or Bridge streaming"]
 model_licence: "按具体声音、输入材料和当前条款核对使用范围"
 model_licence_en: "Check permitted use for the specific voice, input material and current terms"
-model_verified: "2026-11-02"
+model_verified: "2026-11-29"
 links: ["[[instrument:voice]]", "[[glossary:vibrato]]", "[[glossary:timbre]]"]
 instances:
   - mutopia-000038 | Херувимская Пѣснь 是 178 秒的浪漫时期声乐曲，长音与乐句多，适合对照逐字音高曲线与长音非直线的处理。

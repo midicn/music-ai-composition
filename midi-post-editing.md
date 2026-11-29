@@ -13,7 +13,9 @@ alias: ["音符编辑", "MIDI 精修", "MIDI editing"]
 order: 5
 links: ["[[glossary:velocity]]", "[[glossary:rubato]]", "[[glossary:legato]]"]
 instances: ["atepp-001283", "abcmisc-000554", "giantmidi-004005", "musicnet-000090"]
-sources: ["MIDI 演奏信息的处理方法（音序器公开文档）。", "力度曲线与微时序的经验规则，参考制作惯例。"]
+sources:
+  - https://www.ableton.com/en/manual/editing-midi/
+  - https://helpcenter.celemony.com/M5/doc/melodyneAssistant5/en/M5tour_QuickStart_assistant?env=live
 updated: "2026-11-28"
 ---
 

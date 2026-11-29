@@ -13,7 +13,9 @@ alias: ["和弦锁定", "锁定和声", "chord lock"]
 order: 133
 links: ["[[glossary:borrowed-chord]]", "[[glossary:modulation]]", "[[glossary:pivot-chord]]"]
 instances: ["pdmx-000575 | G 小调恰空以固定低音型贯穿变奏，适合观察低声部锚点与上方和声变化", "giantmidi-000504 | Folia 的和声骨架适合按级数记录反复出现的低音与终止", "giantmidi-004867 | G 大调恰空适合比较固定低音上的和声节奏与声部连接", "pdmx-002370 | 浪漫派钢琴材料，适合练习在复杂声部中区分低音、延留音与真正换和弦"]
-sources: ["Walter Piston, Harmony（Norton）与 Aldwell & Schachter, Harmony and Voice Leading 中关于级数、转位与转调的写法。", "文本条件中的调性与和弦表达，依据公开模型文档。"]
+sources:
+  - https://www.ableton.com/en/manual/editing-midi/
+  - https://help.suno.com/en/articles/6141505
 updated: "2026-11-28"
 ---
 

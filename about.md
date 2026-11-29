@@ -13,7 +13,8 @@ alias: [关于, 说明, AI 音乐说明, about, ai]
 order: 99
 updated: 2026-11-28
 sources:
-  - 本站自订说明，据实描述这里的内容范围与编写约定
+  - https://www.ableton.com/en/manual/
+  - https://www.copyright.gov/ai/
 ---
 
 ::: zh

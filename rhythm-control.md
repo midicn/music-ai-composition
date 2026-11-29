@@ -13,7 +13,9 @@ alias: ["节奏控制", "律动控制", "rhythm control"]
 order: 10
 links: ["[[glossary:syncopation]]", "[[glossary:tempo]]", "[[glossary:midi-protocol]]"]
 instances: ["groove-000000", "groove-000002", "abcmisc-000288", "abcmisc-001334"]
-sources: ["律动的构成要素，参考流行音乐制作惯例。", "量化与人性化的取舍；编曲实践是主要依据。"]
+sources:
+  - https://www.ableton.com/en/live-manual/12/using-grooves/
+  - https://www.ableton.com/en/manual/editing-midi/
 updated: "2026-11-28"
 ---
 

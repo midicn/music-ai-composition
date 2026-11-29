@@ -16,7 +16,7 @@ model_form: "网页服务"
 model_input: ["语音", "视频音轨"]
 model_output: ["语音"]
 model_licence: "免费额度、上传音频的保留与使用、商用条款需按 Adobe 账户条款核对"
-model_verified: "2026-10-30"
+model_verified: "2026-11-29"
 links: ["[[glossary:noise-floor]]", "[[glossary:signal-to-noise]]", "[[instrument:popular-voice]]"]
 instances: []
 sources:

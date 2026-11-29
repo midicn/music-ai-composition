@@ -13,7 +13,9 @@ alias: ["响度对齐", "参考对齐", "reference loudness"]
 order: 142
 links: ["[[glossary:reference-track]]", "[[glossary:lufs]]", "[[glossary:loudness-normalization]]"]
 instances: ["atepp-001114 | 现场钢琴录音的 MIDI 记录，适合练习固定乐句复听并观察演奏密度差异", "groove-000000 | 短节奏循环，适合练习统一起点、重复段落与节奏层级比较", "openscore-000270 | 声乐与钢琴歌曲素材，适合练习定位人声和伴奏的主次关系", "atepp-001283 | 抒情夜曲，适合练习在长乐句中保持相同比较窗口"]
-sources: ["ITU-R BS.1770 与 EBU R128 关于整合响度、真峰值与平台归一化的定义。", "电平对齐后的参考比较方法，依据听感训练与混音实践。"]
+sources:
+  - https://www.itu.int/rec/R-REC-BS.1770-5-202311-I/
+  - https://tech.ebu.ch/publications/r128
 updated: "2026-11-28"
 ---
 

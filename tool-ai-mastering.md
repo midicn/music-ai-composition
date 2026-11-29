@@ -18,7 +18,7 @@ tool_form: "服务"
 tool_platforms: ["macOS", "Windows"]
 tool_price: "按量"
 tool_jobs: ["母带", "交付"]
-tool_verified: "2026-10-30"
+tool_verified: "2026-11-29"
 instances: []
 sources:
   - https://www.izotope.com/community/blog/how-to-use-master-assistant-in-ozone

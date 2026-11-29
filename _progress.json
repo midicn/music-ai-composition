@@ -2,9 +2,9 @@
   "site": "ai",
   "host": "ai.midicn.com",
   "name": "AI 做音乐",
-  "updated": "2026-11-03",
-  "total_planned": 189,
-  "done": 189,
+  "updated": "2026-11-29",
+  "total_planned": 223,
+  "done": 223,
   "batches": [
     {
       "id": "M9-a",
@@ -61,6 +61,42 @@
         "reference-vs-description"
       ],
       "note": "新增8篇双语实操工作表，深度改写8篇；审查并清理不成立的试听说明。其他未改事实不表示均已独立核实。"
+    },
+    {
+      "id": "professional-p2",
+      "title": "内容补强：薄模块、学习路径与可复现实测",
+      "status": "done",
+      "entries": [
+        "ai-music-capability-boundary",
+        "probabilistic-generation-basics",
+        "human-in-the-loop-decisions",
+        "ai-music-literacy-map",
+        "local-model-hardware-budget",
+        "api-task-schema",
+        "batch-generation-queue",
+        "local-api-output-parity",
+        "game-state-transition-map",
+        "game-loop-seam-audit",
+        "game-audio-runtime-budget",
+        "game-audio-handoff-sheet",
+        "sound-design-taxonomy",
+        "transient-tail-acceptance",
+        "foley-vs-synth-layering",
+        "spatial-audio-ai",
+        "lab-prompt-one-variable",
+        "lab-seed-repeatability",
+        "lab-reference-audio-ab",
+        "lab-stem-sum-check",
+        "lab-loudness-match",
+        "lab-loop-seam-20",
+        "lab-vocal-intelligibility",
+        "lab-cue-hit-alignment",
+        "lab-rights-check-one-project",
+        "lab-cost-rework",
+        "learn/sound-design",
+        "learn/evaluation"
+      ],
+      "note": "基础原理/API本地/游戏交互/声音设计各补 4 条；新增声音设计与评测两条学习路径；10 条可复现实测；不重做已升级的 195 条。"
     }
   ]
 }

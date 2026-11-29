@@ -18,7 +18,7 @@ tool_form: "服务"
 tool_platforms: ["macOS", "Windows", "Linux"]
 tool_price: "按量"
 tool_jobs: ["交付", "声音设计", "编曲"]
-tool_verified: "2026-10-30"
+tool_verified: "2026-11-29"
 instances: []
 sources: ["https://platform.stability.ai/", "https://elevenlabs.io/docs/eleven-api/guides/cookbooks/sound-effects"]
 updated: "2026-11-28"

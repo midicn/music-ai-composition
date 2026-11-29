@@ -20,7 +20,7 @@ model_output: ["音频"]
 model_output_en: ["Audio"]
 model_licence: "AudioCraft 代码为 MIT；官方 MusicGen 权重为 CC BY-NC 4.0，衍生权重另查"
 model_licence_en: "AudioCraft code is MIT; official MusicGen weights are CC BY-NC 4.0; check derivatives separately"
-model_verified: "2026-11-28"
+model_verified: "2026-11-29"
 links: ["[[glossary:melody]]", "[[glossary:midi-protocol]]", "[[instrument:piano]]"]
 instances: ["mutopia-000059", "abcmisc-001329", "groove-000002", "oga-000005"]
 sources: ["https://github.com/facebookresearch/audiocraft", "https://github.com/facebookresearch/audiocraft/blob/main/docs/MUSICGEN.md", "https://github.com/facebookresearch/audiocraft/blob/main/model_cards/MUSICGEN_MODEL_CARD.md", "https://github.com/facebookresearch/audiocraft/blob/main/LICENSE_weights", "https://github.com/facebookresearch/audiocraft/blob/main/CHANGELOG.md", "https://github.com/facebookresearch/audiocraft/blob/main/docs/MUSICGEN_STYLE.md", "https://github.com/facebookresearch/audiocraft/blob/main/model_cards/MUSICGEN_STYLE_MODEL_CARD.md", "2026-11-28 核对 Meta AudioCraft 官方文档、模型卡、权重许可与更新记录；未执行模型推理、微调、商用授权或音质实测，练习为复现协议。"]
@@ -32,7 +32,7 @@ updated: "2026-11-28"
 
 MusicGen 是 Meta FAIR 发布的音乐生成模型家族，不是一键出完整歌曲的平台。它把文本或旋律转成音频，适合本地器乐素材、编曲比较和生成研究；不输出可编辑 MIDI、分轨或可唱的歌词。
 
-**核验日：2026-11-28。**规格、检查点、硬件建议和限制依据 Meta AudioCraft 官方文档与模型卡。本次未下载权重、运行推理、微调或判断商用授权，不报告音质、速度、显存实测值。练习是复现协议，不是已完成的测试；许可说明不构成法律意见。
+**核验日：2026-11-29。**规格、检查点、硬件建议和限制依据 Meta AudioCraft 官方文档与模型卡。本次未下载权重、运行推理、微调或判断商用授权，不报告音质、速度、显存实测值。练习是复现协议，不是已完成的测试；许可说明不构成法律意见。
 
 ```image
 {"src":"assets/images/api-local-pipeline.svg","alt":"MusicGen 文本或旋律条件进入本地推理节点，经过候选导出、试听筛选和版本缓存，输出音频；本地控制面记录检查点、种子、依赖与许可证据。","alt_en":"MusicGen text or melody conditions enter a local inference node, then candidate export, listening review and versioned caching produce audio; the local control plane records checkpoint, seed, dependencies and licence evidence.","caption":"自绘示意图：本地推理减少素材出机，但不自动解决权重许可、输入权利或输出交付问题。","caption_en":"Original diagram: local inference reduces off-machine transfers but does not resolve weight licensing, input rights or output delivery by itself.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
