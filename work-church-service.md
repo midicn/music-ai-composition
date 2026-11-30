@@ -15,7 +15,7 @@ links: ["[[glossary:public-domain]]", "[[glossary:sync-license]]", "[[glossary:p
 instances: []
 sources:
   - https://ccli.com/us/en/5-questions
-  - https://au.ccli.com/wp-content/uploads/sites/5/church-streaming-licence-fact-sheet.pdf
+  - https://ccli.com/au/en/support
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "教会音乐使用需区分现场、录制、直播及所处地区的许可产品，目录范围也要逐曲核验；播放一首宗教音乐不代表直播或录音分发已获许可。"

@@ -40,6 +40,7 @@ updated: "2026-11-28"
 
 练习：为三个玩法状态画状态机，并给每条转换写一个验收条件。状态机是运行时合同，不是创作说明。
 
+状态表的字段与验收写法见[游戏状态切换表](../../game-state-transition-map/)。
 ## 第二步：生成循环与分层候选
 
 先生成 8–16 小节短循环，确认速度、调性、和声与尾音，再做无缝循环。分层文件共享速度、调性、小节长度和起点；否则切换时会拍点错位。
@@ -50,6 +51,7 @@ updated: "2026-11-28"
 {"title":"游戏音频路线对比","title_en":"Game-audio route comparison","description":"以下为虚构教学候选，演示硬门与评分；不代表真实引擎或工具的当前能力。","description_en":"These fictional teaching candidates demonstrate hard gates and scoring; they do not describe a real engine or tool's current capabilities.","candidates":[{"id":"prerendered","name":"预渲染循环","name_en":"Pre-rendered loops","description":"稳定、可测试，但运行时变化较少。","description_en":"Stable and testable, with limited runtime variation.","gates":{"delivery":"yes","control":"yes","files":"yes","rights":"yes","cost":"yes","privacy":"yes"}},{"id":"generated-layers","name":"生成分层","name_en":"Generated layers","description":"变化丰富，但接缝与资源占用需严格验收。","description_en":"Rich variation, but seams and resource use need strict testing.","gates":{"delivery":"yes","control":"unknown","files":"yes","rights":"unknown","cost":"unknown","privacy":"unknown"}},{"id":"realtime","name":"实时生成","name_en":"Real-time generation","description":"交互性强，但延迟、网络与模型更新风险高。","description_en":"Highly interactive, with latency, network and model-update risk.","gates":{"delivery":"unknown","control":"unknown","files":"unknown","rights":"unknown","cost":"unknown","privacy":"unknown"}}]}
 ```
 
+分层设计与候选生成见[交互分层](../../interactive-layers/)与[自适应音乐](../../adaptive-music-with-ai/)。
 ## 第三步：循环与分层验收
 
 循环要在开头、中间、任意小节和长时间重复中检查接缝。听瞬态、混响尾、底噪、相位和速度漂移；用波形与耳朵双重判断。分层分别 Solo、两两组合、全部合听，确认任意组合都能成立。
@@ -60,18 +62,21 @@ updated: "2026-11-28"
 
 记录每个文件的 BPM、调性、小节数、采样率、位深、声道、循环点、响度和哈希。文件能播放不等于循环无缝，详见[游戏循环](../../work-game-loop/)。
 
+接缝的逐项检查见[游戏循环接缝审计](../../game-loop-seam-audit/)，格式与循环点口径见[游戏循环格式对照](../../reference-game-loop-formats/)。
 ## 第四步：接入中间件与状态切换
 
 把资产导入实际引擎或中间件，配置事件、状态、参数、优先级、中断和降级。不要只在 DAW 里展示；运行时要验证切换是否落在设计的小节或转场。
 
 测试正常路径、快速连续切换、暂停/恢复、读档、死亡、胜利、设置变更和音频设备拔出。每次切换记录等待时间、是否丢音、是否重复触发和最终状态。
 
+引擎导入与参数配置见[游戏中间件里的 AI](../../tool-ai-game-middleware/)。
 ## 第五步：运行时性能与故障验收
 
 在目标设备上测长时运行、内存、CPU/GPU、加载时间、并发声部和网络断开。生成服务不能成为唯一运行时依赖；预渲染资产应能在网络失败时继续工作。
 
 为超时、文件缺失、模型更新和输出异常准备静音、备用轨或人工接管。故障切换必须可重复，不是现场碰运气。可预测的朴素声音通常比不可预测的惊喜更适合作业系统。
 
+运行时预算的字段与通过线见[游戏音频运行时预算](../../game-audio-runtime-budget/)。
 ## 第六步：混音、交付与权利
 
 先建立各层相对电平，再处理总线、动态和空间。游戏音频要经耳机、电视、手机外放和单声道检查；避免过宽声场在折叠后消失。响度按引擎、平台和客户规范确认，不写死单一目标。
@@ -82,6 +87,7 @@ updated: "2026-11-28"
 
 交付包含循环、分层、音效、中间件工程、状态机、命名表、循环点、响度、来源与权利记录。声音、采样和生成平台条款分别核对，客户合同若禁止生成则整条路径不用。
 
+交付清单见[游戏音频交付表](../../game-audio-handoff-sheet/)，引擎侧要点见[交付到引擎](../../delivering-to-engine/)。
 ## 结课项目：可运行的交互音乐原型
 
 完成三个玩法状态，每个至少一条循环；增加一个可切换分层和一条短音效；在引擎或中间件中实现探索→战斗→胜利切换，并准备断网与超时降级。
@@ -112,6 +118,7 @@ List state, trigger, music behaviour, permitted transitions, maximum wait and fa
 
 Exercise: draw a state machine for three gameplay states and give every transition an acceptance condition. The state machine is a runtime contract, not a creative brief.
 
+Field definitions and acceptance for the state table are in the [game state transition map](../../game-state-transition-map/).
 ## Step 2: generate loop and layer candidates
 
 Start with 8–16-bar loops, verify tempo, key, harmony and tail, then make a seamless loop. Layers share tempo, key, bar length and start; otherwise switches drift.
@@ -122,6 +129,7 @@ Change one variable per direction, such as rhythm, lead or atmosphere. Anonymise
 {"title":"游戏音频路线对比","title_en":"Game-audio route comparison","description":"以下为虚构教学候选，演示硬门与评分；不代表真实引擎或工具的当前能力。","description_en":"These fictional teaching candidates demonstrate hard gates and scoring; they do not describe a real engine or tool's current capabilities.","candidates":[{"id":"prerendered","name":"预渲染循环","name_en":"Pre-rendered loops","description":"稳定、可测试，但运行时变化较少。","description_en":"Stable and testable, with limited runtime variation.","gates":{"delivery":"yes","control":"yes","files":"yes","rights":"yes","cost":"yes","privacy":"yes"}},{"id":"generated-layers","name":"生成分层","name_en":"Generated layers","description":"变化丰富，但接缝与资源占用需严格验收。","description_en":"Rich variation, but seams and resource use need strict testing.","gates":{"delivery":"yes","control":"unknown","files":"yes","rights":"unknown","cost":"unknown","privacy":"unknown"}},{"id":"realtime","name":"实时生成","name_en":"Real-time generation","description":"交互性强，但延迟、网络与模型更新风险高。","description_en":"Highly interactive, with latency, network and model-update risk.","gates":{"delivery":"unknown","control":"unknown","files":"unknown","rights":"unknown","cost":"unknown","privacy":"unknown"}}]}
 ```
 
+Layer design and candidate generation are covered by [interactive layers](../../interactive-layers/) and [adaptive music](../../adaptive-music-with-ai/).
 ## Step 3: accept loops and layers
 
 Check seams at the start, middle, arbitrary bars and long repeats. Hear transients, reverb tails, noise, phase and tempo drift; use waveform and ears together. Solo layers, combine pairs and then hear everything, confirming every permitted combination works.
@@ -132,18 +140,21 @@ Check seams at the start, middle, arbitrary bars and long repeats. Hear transien
 
 Record BPM, key, bars, sample rate, bit depth, channels, loop points, loudness and hash for every file. Playable does not mean seamless; see [game loops](../../work-game-loop/).
 
+The seam checklist is in the [game loop seam audit](../../game-loop-seam-audit/); format and loop-point conventions are in the [game loop format reference](../../reference-game-loop-formats/).
 ## Step 4: integrate middleware and state changes
 
 Import assets into the real engine or middleware and configure events, states, parameters, priorities, interruption and fallback. Do not stop at the DAW demo; verify runtime switches land on the designed bar or transition.
 
 Test normal play, rapid repeated switches, pause/resume, load game, death, victory, settings changes and audio-device removal. Log wait time, lost audio, duplicate triggers and final state for every switch.
 
+Engine import and parameter setup are covered by [AI in game middleware](../../tool-ai-game-middleware/).
 ## Step 5: runtime performance and failure acceptance
 
 On target hardware, test long runs, memory, CPU/GPU, load time, concurrent voices and disconnection. A generation service cannot be the only runtime dependency; pre-rendered assets must continue when the network fails.
 
 Prepare silence, a backup track or human takeover for timeout, missing files, model updates and bad outputs. Failover must be repeatable, not improvised on site. Predictable plain sound usually serves an operational system better than unpredictable surprise.
 
+Budget fields and passing lines are in the [game audio runtime budget](../../game-audio-runtime-budget/).
 ## Step 6: mix, deliver and clear rights
 
 Set relative layer levels before bus processing, dynamics and space. Check headphones, TV, phone and mono; excessive width must not disappear when folded. Confirm loudness against engine, platform and client specifications rather than one universal target.
@@ -154,6 +165,7 @@ Set relative layer levels before bus processing, dynamics and space. Check headp
 
 Deliver loops, layers, one-shots, middleware project, state machine, naming table, loop points, loudness, provenance and rights records. Check voices, samples and platform terms separately; if the client contract forbids generation, do not use it anywhere in the route.
 
+See the [game audio handoff sheet](../../game-audio-handoff-sheet/) for the delivery list and [delivering to the engine](../../delivering-to-engine/) for engine-side points.
 ## Capstone: a runnable interactive-music prototype
 
 Build three gameplay states with at least one loop each, add one switchable layer and a one-shot, implement exploration→combat→victory in an engine or middleware, and prepare offline and timeout fallbacks.
