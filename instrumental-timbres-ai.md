@@ -85,6 +85,10 @@ updated: "2026-11-28"
 - 听起来越来越偏：候选没对齐响度就 A/B，或当天听疲劳，隔天复听。
 - 在织体里站不住：角色错位，换音色而不是加效果；浏览器合成音不能证明模型输出。
 
+## 深读：从音色到可用音源
+
+音色选定后，决定它能否交付的是音源的许可、覆盖范围与加载参数。本站另有 [SoundFont 音色选择](../tool-soundfont-timbre/)把 MIDI 数据接到可核查的音色目录，曲库则提供同类编制的真实录音作对照。本页只论选择方法，不复制另一站的资源清单。
+
 ## 练习与验收标准
 
 选一个八小节片段，给每个 part 写功能，用三条 C1 曲目做同一句对照，交付候选表、响度对齐记录与一次隔天复听结论。验收标准是：每个 part 都有功能标签；采样、合成、生成三类各有明确角色；候选在同一句、同响度下 A/B；记录起音、持续、音区与织体位置的判断；隔天复听仍成立；浏览器合成练习只当示意，不作模型输出证据；失败能归到起音、持续、音区或织体位置中的一类。做到这些，你选的才是角色对的音色，而不是好听却错位的音色。
@@ -152,6 +156,10 @@ Below, compare GM sampled timbre with a browser-synthesized approximation using 
 - Loose lows and tight highs: one timbre behaves differently by register; choose separately per register.
 - Each comparison sounds further off: candidates were not loudness-matched, or the ear was tired; listen again the next day.
 - It does not hold in the texture: the role is wrong; change the timbre rather than adding effects, and never treat browser synthesis as model output.
+
+## Deeper: from timbre to a usable instrument
+
+Once a timbre is chosen, what decides whether it can be delivered is the source's licence, coverage and load settings. See [choosing timbre with SoundFonts](../tool-soundfont-timbre/) for connecting MIDI data to a checkable catalogue, and the MIDI library for real recordings of comparable instrumentation. This page covers selection only and does not duplicate either site's resource list.
 
 ## Exercise and acceptance criteria
 
