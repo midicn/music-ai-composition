@@ -82,6 +82,10 @@ updated: "2026-11-28"
 - 采样率混用：统一到同一规格，并在清单里写明原始采样率。
 - 包里没有授权文本：补上来源、允许用途与范围；不清楚就暂停发布。
 
+## 深读：采样包与现成音源
+
+做采样包之前先看现成音源能不能解决问题：[SoundFont 音色选择](../tool-soundfont-timbre/)把可核查的音色目录接到 MIDI 数据上，曲库提供同类编制的真实录音作对照。若现成资源已覆盖需求，就不必自己切包；本页只论自制流程，不复制另一站的资源清单。
+
 ## 练习与验收标准
 
 做一个含二十个 one-shot 与四条 loop 的小包，交付文件清单、切点记录、规格表与授权说明。验收标准是：切点在零交叉且尾音已处理；采样率与位深一致；速度与调性逐文件写明；力度层与轮替有编号；用三条 C1 曲目完成流程对照并记录；授权说明写明来源、用途、地域与期限；生成输出未被当作自有商品；不写法律保证。做到这些，你卖的是可控、可追溯的采样，不是一堆文件名。
@@ -145,6 +149,10 @@ A drum pack for sale contained fifty one-shots, part self-recorded and part from
 - One loop renamed and sold twice: reconcile the manifest and merge the listings instead of duplicating delivery.
 - Mixed sample rates: standardise the specification and record original rates in the manifest.
 - No licence text in the pack: add source, permitted use and scope; pause release while anything remains unclear.
+
+## Deeper: sample packs versus ready instruments
+
+Before building a pack, check whether existing instruments solve the problem: [choosing timbre with SoundFonts](../tool-soundfont-timbre/) connects a checkable catalogue to MIDI data, and the MIDI library offers real recordings of comparable instrumentation. If ready resources cover the need, skip the cutting; this page covers the self-made workflow only and does not duplicate either site's list.
 
 ## Exercise and acceptance criteria
 
