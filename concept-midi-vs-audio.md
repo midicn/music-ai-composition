@@ -89,6 +89,8 @@ MIDI 的原子是事件，改一个音高或力度不会牵动邻居，因为每
 | 有分轨却仍改不动 | 把分轨当成事件级可编辑 | 在导出清单里要求 MIDI 或工程文件 |
 | 剪版后谱面对不上 | 切点只改了音频，没写回事件工程 | 切点时间同步写回，保留可回退版本 |
 
+选 MIDI 还是音频，结论会影响后面每一步。若选了 MIDI 这条表示，接着要解决的是"数据正确但听起来平"的问题：[SoundFont 音色选择](../tool-soundfont-timbre/)把 MIDI 接到可核查的音色目录，[MIDI 交付检查](../midi-delivery-checklist/)则核对时值、调性与控制器。两页分别处理音色与数据，不与本页的表示选择重复。
+
 ## 练习与验收标准
 
 拿一小段同时含 MIDI 与音频的工程，写清三项修改请求并判断各自的主表示，然后在两种文件上各做一次十分钟编辑测试，最后交付决定记录与导出检查表。验收标准是：三项请求都标明了原子单位；三问各有是或否，没有用好听作答；主文件与附文件写进交付清单；编辑测试改动范围不越界且无相位或接缝问题；导出在另一台机器上复现；记录写明转换方向与丢失的信息；权利核对结果单列；全程没有用曲目试听代替编辑测试。做到这些，表示方式的选择才有可核查的依据。
@@ -159,6 +161,8 @@ A thirty-second ad cue first needs a score for a musician, then a finished track
 | Velocity flattened after audio to MIDI | The estimate was treated as original events | Mark the conversion as approximate and re-edit key velocities at the source |
 | Stems still cannot be edited | Stems mistaken for event-level material | Require MIDI or a session in the export list |
 | Score diverges after the cut | Cut points changed only in audio, not in the event session | Write cut times back and keep a reversible version |
+
+Choosing MIDI or audio sets the direction for every later step. If you choose MIDI, the next problem is data that is correct but sounds flat: [choosing timbre with SoundFonts](../tool-soundfont-timbre/) connects MIDI to a checkable instrument catalogue, and the [MIDI delivery checklist](../midi-delivery-checklist/) checks timing, key and controllers. Each handles timbre or data separately rather than repeating this page's representation choice.
 
 ## Exercise and acceptance criteria
 
